@@ -5,19 +5,25 @@
   "campaignUrl": "https://contentrewards.com/c/campaigns/7a73a53b-2bba-4a5c-8187-05534dd6716d",
   "submitted": false,
   "deleted": true,
-  "deletedAt": "2026-11-03T08:02:09Z"
+  "deletedAt": "2026-11-03T08:02:09Z",
+  "deleteAfter": "2026-11-28T21:22:29Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261029-1758/mw4_clip2.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7702212032648449286",
   "postedAt": "2026-10-29T21:57:04.496Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/7a73a53b-2bba-4a5c-8187-05534dd6716d",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-11-28T21:57:04Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261029-1758/mw4_clip3.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7702212398266060039",
   "postedAt": "2026-10-29T21:58:33.238Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/7a73a53b-2bba-4a5c-8187-05534dd6716d",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-11-28T21:58:33Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261030-1741/mw4_clip3.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7703174115024244020",
