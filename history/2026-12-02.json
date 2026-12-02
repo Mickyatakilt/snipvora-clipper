@@ -1,20 +1,20 @@
 {
- "scanned_at": "2026-12-02 04:46",
- "listed": 104,
- "kept": 67,
+ "scanned_at": "2026-12-02 12:35",
+ "listed": 103,
+ "kept": 65,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 75.7,
+   "score": 75.8,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 6.0,
-   "budget_left": 1693.1999999999998,
-   "creators": 2010,
+   "budget_left": 1828.0700000000002,
+   "creators": 2048,
    "platforms": [
     "instagram",
     "tiktok",
@@ -45,13 +45,13 @@
    "title": "[NORDICS] Blizzard - World of Warcraft Forever ",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 67.6,
+   "score": 67.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 5,
-   "budget_left": 6952.59,
-   "creators": 94,
+   "budget_left": 6831.08,
+   "creators": 100,
    "platforms": [
     "instagram",
     "tiktok",
@@ -67,20 +67,20 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "319cc15a-bf2d-477f-bb04-c64a243aa681",
    "title": "[FRANCE] Blizzard - World of Warcraft Forever",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 66.1,
+   "score": 66.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 5,
-   "budget_left": 2395.3,
-   "creators": 104,
+   "budget_left": 2238.4399999999996,
+   "creators": 107,
    "platforms": [
     "instagram",
     "tiktok",
@@ -96,7 +96,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "cbb9515f-9024-4b8b-acfa-36c37edd64c8",
@@ -109,7 +109,7 @@
     "new"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 36548.98,
+   "budget_left": 36546.41,
    "creators": 4,
    "platforms": [
     "instagram",
@@ -145,7 +145,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 2582.75,
+   "budget_left": 2576.85,
    "creators": 29,
    "platforms": [
     "instagram",
@@ -156,7 +156,7 @@
    "url": "https://contentrewards.com/c/campaigns/73994536-d25c-4577-b351-ddfee2e18586",
    "description": "Post clips of Kameron Marlowe and Ella Langley and their song Strangers. ",
    "flags": [],
-   "brief": "Kameron Marlowe and Ella Langley bring a completely different kind of energy when they share the stage. With Kameron's deep, gritty country voice and Ella's powerful, raspy vocals, the two have a natural chemistry that makes their performances feel effortlessly authentic. Both artists have built their sound around a blend of modern country, southern rock influences, and raw emotion. Kameron's smooth yet rugged delivery complements Ella's distinctive vocal style beautifully, creating a combination that feels equally at home in a stripped-back acoustic moment or a full country-rock performance. What makes this pairing so enjoyable is how naturally their voices fit together. Neither has to overpower the other, and their contrasting tones bring something special to the music. There's a certain authenticity in the way they perform that makes you want to hear more from them together. Country music is at its best when it feels genuine, and Kameron Marlowe and Ella Langley have exactly that kind of connection. Their shared energy, unmistakable voices, and musical chemistry make them a duo worth watching whenever they take the stage together. #kameronmarlowe #country #ellalangley Kameron Marlowe and Ella Langley bring a completely different kind of energy when they share the stage. With Kameron's deep, gritty country voice and Ella's powerful, raspy vocals, the two have a natural chemistry that makes their performances feel effortlessly authentic. Both artists have built their sound a",
+   "brief": "Post clips of Kameron Marlowe and Ella Langley and their song Strangers. ",
    "hidden_counts": {
     "rules": 0,
     "requirements": 0,
@@ -168,7 +168,7 @@
     "max_payout": 400.0,
     "views_to_first_payout": 1500
    },
-   "new": true
+   "new": false
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -215,8 +215,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9811.48,
-   "creators": 48,
+   "budget_left": 9760.89,
+   "creators": 51,
    "platforms": [
     "instagram",
     "tiktok",
@@ -277,6 +277,41 @@
    "new": false
   },
   {
+   "id": "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
+   "title": "Stream House LA Clipping| $4k Budget",
+   "brand": "Motion Clipping",
+   "category": "Entertainment",
+   "score": 42.0,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.5,
+   "budget_left": 1343.85,
+   "creators": 342,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
+   "description": "Clip for Stream House LA and post viral moments across Tiktok, Instagram and YT shorts and get paid ",
+   "flags": [],
+   "brief": "Clip for Stream House LA and post viral moments across Tiktok, Instagram and YT shorts and get paid ",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 4
+   },
+   "tiktok": {
+    "rate_per_1k": 2.5,
+    "min_payout": 3.5,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1400
+   },
+   "new": true
+  },
+  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -287,7 +322,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 10318.75,
+   "budget_left": 10318.33,
    "creators": 6,
    "platforms": [
     "instagram",
@@ -304,42 +339,6 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
-  },
-  {
-   "id": "bd74e532-4a7c-4da7-9d25-76a99142b79b",
-   "title": "Roblox App Clipping | Rig Directors",
-   "brand": "ClipScales",
-   "category": "Gaming",
-   "score": 40.8,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 614.6,
-   "creators": 56,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/bd74e532-4a7c-4da7-9d25-76a99142b79b",
-   "description": "Create short-form content clipping for Rig Directors, an AI animation tool for Roblox developers. Easy Virality. Earn Big.\n\n",
-   "flags": [],
-   "brief": "Create short-form content clipping for Rig Directors, an AI animation tool for Roblox developers. Easy Virality. Earn Big.\\n\\n",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.5,
-    "max_payout": 300.0,
-    "views_to_first_payout": 1250
-   },
    "new": false
   },
   {
@@ -347,12 +346,12 @@
    "title": "Backyard Breaks [Clipping Campaign]",
    "brand": "ClipHouse",
    "category": "Sports",
-   "score": 40.8,
+   "score": 40.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10265.830000000002,
+   "budget_left": 10230.069999999992,
    "creators": 428,
    "platforms": [
     "instagram",
@@ -375,7 +374,7 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1500
    },
-   "new": true
+   "new": false
   },
   {
    "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
@@ -412,7 +411,7 @@
     "max_payout": 500.0,
     "views_to_first_payout": 10000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "ae573d30-b451-4d3b-ac9b-2cd3f72edd11",
@@ -462,8 +461,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9135.98,
-   "creators": 43,
+   "budget_left": 9228.13,
+   "creators": 40,
    "platforms": [
     "instagram",
     "tiktok",
@@ -481,7 +480,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
@@ -493,7 +492,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 2264.720000000001,
+   "budget_left": 2260.7999999999993,
    "creators": 35,
    "platforms": [
     "facebook",
@@ -592,7 +591,7 @@
     "references": 2
    },
    "listed": true,
-   "budget_left": 1016.53
+   "budget_left": 1011.45
   },
   {
    "id": "cc01471a-0dd5-471d-95b7-90955b037974",
