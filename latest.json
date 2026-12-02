@@ -1,20 +1,20 @@
 {
- "scanned_at": "2026-12-01 04:52",
- "listed": 100,
- "kept": 61,
+ "scanned_at": "2026-12-02 04:46",
+ "listed": 104,
+ "kept": 67,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 75.6,
+   "score": 75.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 6.0,
-   "budget_left": 1613.19,
-   "creators": 1961,
+   "budget_left": 1693.1999999999998,
+   "creators": 2010,
    "platforms": [
     "instagram",
     "tiktok",
@@ -38,20 +38,79 @@
     "max_payout": 100.0,
     "views_to_first_payout": 2000
    },
-   "new": true
+   "new": false
   },
   {
-   "id": "5528cd0e-7703-416f-a7b1-82365e74082e",
-   "title": "TestMu Conference 2026: Session Clips",
-   "brand": "TestMu AI",
-   "category": "Technology",
-   "score": 50.0,
+   "id": "c21c887c-5a8a-4891-a5b9-c094f7f1a689",
+   "title": "[NORDICS] Blizzard - World of Warcraft Forever ",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 67.6,
    "why": [
     "clippable source"
    ],
+   "rate_per_1k": 5,
+   "budget_left": 6952.59,
+   "creators": 94,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/c21c887c-5a8a-4891-a5b9-c094f7f1a689",
+   "description": "Post clips of World of Warcraft: Forever.\nUse the trailers, gameplay, panels, and video assets in the content folder.\nShow the visuals, the footage highlights, the gameplay, or the world.\nSome files have no spoken language. You can use thos",
+   "flags": [],
+   "brief": "Post clips of World of Warcraft: Forever.\\nUse the trailers, gameplay, panels, and video assets in the content folder.\\nShow the visuals, the footage highlights, the gameplay, or the world.\\nSome files have no spoken language. You can use those too.\\nPost on TikTok and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": true
+  },
+  {
+   "id": "319cc15a-bf2d-477f-bb04-c64a243aa681",
+   "title": "[FRANCE] Blizzard - World of Warcraft Forever",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 66.1,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 5,
+   "budget_left": 2395.3,
+   "creators": 104,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/319cc15a-bf2d-477f-bb04-c64a243aa681",
+   "description": "Post clips of World of Warcraft: Forever.\nUse the trailers, gameplay, panels, and video assets in the content folder.\nShow the visuals, the footage highlights, the gameplay, or the world.\nSome files have no spoken language. You can use thos",
+   "flags": [],
+   "brief": "Post clips of World of Warcraft: Forever.\\nUse the trailers, gameplay, panels, and video assets in the content folder.\\nShow the visuals, the footage highlights, the gameplay, or the world.\\nSome files have no spoken language. You can use those too.\\nPost on TikTok and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": true
+  },
+  {
+   "id": "cbb9515f-9024-4b8b-acfa-36c37edd64c8",
+   "title": "Truffle AI Computer | Clipping",
+   "brand": "The Clip Ship",
+   "category": "Technology",
+   "score": 58.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
    "rate_per_1k": 3.0,
-   "budget_left": 1000,
-   "creators": 0,
+   "budget_left": 36548.98,
+   "creators": 4,
    "platforms": [
     "instagram",
     "tiktok",
@@ -59,22 +118,57 @@
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/5528cd0e-7703-416f-a7b1-82365e74082e",
-   "description": "Turn recorded sessions from TestMu Conference 2026, a virtual conference on software testing, into short clips for LinkedIn, X, YouTube Shorts, and TikTok. Talks cover AI testing, agentic QA, and automation, with speakers from Replit, Glean",
+   "url": "https://contentrewards.com/c/campaigns/cbb9515f-9024-4b8b-acfa-36c37edd64c8",
+   "description": "Cut the best moments from Truffle\u2019s 5-minute launch film into short clips that get people talking in the comments. Truffle is a new kind of personal computer: an AI that lives in your home, learns you, and works for you.",
    "flags": [],
-   "brief": "Turn recorded sessions from TestMu Conference 2026, a virtual conference on software testing, into short clips for LinkedIn, X, YouTube Shorts, and TikTok. Talks cover AI testing, agentic QA, and automation, with speakers from Replit, Glean, Infosys, Citi Ventures, and more.",
+   "brief": "Cut the best moments from Truffle\u2019s 5-minute launch film into short clips that get people talking in the comments. Truffle is a new kind of personal computer: an AI that lives in your home, learns you, and works for you.",
    "hidden_counts": {
-    "rules": 2,
-    "requirements": 1,
+    "rules": 0,
+    "requirements": 0,
     "references": 1
    },
    "tiktok": {
     "rate_per_1k": 3.0,
     "min_payout": 3.0,
-    "max_payout": 500.0,
+    "max_payout": 1250.0,
     "views_to_first_payout": 1000
    },
    "new": false
+  },
+  {
+   "id": "73994536-d25c-4577-b351-ddfee2e18586",
+   "title": "Ella Langley x Kameron Marlowe Clipping",
+   "brand": "The Clip Ship",
+   "category": "Music",
+   "score": 52.9,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 3.0,
+   "budget_left": 2582.75,
+   "creators": 29,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/73994536-d25c-4577-b351-ddfee2e18586",
+   "description": "Post clips of Kameron Marlowe and Ella Langley and their song Strangers. ",
+   "flags": [],
+   "brief": "Kameron Marlowe and Ella Langley bring a completely different kind of energy when they share the stage. With Kameron's deep, gritty country voice and Ella's powerful, raspy vocals, the two have a natural chemistry that makes their performances feel effortlessly authentic. Both artists have built their sound around a blend of modern country, southern rock influences, and raw emotion. Kameron's smooth yet rugged delivery complements Ella's distinctive vocal style beautifully, creating a combination that feels equally at home in a stripped-back acoustic moment or a full country-rock performance. What makes this pairing so enjoyable is how naturally their voices fit together. Neither has to overpower the other, and their contrasting tones bring something special to the music. There's a certain authenticity in the way they perform that makes you want to hear more from them together. Country music is at its best when it feels genuine, and Kameron Marlowe and Ella Langley have exactly that kind of connection. Their shared energy, unmistakable voices, and musical chemistry make them a duo worth watching whenever they take the stage together. #kameronmarlowe #country #ellalangley Kameron Marlowe and Ella Langley bring a completely different kind of energy when they share the stage. With Kameron's deep, gritty country voice and Ella's powerful, raspy vocals, the two have a natural chemistry that makes their performances feel effortlessly authentic. Both artists have built their sound a",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 2
+   },
+   "tiktok": {
+    "rate_per_1k": 3.0,
+    "min_payout": 4.5,
+    "max_payout": 400.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -116,13 +210,13 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 44.6,
+   "score": 44.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9978.02,
-   "creators": 43,
+   "budget_left": 9811.48,
+   "creators": 48,
    "platforms": [
     "instagram",
     "tiktok",
@@ -145,43 +239,6 @@
     "views_to_first_payout": 1500
    },
    "new": false
-  },
-  {
-   "id": "cbb9515f-9024-4b8b-acfa-36c37edd64c8",
-   "title": "Truffle AI Computer | Clipping",
-   "brand": "The Clip Ship",
-   "category": "Technology",
-   "score": 43.7,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 36563,
-   "creators": 0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/cbb9515f-9024-4b8b-acfa-36c37edd64c8",
-   "description": "Cut the best moments from Truffle\u2019s 5-minute launch film into short clips that get people talking in the comments. Truffle is a new kind of personal computer: an AI that lives in your home, learns you, and works for you.",
-   "flags": [],
-   "brief": "Cut the best moments from Truffle\u2019s 5-minute launch film into short clips that get people talking in the comments. Truffle is a new kind of personal computer: an AI that lives in your home, learns you, and works for you.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 3.0,
-    "max_payout": 1250.0,
-    "views_to_first_payout": 2000
-   },
-   "new": true
   },
   {
    "id": "88d8a25a-aa32-4bf1-a7c5-9ff413dc4500",
@@ -217,6 +274,36 @@
     "max_payout": 250.0,
     "views_to_first_payout": 2000
    },
+   "new": false
+  },
+  {
+   "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "title": "Reddit - Reviews Launch Clips",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 10318.75,
+   "creators": 6,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "description": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\nThe goal: get people to search for products on Reddit first.\nYour job: show the new Reddit Reviews feature in action.",
+   "flags": [],
+   "brief": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\\nThe goal: get people to search for products on Reddit first.\\nYour job: show the new Reddit Reviews feature in action.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
    "new": true
   },
   {
@@ -224,14 +311,14 @@
    "title": "Roblox App Clipping | Rig Directors",
    "brand": "ClipScales",
    "category": "Gaming",
-   "score": 41.1,
+   "score": 40.8,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 696.9100000000001,
-   "creators": 43,
+   "budget_left": 614.6,
+   "creators": 56,
    "platforms": [
     "instagram",
     "tiktok",
@@ -256,33 +343,76 @@
    "new": false
   },
   {
-   "id": "8700b527-9026-4364-a857-7ee8944843a2",
-   "title": "3rd-i",
-   "brand": "Acrune",
-   "category": "Technology",
+   "id": "e509f6d0-13bf-42bc-8450-09e12c216c33",
+   "title": "Backyard Breaks [Clipping Campaign]",
+   "brand": "ClipHouse",
+   "category": "Sports",
    "score": 40.8,
    "why": [
     "clippable source"
    ],
-   "rate_per_1k": 2.5,
-   "budget_left": 1592.2900000000009,
-   "creators": 78,
+   "rate_per_1k": 2.0,
+   "budget_left": 10265.830000000002,
+   "creators": 428,
    "platforms": [
-    "tiktok"
+    "instagram",
+    "tiktok",
+    "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/8700b527-9026-4364-a857-7ee8944843a2",
-   "description": "The 3rd-i safety app is a real-time personal and workplace safety application designed to stream live video, audio, and GPS location data to trusted contacts (\"squads\") or trained safety agents",
-   "flags": [
-    "application"
-   ],
-   "brief": "The 3rd-i safety app is a real-time personal and workplace safety application designed to stream live video, audio, and GPS location data to trusted contacts (\\\"squads\\\") or trained safety agents",
+   "url": "https://contentrewards.com/c/campaigns/e509f6d0-13bf-42bc-8450-09e12c216c33",
+   "description": "Download Clips from the official Clip Context Tracker sheet and post them across dedicated Backyard Breaks pages on TikTok, Instagram Reels, and/or Youtube Shorts. Focus on posting their most viral moments \u2014 big pulls, insane reactions, and",
+   "flags": [],
+   "brief": "Download Clips from the official Clip Context Tracker sheet and post them across dedicated Backyard Breaks pages on TikTok, Instagram Reels, and/or Youtube Shorts. Focus on posting their most viral moments \u2014 big pulls, insane reactions, and the kind of hits that stop people mid-scroll. Post must be exciting, engaging, and upbeat. ",
    "hidden_counts": {
     "rules": 2,
-    "requirements": 9,
-    "references": 2
+    "requirements": 0,
+    "references": 5
    },
-   "new": false
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
+   "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
+   "title": "$$7,500 Emiru Clipping Campaign",
+   "brand": "Reach",
+   "category": "Streamer",
+   "score": 40.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 7500,
+   "creators": 0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
+   "description": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \"Resources\".\n\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
+   "flags": [],
+   "brief": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \\\"Resources\\\".\\n\\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 20.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
   },
   {
    "id": "ae573d30-b451-4d3b-ac9b-2cd3f72edd11",
@@ -322,175 +452,34 @@
    "new": false
   },
   {
-   "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
-   "title": "GTA VI Lucia vs Fanvue AI Lucia",
-   "brand": "Bounty",
-   "category": "GTA",
-   "score": 40.0,
+   "id": "23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
+   "title": "L3VEL3 - Hair and Barber Content Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 36.5,
    "why": [
     "clippable source",
     "new"
    ],
-   "rate_per_1k": 1.5,
-   "budget_left": 12448.96,
-   "creators": 29,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
-   "description": "Ride the GTA 6 Lucia hype. Make short videos about Lucia and show people they can create their own AI girl like her on creatorinseconds.com. 5 proven formats, AI Lucia clips and end card provided. TikTok + IG Reels, $1.50 per 1K views, up t",
-   "flags": [],
-   "brief": "Ride the GTA 6 Lucia hype. Make short videos about Lucia and show people they can create their own AI girl like her on creatorinseconds.com. 5 proven formats, AI Lucia clips and end card provided. TikTok + IG Reels, $1.50 per 1K views, up to $200 per post. Read the Notion before posting.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 1.5,
-    "max_payout": 200.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
-   "id": "127a28fc-a45f-44a7-b68f-f16fe15ef962",
-   "title": " LIV LAS VEGAS - F1 Race Weekend",
-   "brand": "ClipHaus",
-   "category": "Music",
-   "score": 39.9,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 10705.410000000002,
-   "creators": 18,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/127a28fc-a45f-44a7-b68f-f16fe15ef962",
-   "description": "We're bringing LIV Las Vegas and LIV Beach back to everyone's FYP! \nThis campaign is all about capturing the energy of Vegas nightlife through viral, high-energy clips. Think packed dance floors, insane DJ sets, pool parties, and unforgetta",
-   "flags": [],
-   "brief": "We're bringing LIV Las Vegas and LIV Beach back to everyone's FYP! \\nThis campaign is all about capturing the energy of Vegas nightlife through viral, high-energy clips. Think packed dance floors, insane DJ sets, pool parties, and unforgettable moments at Fontainebleau.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 2.0,
-    "max_payout": 150.0,
-    "views_to_first_payout": 1333
-   },
-   "new": true
-  },
-  {
-   "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "title": "BrettLiftsXP GTA VI Clipping Campaign- $2 CPM",
-   "brand": "Funnel Clips Community",
-   "category": "Entertainment",
-   "score": 39.1,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 764.59,
-   "creators": 57,
+   "rate_per_1k": 2,
+   "budget_left": 9135.98,
+   "creators": 43,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "description": "Clip Bretts Content from recent streams only! Old clips from old streams will not be accepted. Check Requirement Doc for more details",
-   "flags": [],
-   "brief": "Clip Bretts Content from recent streams only! Old clips from old streams will not be accepted. Check Requirement Doc for more details",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 4
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 100.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
-   "id": "6a83676b-e4eb-412e-9a09-a1ff5c391228",
-   "title": "German Captions",
-   "brand": "STRATFORGE",
-   "category": "",
-   "score": 34.0,
-   "why": [
-    "clippable source"
+   "url": "https://contentrewards.com/c/campaigns/23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
+   "description": "Turn L3VEL3 videos into short, catchy clips.\nUse only videos from the L3VEL3 content folder.\nShow the technique, the transformation, the product, or the process.\nPost to TikTok, Instagram Reels, and YouTube Shorts.\n",
+   "flags": [
+    "dedicated page required"
    ],
-   "rate_per_1k": 2.0,
-   "budget_left": 1086.85,
-   "creators": 11,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/6a83676b-e4eb-412e-9a09-a1ff5c391228",
-   "description": "Use our clips with german captions",
-   "flags": [],
-   "brief": "Use our clips with german captions",
+   "brief": "Turn L3VEL3 videos into short, catchy clips.\\nUse only videos from the L3VEL3 content folder.\\nShow the technique, the transformation, the product, or the process.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.\\n",
    "hidden_counts": {
-    "rules": 0,
+    "rules": 1,
     "requirements": 0,
-    "references": 4
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 20.0,
-    "max_payout": 200.0,
-    "views_to_first_payout": 10000
-   },
-   "new": false
-  },
-  {
-   "id": "6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
-   "title": "GTA Clips",
-   "brand": "ArthurTV",
-   "category": "Gaming",
-   "score": 32.9,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 4375.58,
-   "creators": 2,
-   "platforms": [
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
-   "description": "Create clips from my GTA gameplay available on https://www.youtube.com/playlist?list=PLV__4Y8TzIQ8",
-   "flags": [],
-   "brief": "Create clips from my GTA gameplay available on https://www.youtube.com/playlist?list=PLV__4Y8TzIQ8",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
     "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 15.0,
-    "max_payout": 300.0,
-    "views_to_first_payout": 10000
    },
    "new": true
   },
@@ -499,13 +488,13 @@
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
    "category": "Personal Brand",
-   "score": 25.0,
+   "score": 24.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 2752.25,
-   "creators": 34,
+   "budget_left": 2264.720000000001,
+   "creators": 35,
    "platforms": [
     "facebook",
     "instagram",
@@ -591,11 +580,7 @@
   },
   {
    "id": "1eb7b942-eeaf-4c83-b238-c9d6bd02829f",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 9,
-    "references": 1
-   },
+   "hidden_counts": null,
    "listed": false,
    "budget_left": null
   },
@@ -607,7 +592,7 @@
     "references": 2
    },
    "listed": true,
-   "budget_left": 1037.37
+   "budget_left": 1016.53
   },
   {
    "id": "cc01471a-0dd5-471d-95b7-90955b037974",
