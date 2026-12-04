@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-04 16:08",
- "listed": 108,
- "kept": 68,
+ "scanned_at": "2026-12-04 22:06",
+ "listed": 107,
+ "kept": 67,
  "top": [
   {
    "id": "c21c887c-5a8a-4891-a5b9-c094f7f1a689",
@@ -13,8 +13,8 @@
     "clippable source"
    ],
    "rate_per_1k": 5,
-   "budget_left": 5854.88,
-   "creators": 121,
+   "budget_left": 5750.68,
+   "creators": 119,
    "platforms": [
     "instagram",
     "tiktok",
@@ -42,7 +42,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 2434.38,
+   "budget_left": 2431.27,
    "creators": 31,
    "platforms": [
     "instagram",
@@ -100,43 +100,7 @@
     "max_payout": 1000.0,
     "views_to_first_payout": 1000
    },
-   "new": true
-  },
-  {
-   "id": "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202",
-   "title": "[VIRAL] XSHOT V2 Clipping",
-   "brand": "Clip Influence",
-   "category": "Entertainment",
-   "score": 46.2,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 7497.68,
-   "creators": 43,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/bd77fe6f-c132-42c8-bbf3-a6a1cda7e202",
-   "description": "Get paid $1.50 per 1,000 views to clip for ZURU XSHOT this holiday season! Showcase the full XSHOT blaster lineup, with a focus on the new AW26 releases and the Insanity Dart Storm.",
-   "flags": [],
-   "brief": "Get paid $1.50 per 1,000 views to clip for ZURU XSHOT this holiday season! Showcase the full XSHOT blaster lineup, with a focus on the new AW26 releases and the Insanity Dart Storm.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 300.0,
-    "views_to_first_payout": 1000
-   },
-   "new": true
+   "new": false
   },
   {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
@@ -149,8 +113,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 15000,
-   "creators": 0,
+   "budget_left": 14977.66,
+   "creators": 2,
    "platforms": [
     "instagram",
     "tiktok"
@@ -178,13 +142,13 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 44.4,
+   "score": 44.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9609.75,
-   "creators": 59,
+   "budget_left": 9592.86,
+   "creators": 61,
    "platforms": [
     "instagram",
     "tiktok",
@@ -219,8 +183,8 @@
     "new"
    ],
    "rate_per_1k": 1.8,
-   "budget_left": 4922.59,
-   "creators": 3,
+   "budget_left": 4893.12,
+   "creators": 4,
    "platforms": [
     "instagram",
     "tiktok",
@@ -255,7 +219,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 23704.97,
+   "budget_left": 23676.68,
    "creators": 23,
    "platforms": [
     "instagram",
@@ -272,7 +236,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
@@ -285,8 +249,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7500,
-   "creators": 0,
+   "budget_left": 7416.63,
+   "creators": 2,
    "platforms": [
     "instagram",
     "tiktok",
@@ -322,8 +286,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9144.53,
-   "creators": 83,
+   "budget_left": 9196.85,
+   "creators": 79,
    "platforms": [
     "instagram",
     "tiktok",
@@ -342,35 +306,6 @@
    "new": false
   },
   {
-   "id": "403eaa30-b5c1-4083-af20-65045531b060",
-   "title": "SKIMS - Advent Calendar Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 39.7,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 4523.64,
-   "creators": 29,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/403eaa30-b5c1-4083-af20-65045531b060",
-   "description": "Clip the SKIMS advent calendar sketch from the official content folder.\nEach clip must feature one of the punchlines below.\nPost to TikTok and Instagram Reels.\n",
-   "flags": [],
-   "brief": "Clip the SKIMS advent calendar sketch from the official content folder.\\nEach clip must feature one of the punchlines below.\\nPost to TikTok and Instagram Reels.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": true
-  },
-  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -380,7 +315,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 10272.19,
+   "budget_left": 10271.9,
    "creators": 15,
    "platforms": [
     "instagram",
@@ -400,6 +335,69 @@
    "new": false
   },
   {
+   "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "title": "Mini Brands \u2014 Ulta Beauty Clipping",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "score": 38.6,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 5416.32,
+   "creators": 60,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "description": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
+   "flags": [],
+   "brief": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 1.5,
+    "max_payout": 300.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
+  {
+   "id": "403eaa30-b5c1-4083-af20-65045531b060",
+   "title": "SKIMS - Advent Calendar Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 37.7,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 1108.3500000000004,
+   "creators": 40,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/403eaa30-b5c1-4083-af20-65045531b060",
+   "description": "Clip the SKIMS advent calendar sketch from the official content folder.\nEach clip must feature one of the punchlines below.\nPost to TikTok and Instagram Reels.\n",
+   "flags": [],
+   "brief": "Clip the SKIMS advent calendar sketch from the official content folder.\\nEach clip must feature one of the punchlines below.\\nPost to TikTok and Instagram Reels.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": false
+  },
+  {
    "id": "23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
    "title": "L3VEL3 - Hair and Barber Content Clipping",
    "brand": "Clipping Culture",
@@ -410,8 +408,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 8290.65,
-   "creators": 112,
+   "budget_left": 8009.66,
+   "creators": 111,
    "platforms": [
     "instagram",
     "tiktok",
@@ -475,7 +473,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 7608.970000000001,
+   "budget_left": 7599.990000000002,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -541,8 +539,8 @@
     "requirements": 1,
     "references": 3
    },
-   "listed": false,
-   "budget_left": null
+   "listed": true,
+   "budget_left": 5416.32
   },
   {
    "id": "4c64eea7-0338-4003-aee2-ce53a9ae2765",
@@ -574,7 +572,7 @@
     "references": 2
    },
    "listed": true,
-   "budget_left": 984.26
+   "budget_left": 983.39
   },
   {
    "id": "cc01471a-0dd5-471d-95b7-90955b037974",
