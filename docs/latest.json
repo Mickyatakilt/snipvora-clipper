@@ -1,19 +1,19 @@
 {
- "scanned_at": "2026-12-06 16:29",
+ "scanned_at": "2026-12-06 22:00",
  "listed": 106,
- "kept": 60,
+ "kept": 66,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 75.5,
+   "score": 75.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 6.0,
-   "budget_left": 1446.4299999999998,
+   "budget_left": 1396.58,
    "creators": 2151,
    "platforms": [
     "instagram",
@@ -38,7 +38,7 @@
     "max_payout": 100.0,
     "views_to_first_payout": 2000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "73994536-d25c-4577-b351-ddfee2e18586",
@@ -50,7 +50,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 2332.34,
+   "budget_left": 2330.01,
    "creators": 33,
    "platforms": [
     "instagram",
@@ -111,6 +111,42 @@
    "new": false
   },
   {
+   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "title": "Marvel Contest of Champions [GAMING]",
+   "brand": "BloxClips",
+   "category": "Gaming",
+   "score": 46.1,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 5927.11,
+   "creators": 22,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "flags": [],
+   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 10,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
+  {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
@@ -121,7 +157,7 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 14748.63,
+   "budget_left": 14722.68,
    "creators": 10,
    "platforms": [
     "instagram",
@@ -150,14 +186,14 @@
    "title": "Marathon: Symbiosis [Phase 1 \u00b7 Pre-launch]",
    "brand": "Acrune",
    "category": "Gaming",
-   "score": 45.0,
+   "score": 44.9,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2382.17,
-   "creators": 17,
+   "budget_left": 2350.47,
+   "creators": 19,
    "platforms": [
     "instagram",
     "tiktok",
@@ -179,7 +215,7 @@
     "max_payout": 350.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -191,8 +227,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9319.54,
-   "creators": 64,
+   "budget_left": 9298.89,
+   "creators": 65,
    "platforms": [
     "instagram",
     "tiktok",
@@ -227,7 +263,7 @@
     "new"
    ],
    "rate_per_1k": 1.8,
-   "budget_left": 4671.82,
+   "budget_left": 4651.95,
    "creators": 5,
    "platforms": [
     "instagram",
@@ -262,7 +298,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4257.18,
+   "budget_left": 4227.46,
    "creators": 199,
    "platforms": [
     "instagram",
@@ -285,6 +321,41 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1500
    },
+   "new": false
+  },
+  {
+   "id": "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
+   "title": "Stream House LA Clipping| $4k Budget",
+   "brand": "Motion Clipping",
+   "category": "Entertainment",
+   "score": 41.6,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.5,
+   "budget_left": 1207.3200000000002,
+   "creators": 367,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
+   "description": "Clip for Stream House LA and post viral moments across Tiktok, Instagram and YT shorts and get paid ",
+   "flags": [],
+   "brief": "Clip for Stream House LA and post viral moments across Tiktok, Instagram and YT shorts and get paid ",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 4
+   },
+   "tiktok": {
+    "rate_per_1k": 2.5,
+    "min_payout": 3.5,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1400
+   },
    "new": true
   },
   {
@@ -298,8 +369,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 23452.17,
-   "creators": 77,
+   "budget_left": 23426.58,
+   "creators": 78,
    "platforms": [
     "instagram",
     "tiktok",
@@ -328,7 +399,7 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7402.2,
+   "budget_left": 7401.96,
    "creators": 2,
    "platforms": [
     "instagram",
@@ -365,7 +436,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 5990.1,
+   "budget_left": 5989.87,
    "creators": 2,
    "platforms": [
     "instagram",
@@ -382,36 +453,6 @@
     "requirements": 1,
     "references": 1
    },
-   "new": true
-  },
-  {
-   "id": "7bdb9bf1-9f74-4a55-a055-6bece03eadf5",
-   "title": "Venice Saints - Take the Whiskey Official Sound",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 40.1,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 9102.369999999999,
-   "creators": 80,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/7bdb9bf1-9f74-4a55-a055-6bece03eadf5",
-   "description": "Clip the official Take the Whiskey music video by Venice Saints.\nAttach the official sound to every post.\nPost on TikTok, Instagram Reels, or YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the official Take the Whiskey music video by Venice Saints.\\nAttach the official sound to every post.\\nPost on TikTok, Instagram Reels, or YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 1
-   },
    "new": false
   },
   {
@@ -424,7 +465,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 10261.48,
+   "budget_left": 10258.81,
    "creators": 14,
    "platforms": [
     "instagram",
@@ -444,40 +485,6 @@
    "new": false
   },
   {
-   "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
-   "title": "Mini Brands \u2014 Ulta Beauty Clipping",
-   "brand": "Clip Influence",
-   "category": "Entertainment",
-   "score": 38.5,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 5201.07,
-   "creators": 66,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
-   "description": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
-   "flags": [],
-   "brief": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 1.5,
-    "max_payout": 300.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -487,7 +494,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 7045.41,
+   "budget_left": 7027.139999999999,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -554,7 +561,7 @@
     "references": 3
    },
    "listed": true,
-   "budget_left": 5201.07
+   "budget_left": 5099.48
   },
   {
    "id": "4c64eea7-0338-4003-aee2-ce53a9ae2765",
