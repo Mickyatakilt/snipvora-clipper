@@ -1,6 +1,6 @@
 {
- "scanned_at": "2026-12-06 22:00",
- "listed": 106,
+ "scanned_at": "2026-12-07 20:54",
+ "listed": 105,
  "kept": 66,
  "top": [
   {
@@ -8,13 +8,13 @@
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 75.4,
+   "score": 75.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 6.0,
-   "budget_left": 1396.58,
-   "creators": 2151,
+   "budget_left": 1485.92,
+   "creators": 2287,
    "platforms": [
     "instagram",
     "tiktok",
@@ -45,13 +45,13 @@
    "title": "Ella Langley x Kameron Marlowe Clipping",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 52.8,
+   "score": 52.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 2330.01,
-   "creators": 33,
+   "budget_left": 2280.51,
+   "creators": 37,
    "platforms": [
     "instagram",
     "tiktok",
@@ -111,54 +111,18 @@
    "new": false
   },
   {
-   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "title": "Marvel Contest of Champions [GAMING]",
-   "brand": "BloxClips",
-   "category": "Gaming",
-   "score": 46.1,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 5927.11,
-   "creators": 22,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "flags": [],
-   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 10,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": true
-  },
-  {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 45.4,
+   "score": 45.3,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 14722.68,
-   "creators": 10,
+   "budget_left": 14431.93,
+   "creators": 19,
    "platforms": [
     "instagram",
     "tiktok"
@@ -182,53 +146,17 @@
    "new": false
   },
   {
-   "id": "e2b071b6-96a0-4fa8-8f9a-23df436d9016",
-   "title": "Marathon: Symbiosis [Phase 1 \u00b7 Pre-launch]",
-   "brand": "Acrune",
-   "category": "Gaming",
-   "score": 44.9,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 2350.47,
-   "creators": 19,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/e2b071b6-96a0-4fa8-8f9a-23df436d9016",
-   "description": "Clip official Marathon footage from Bungie's Symbiosis update into your own short videos and earn $2 per 1,000 views. Footage and approved music are linked below. Read the rules before you post.",
-   "flags": [],
-   "brief": "Clip official Marathon footage from Bungie's Symbiosis update into your own short videos and earn $2 per 1,000 views. Footage and approved music are linked below. Read the rules before you post.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 5
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 350.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 44.3,
+   "score": 44.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9298.89,
-   "creators": 65,
+   "budget_left": 9098.2,
+   "creators": 71,
    "platforms": [
     "instagram",
     "tiktok",
@@ -253,40 +181,33 @@
    "new": false
   },
   {
-   "id": "d53f84bb-44b2-4f34-97ae-cb8e58dc2bfe",
-   "title": "Marathon Symbiosis Game Clipping ",
-   "brand": "Clip Influence",
-   "category": "Gaming",
-   "score": 44.0,
+   "id": "9def638b-24f1-4610-b520-c78ad7908f64",
+   "title": "Carvana - Radiovana Podcast Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.9,
    "why": [
     "clippable source",
     "new"
    ],
-   "rate_per_1k": 1.8,
-   "budget_left": 4651.95,
-   "creators": 5,
+   "rate_per_1k": 2,
+   "budget_left": 20992.25,
+   "creators": 3,
    "platforms": [
     "instagram",
-    "tiktok",
-    "youtube"
+    "tiktok"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d53f84bb-44b2-4f34-97ae-cb8e58dc2bfe",
-   "description": "Earn $1.80 per 1,000 verified views clipping official Bungie footage for Marathon: Symbiosis. Build hype for the December 8 update and free week by featuring Expedition PvE, Bishop, new gear, 3v3 Deathmatch, developer insights, and squad ga",
+   "url": "https://contentrewards.com/c/campaigns/9def638b-24f1-4610-b520-c78ad7908f64",
+   "description": "Watch the full Radiovana video (about 10 minutes).\nClip the best moments: funny, talk-worthy, or where Carvana comes up.\nEach clip must make sense on its own.\nGrab attention fast. Make people want the full video.\nMix 3 kinds of clips: brand",
    "flags": [],
-   "brief": "Earn $1.80 per 1,000 verified views clipping official Bungie footage for Marathon: Symbiosis. Build hype for the December 8 update and free week by featuring Expedition PvE, Bishop, new gear, 3v3 Deathmatch, developer insights, and squad gameplay.",
+   "brief": "Watch the full Radiovana video (about 10 minutes).\\nClip the best moments: funny, talk-worthy, or where Carvana comes up.\\nEach clip must make sense on its own.\\nGrab attention fast. Make people want the full video.\\nMix 3 kinds of clips: branded, Q&A, and unhinged.\\nPost to TikTok and Instagram.\\n",
    "hidden_counts": {
     "rules": 0,
-    "requirements": 1,
-    "references": 3
+    "requirements": 0,
+    "references": 1
    },
-   "tiktok": {
-    "rate_per_1k": 1.8,
-    "min_payout": 1.8,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
+   "new": true
   },
   {
    "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
@@ -298,7 +219,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4227.46,
+   "budget_left": 4222.16,
    "creators": 199,
    "platforms": [
     "instagram",
@@ -333,7 +254,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1207.3200000000002,
+   "budget_left": 1196.4499999999998,
    "creators": 367,
    "platforms": [
     "instagram",
@@ -356,21 +277,21 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1400
    },
-   "new": true
+   "new": false
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.3,
+   "score": 41.1,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 23426.58,
-   "creators": 78,
+   "budget_left": 21454.41,
+   "creators": 88,
    "platforms": [
     "instagram",
     "tiktok",
@@ -393,14 +314,14 @@
    "title": "$$7,500 Emiru Clipping Campaign",
    "brand": "Reach",
    "category": "Streamer",
-   "score": 40.6,
+   "score": 40.4,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7401.96,
-   "creators": 2,
+   "budget_left": 6832.36,
+   "creators": 9,
    "platforms": [
     "instagram",
     "tiktok",
@@ -436,7 +357,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 5989.87,
+   "budget_left": 5976.35,
    "creators": 2,
    "platforms": [
     "instagram",
@@ -465,8 +386,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 10258.81,
-   "creators": 14,
+   "budget_left": 10144.17,
+   "creators": 13,
    "platforms": [
     "instagram",
     "tiktok",
@@ -485,16 +406,50 @@
    "new": false
   },
   {
+   "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "title": "Mini Brands \u2014 Ulta Beauty Clipping",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "score": 38.3,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 4541.74,
+   "creators": 71,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "description": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
+   "flags": [],
+   "brief": "Get paid $1.50-1.75/thousand views to clip for the Mini Brands \u2014 Ulta Beauty. Goal is to bring awareness to the Mini Brands x Ulta Series 2 Launch. Create viral clips and get paid!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 1.5,
+    "max_payout": 300.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
+  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
    "category": "Personal Brand",
-   "score": 26.2,
+   "score": 26.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 7027.139999999999,
+   "budget_left": 6828.48,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -520,6 +475,43 @@
     "views_to_first_payout": 10000
    },
    "new": false
+  },
+  {
+   "id": "510b0802-4667-42f9-a678-cc7dee405ee2",
+   "title": "Double Coverage Podcast",
+   "brand": "Reach",
+   "category": "Podcasts",
+   "score": 23.4,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 0.8,
+   "budget_left": 6134.8099999999995,
+   "creators": 1265,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/510b0802-4667-42f9-a678-cc7dee405ee2",
+   "description": "Content must be from the Double Coverage x Shannon Briggs Podcast.\n\nRead the rules and requirements here:\nhttps://reachclipping.com/DoubleCoverage",
+   "flags": [],
+   "brief": "Content must be from the Double Coverage x Shannon Briggs Podcast.\\n\\nRead the rules and requirements here:\\nhttps://reachclipping.com/DoubleCoverage",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 0.8,
+    "min_payout": 8.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
   }
  ],
  "watch": [
@@ -561,7 +553,7 @@
     "references": 3
    },
    "listed": true,
-   "budget_left": 5099.48
+   "budget_left": 4541.74
   },
   {
    "id": "4c64eea7-0338-4003-aee2-ce53a9ae2765",
