@@ -1,6 +1,6 @@
 {
- "scanned_at": "2026-12-07 20:54",
- "listed": 105,
+ "scanned_at": "2026-12-08 03:42",
+ "listed": 106,
  "kept": 66,
  "top": [
   {
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 6.0,
-   "budget_left": 1485.92,
+   "budget_left": 1430.06,
    "creators": 2287,
    "platforms": [
     "instagram",
@@ -50,7 +50,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 2280.51,
+   "budget_left": 2279.34,
    "creators": 37,
    "platforms": [
     "instagram",
@@ -121,8 +121,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 14431.93,
-   "creators": 19,
+   "budget_left": 14376.56,
+   "creators": 20,
    "platforms": [
     "instagram",
     "tiktok"
@@ -155,7 +155,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9098.2,
+   "budget_left": 9086.44,
    "creators": 71,
    "platforms": [
     "instagram",
@@ -191,7 +191,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 20992.25,
+   "budget_left": 20992.21,
    "creators": 3,
    "platforms": [
     "instagram",
@@ -207,7 +207,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
@@ -219,7 +219,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4222.16,
+   "budget_left": 4218.24,
    "creators": 199,
    "platforms": [
     "instagram",
@@ -249,13 +249,13 @@
    "title": "Stream House LA Clipping| $4k Budget",
    "brand": "Motion Clipping",
    "category": "Entertainment",
-   "score": 41.6,
+   "score": 41.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1196.4499999999998,
-   "creators": 367,
+   "budget_left": 1217.21,
+   "creators": 372,
    "platforms": [
     "instagram",
     "tiktok",
@@ -290,7 +290,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 21454.41,
+   "budget_left": 21436.16,
    "creators": 88,
    "platforms": [
     "instagram",
@@ -320,7 +320,7 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6832.36,
+   "budget_left": 6828.62,
    "creators": 9,
    "platforms": [
     "instagram",
@@ -357,8 +357,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 5976.35,
-   "creators": 2,
+   "budget_left": 5925.01,
+   "creators": 5,
    "platforms": [
     "instagram",
     "tiktok",
@@ -377,6 +377,42 @@
    "new": false
   },
   {
+   "id": "88bfdcd5-491d-4d0f-a403-e154fdd5685c",
+   "title": "superbot: uncensored AI, post our ready-made ads",
+   "brand": "superbot",
+   "category": "Technology",
+   "score": 40.2,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 1277.29,
+   "creators": 16,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/88bfdcd5-491d-4d0f-a403-e154fdd5685c",
+   "description": "superbot is uncensored AI: ask anything. Post one of our five ready-made superbot ads, attached under Reference materials, as is or in your own edit, with your tracked link to superbot.gg/chat. Every clip must use one of these ads.",
+   "flags": [],
+   "brief": "superbot is uncensored AI: ask anything. Post one of our five ready-made superbot ads, attached under Reference materials, as is or in your own edit, with your tracked link to superbot.gg/chat. Every clip must use one of these ads.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 8
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 1.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 500
+   },
+   "new": true
+  },
+  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -386,8 +422,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 10144.17,
-   "creators": 13,
+   "budget_left": 10141.78,
+   "creators": 15,
    "platforms": [
     "instagram",
     "tiktok",
@@ -415,7 +451,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 4541.74,
+   "budget_left": 4509.85,
    "creators": 71,
    "platforms": [
     "instagram",
@@ -437,7 +473,7 @@
     "max_payout": 300.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
@@ -449,7 +485,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 6828.48,
+   "budget_left": 6800.57,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -475,43 +511,6 @@
     "views_to_first_payout": 10000
    },
    "new": false
-  },
-  {
-   "id": "510b0802-4667-42f9-a678-cc7dee405ee2",
-   "title": "Double Coverage Podcast",
-   "brand": "Reach",
-   "category": "Podcasts",
-   "score": 23.4,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 0.8,
-   "budget_left": 6134.8099999999995,
-   "creators": 1265,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/510b0802-4667-42f9-a678-cc7dee405ee2",
-   "description": "Content must be from the Double Coverage x Shannon Briggs Podcast.\n\nRead the rules and requirements here:\nhttps://reachclipping.com/DoubleCoverage",
-   "flags": [],
-   "brief": "Content must be from the Double Coverage x Shannon Briggs Podcast.\\n\\nRead the rules and requirements here:\\nhttps://reachclipping.com/DoubleCoverage",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 0.8,
-    "min_payout": 8.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 10000
-   },
-   "new": true
   }
  ],
  "watch": [
@@ -553,7 +552,7 @@
     "references": 3
    },
    "listed": true,
-   "budget_left": 4541.74
+   "budget_left": 4509.85
   },
   {
    "id": "4c64eea7-0338-4003-aee2-ce53a9ae2765",
