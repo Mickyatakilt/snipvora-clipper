@@ -83,13 +83,17 @@
   "url": "https://www.tiktok.com/@snipvora/video/7706096221127232789",
   "postedAt": "2026-11-09T09:09:00.000Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/4bb64122-7cce-46a3-960a-e2847754bf1a",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-09T09:09:00Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261108-1122-4bb64122/ltk_post2.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7706098710425439508",
   "postedAt": "2026-11-09T09:19:44.299Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/4bb64122-7cce-46a3-960a-e2847754bf1a",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-09T09:19:44Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261110-1300-db285bc6/wz_post1.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7706541953676053767",
