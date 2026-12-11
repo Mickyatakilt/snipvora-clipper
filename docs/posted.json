@@ -99,25 +99,33 @@
   "url": "https://www.tiktok.com/@snipvora/video/7706541953676053767",
   "postedAt": "2026-11-10T13:59:50.000Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/db285bc6-9a06-43ff-ae4b-4b5ebf149b8b",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-10T13:59:50Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261110-1300-db285bc6/wz_post2.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7706544192159501588",
   "postedAt": "2026-11-10T14:05:00.000Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/db285bc6-9a06-43ff-ae4b-4b5ebf149b8b",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-10T14:05:00Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261111-0829-db285bc6/wz_post3.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7706829539548073222",
   "postedAt": "2026-11-11T08:31:40Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/db285bc6-9a06-43ff-ae4b-4b5ebf149b8b",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-11T08:31:40Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261111-0829-db285bc6/wz_post4.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7706829928729218312",
   "postedAt": "2026-11-11T08:37:10Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/db285bc6-9a06-43ff-ae4b-4b5ebf149b8b",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-11T08:37:10Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261114-1915-42086467/ring_post1.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7708061119440538887",
