@@ -1,21 +1,21 @@
 {
- "scanned_at": "2026-12-10 05:11",
- "listed": 80,
- "kept": 51,
+ "scanned_at": "2026-12-11 00:25",
+ "listed": 74,
+ "kept": 49,
  "top": [
   {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 46.9,
+   "score": 46.8,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 13506.94,
-   "creators": 46,
+   "budget_left": 13157.8,
+   "creators": 53,
    "platforms": [
     "instagram",
     "tiktok"
@@ -78,14 +78,14 @@
    "title": "Marvel Contest of Champions [GAMING]",
    "brand": "BloxClips",
    "category": "Gaming",
-   "score": 45.2,
+   "score": 44.8,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5407.62,
-   "creators": 104,
+   "budget_left": 5195.98,
+   "creators": 130,
    "platforms": [
     "instagram",
     "tiktok",
@@ -114,14 +114,14 @@
    "title": "Marathon: Symbiosis [Phase 2 \u00b7 Open Play Week]",
    "brand": "Acrune",
    "category": "Gaming",
-   "score": 44.5,
+   "score": 44.4,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3331.7799999999997,
-   "creators": 103,
+   "budget_left": 3383.4700000000003,
+   "creators": 115,
    "platforms": [
     "instagram",
     "tiktok",
@@ -150,13 +150,13 @@
    "title": "ZURU Girls Christmas \ud83c\udf81 Clipping",
    "brand": "Clip Influence",
    "category": "Entertainment",
-   "score": 44.5,
+   "score": 44.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 8594.8,
-   "creators": 26,
+   "budget_left": 7987.45,
+   "creators": 30,
    "platforms": [
     "instagram",
     "tiktok"
@@ -184,13 +184,13 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 44.0,
+   "score": 43.9,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 8347.52,
-   "creators": 77,
+   "budget_left": 8187.96,
+   "creators": 83,
    "platforms": [
     "instagram",
     "tiktok",
@@ -215,42 +215,6 @@
    "new": false
   },
   {
-   "id": "d53f84bb-44b2-4f34-97ae-cb8e58dc2bfe",
-   "title": "Marathon Symbiosis Game Phase 2 Clipping ",
-   "brand": "Clip Influence",
-   "category": "Gaming",
-   "score": 43.6,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.8,
-   "budget_left": 3650.74,
-   "creators": 9,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d53f84bb-44b2-4f34-97ae-cb8e58dc2bfe",
-   "description": "Get paid $1.80 per 1,000 views to post clips for Marathon : Symbiosis Phase 2. Show off the new update and let gamers know they can download and play Marathon for free until December 15.",
-   "flags": [],
-   "brief": "Get paid $1.80 per 1,000 views to post clips for Marathon : Symbiosis Phase 2. Show off the new update and let gamers know they can download and play Marathon for free until December 15.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 1.8,
-    "min_payout": 1.8,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": true
-  },
-  {
    "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
    "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
    "brand": "Clipping Culture",
@@ -261,8 +225,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 24000,
-   "creators": 0,
+   "budget_left": 23992.62,
+   "creators": 1,
    "platforms": [
     "instagram",
     "tiktok",
@@ -285,14 +249,14 @@
    "title": "Blizzard - Overwatch Season 6 and Hudson Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.1,
+   "score": 40.6,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17929.989999999998,
-   "creators": 64,
+   "budget_left": 15828.91,
+   "creators": 103,
    "platforms": [
     "instagram",
     "tiktok",
@@ -315,14 +279,14 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 40.0,
+   "score": 39.9,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 5072.15,
-   "creators": 10,
+   "budget_left": 4922.53,
+   "creators": 15,
    "platforms": [
     "instagram",
     "tiktok",
@@ -345,14 +309,14 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.8,
+   "score": 39.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 20729.63,
-   "creators": 218,
+   "budget_left": 20302.59,
+   "creators": 247,
    "platforms": [
     "instagram",
     "tiktok",
@@ -371,54 +335,17 @@
    "new": false
   },
   {
-   "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
-   "title": "$$7,500 Emiru Clipping Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "score": 39.8,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 4929.969999999999,
-   "creators": 26,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
-   "description": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \"Resources\".\n\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
-   "flags": [],
-   "brief": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \\\"Resources\\\".\\n\\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 20.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 10000
-   },
-   "new": false
-  },
-  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 38.8,
+   "score": 38.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9704.17,
-   "creators": 15,
+   "budget_left": 9611.61,
+   "creators": 20,
    "platforms": [
     "instagram",
     "tiktok",
@@ -437,6 +364,76 @@
    "new": false
   },
   {
+   "id": "b0614c84-a926-4237-bf28-6ba7f768d436",
+   "title": "$$15,000 CORE GAMING Campaign",
+   "brand": "Reach",
+   "category": "Streamer",
+   "score": 31.8,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.0,
+   "budget_left": 19217.72,
+   "creators": 5,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436",
+   "description": "Content must be sourced from Adapt, Silky or Jasontheween's new Fortnite Chapter 8 streams on Dec 6th (stream links under resources).\n\nRules & Requirements: https://reachclipping.com/COREGAMING",
+   "flags": [],
+   "brief": "Content must be sourced from Adapt, Silky or Jasontheween's new Fortnite Chapter 8 streams on Dec 6th (stream links under resources).\\n\\nRules & Requirements: https://reachclipping.com/COREGAMING",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 4
+   },
+   "tiktok": {
+    "rate_per_1k": 1.0,
+    "min_payout": 10.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
+  },
+  {
+   "id": "6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
+   "title": "GTA Clips",
+   "brand": "ArthurTV",
+   "category": "Gaming",
+   "score": 30.9,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 4262.53,
+   "creators": 3,
+   "platforms": [
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
+   "description": "Create clips from my GTA gameplay available on https://www.youtube.com/playlist?list=PLV__4Y8TzIQ8",
+   "flags": [],
+   "brief": "Create clips from my GTA gameplay available on https://www.youtube.com/playlist?list=PLV__4Y8TzIQ8",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 15.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
+  },
+  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -446,7 +443,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 5802.119999999999,
+   "budget_left": 5629.16,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -478,12 +475,12 @@
    "title": "John Furrier + NYSE/theCUBE",
    "brand": "ReelsBuilder",
    "category": "Technology",
-   "score": 18.4,
+   "score": 18.8,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 0.25,
-   "budget_left": 664.6800000000003,
+   "budget_left": 913.3800000000001,
    "creators": 54,
    "platforms": [
     "facebook",
