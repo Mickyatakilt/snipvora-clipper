@@ -1,21 +1,21 @@
 {
- "scanned_at": "2026-12-12 07:10",
- "listed": 77,
- "kept": 54,
+ "scanned_at": "2026-12-12 23:14",
+ "listed": 79,
+ "kept": 49,
  "top": [
   {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 46.6,
+   "score": 46.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 12128.67,
-   "creators": 63,
+   "budget_left": 11662.68,
+   "creators": 69,
    "platforms": [
     "instagram",
     "tiktok"
@@ -46,7 +46,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2100.8300000000004,
+   "budget_left": 2094.1000000000004,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -74,42 +74,6 @@
    "new": false
   },
   {
-   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "title": "Marvel Contest of Champions [GAMING]",
-   "brand": "BloxClips",
-   "category": "Gaming",
-   "score": 44.6,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 4947.24,
-   "creators": 152,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "flags": [],
-   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 10,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
    "id": "1926b9eb-51bf-4bb3-a3af-4a0799e738fb",
    "title": "VALORANT Clipping ",
    "brand": "Clip Influence",
@@ -120,7 +84,7 @@
     "new"
    ],
    "rate_per_1k": 1.8,
-   "budget_left": 7487.11,
+   "budget_left": 7485.52,
    "creators": 1,
    "platforms": [
     "instagram",
@@ -150,13 +114,13 @@
    "title": "ZURU Girls Christmas \ud83c\udf81 Clipping",
    "brand": "Clip Influence",
    "category": "Entertainment",
-   "score": 44.2,
+   "score": 44.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7369.55,
-   "creators": 39,
+   "budget_left": 6800.75,
+   "creators": 44,
    "platforms": [
     "instagram",
     "tiktok"
@@ -180,6 +144,42 @@
    "new": false
   },
   {
+   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "title": "Marvel Contest of Champions [GAMING]",
+   "brand": "BloxClips",
+   "category": "Gaming",
+   "score": 44.1,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 4376.71,
+   "creators": 182,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "flags": [],
+   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 10,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
+   },
+   "new": false
+  },
+  {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
@@ -189,8 +189,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7822.52,
-   "creators": 86,
+   "budget_left": 7698.25,
+   "creators": 89,
    "platforms": [
     "instagram",
     "tiktok",
@@ -219,14 +219,14 @@
    "title": "Marathon: Symbiosis [Phase 2 \u00b7 Open Play Week]",
    "brand": "Acrune",
    "category": "Gaming",
-   "score": 43.6,
+   "score": 43.1,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2760.32,
-   "creators": 176,
+   "budget_left": 2423.18,
+   "creators": 210,
    "platforms": [
     "instagram",
     "tiktok",
@@ -251,6 +251,36 @@
    "new": false
   },
   {
+   "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
+   "title": "Spyro A Realm Beyond - Reveal Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 42.8,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 40948.8,
+   "creators": 8,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c",
+   "description": "Clip the official reveal footage of Spyro: A Realm Beyond.\nShow how good the gameplay looks.\nShow how beautiful Emestria, the new world, looks.\nUse footage of the new game only.\nPost to TikTok, Instagram Reels, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the official reveal footage of Spyro: A Realm Beyond.\\nShow how good the gameplay looks.\\nShow how beautiful Emestria, the new world, looks.\\nUse footage of the new game only.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": true
+  },
+  {
    "id": "a653485c-cee6-491f-92ea-9dd089eb3de9",
    "title": "CoreBoys x Gentle Monster",
    "brand": "Clip Farm",
@@ -261,8 +291,8 @@
     "new"
    ],
    "rate_per_1k": 1.25,
-   "budget_left": 80000,
-   "creators": 0,
+   "budget_left": 79996.61,
+   "creators": 1,
    "platforms": [
     "instagram",
     "tiktok",
@@ -298,7 +328,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 4607.78,
+   "budget_left": 4475.42,
    "creators": 18,
    "platforms": [
     "instagram",
@@ -322,14 +352,14 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.4,
+   "score": 39.2,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 19795.21,
-   "creators": 248,
+   "budget_left": 18734.260000000002,
+   "creators": 257,
    "platforms": [
     "instagram",
     "tiktok",
@@ -357,7 +387,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9484.74,
+   "budget_left": 9446.52,
    "creators": 19,
    "platforms": [
     "instagram",
@@ -381,14 +411,14 @@
    "title": "Blizzard - Overwatch Season 6 and Hudson Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 38.7,
+   "score": 38.2,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 11196.33,
-   "creators": 249,
+   "budget_left": 8787.04,
+   "creators": 266,
    "platforms": [
     "instagram",
     "tiktok",
@@ -407,6 +437,42 @@
    "new": false
   },
   {
+   "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
+   "title": "$$7,500 Emiru Clipping Campaign",
+   "brand": "Reach",
+   "category": "Streamer",
+   "score": 36.8,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 2731.9300000000003,
+   "creators": 52,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
+   "description": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \"Resources\".\n\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
+   "flags": [],
+   "brief": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \\\"Resources\\\".\\n\\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 20.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
+  },
+  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -416,7 +482,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 5434.639999999999,
+   "budget_left": 5294.950000000001,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -440,80 +506,6 @@
     "min_payout": 10.0,
     "max_payout": 100.0,
     "views_to_first_payout": 10000
-   },
-   "new": false
-  },
-  {
-   "id": "4ea59b0e-dce1-4e30-bec6-f80164410c89",
-   "title": "Double Coverage Podcast",
-   "brand": "Reach",
-   "category": "Podcasts",
-   "score": 22.7,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 0.75,
-   "budget_left": 5384.219999999999,
-   "creators": 1285,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/4ea59b0e-dce1-4e30-bec6-f80164410c89",
-   "description": "Content must be from the Double Coverage x Sean O'Malley Podcast.\n\nRead the rules and requirements here:\nhttps://reachclipping.com/SeanOMalley",
-   "flags": [],
-   "brief": "Content must be from the Double Coverage x Sean O'Malley Podcast.\\n\\nRead the rules and requirements here:\\nhttps://reachclipping.com/SeanOMalley",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 0.75,
-    "min_payout": 7.5,
-    "max_payout": 250.0,
-    "views_to_first_payout": 10000
-   },
-   "new": true
-  },
-  {
-   "id": "10b9e68d-6004-4730-a741-4b5b37ae0a20",
-   "title": "John Furrier + NYSE/theCUBE",
-   "brand": "ReelsBuilder",
-   "category": "Technology",
-   "score": 18.7,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 0.25,
-   "budget_left": 872.8100000000004,
-   "creators": 62,
-   "platforms": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/10b9e68d-6004-4730-a741-4b5b37ae0a20",
-   "description": "Amplify John Furrier\u2019s voice through standout clips from theCUBE. Turn his sharpest insights, bold takes, and compelling conversations into engaging short-form videos that reach new audiences and strengthen his influence across tech, AI, an",
-   "flags": [],
-   "brief": "Amplify John Furrier\u2019s voice through standout clips from theCUBE. Turn his sharpest insights, bold takes, and compelling conversations into engaging short-form videos that reach new audiences and strengthen his influence across tech, AI, and business.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 5
-   },
-   "tiktok": {
-    "rate_per_1k": 0.25,
-    "min_payout": 1.0,
-    "max_payout": 50.0,
-    "views_to_first_payout": 4000
    },
    "new": false
   }
