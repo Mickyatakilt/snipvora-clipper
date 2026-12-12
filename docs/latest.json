@@ -1,21 +1,21 @@
 {
- "scanned_at": "2026-12-12 00:39",
- "listed": 76,
- "kept": 53,
+ "scanned_at": "2026-12-12 07:10",
+ "listed": 77,
+ "kept": 54,
  "top": [
   {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 46.7,
+   "score": 46.6,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 12333.39,
-   "creators": 57,
+   "budget_left": 12128.67,
+   "creators": 63,
    "platforms": [
     "instagram",
     "tiktok"
@@ -43,11 +43,11 @@
    "title": "Stylit AI Outfit App | Up to $1,000 per Video",
    "brand": "Gorka Studio",
    "category": "Fashion",
-   "score": 46.1,
+   "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2992.4700000000003,
-   "creators": 36,
+   "budget_left": 2100.8300000000004,
+   "creators": 38,
    "platforms": [
     "instagram",
     "tiktok",
@@ -74,42 +74,6 @@
    "new": false
   },
   {
-   "id": "1926b9eb-51bf-4bb3-a3af-4a0799e738fb",
-   "title": "VALORANT Clipping ",
-   "brand": "Clip Influence",
-   "category": "Gaming",
-   "score": 44.6,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.8,
-   "budget_left": 7495.85,
-   "creators": 1,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/1926b9eb-51bf-4bb3-a3af-4a0799e738fb",
-   "description": "Create viral clips for VALORANT and earn $1.80 per 1,000 views! Build hype around the upcoming OPERATION NIGHTFALL short film through Fade\u2019s new look, mysterious past, lore theories, cinematic edits, and creator reactions.",
-   "flags": [],
-   "brief": "Create viral clips for VALORANT and earn $1.80 per 1,000 views! Build hype around the upcoming OPERATION NIGHTFALL short film through Fade\u2019s new look, mysterious past, lore theories, cinematic edits, and creator reactions.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 1.8,
-    "min_payout": 1.8,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": true
-  },
-  {
    "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
    "title": "Marvel Contest of Champions [GAMING]",
    "brand": "BloxClips",
@@ -120,7 +84,7 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4955.53,
+   "budget_left": 4947.24,
    "creators": 152,
    "platforms": [
     "instagram",
@@ -146,6 +110,42 @@
    "new": false
   },
   {
+   "id": "1926b9eb-51bf-4bb3-a3af-4a0799e738fb",
+   "title": "VALORANT Clipping ",
+   "brand": "Clip Influence",
+   "category": "Gaming",
+   "score": 44.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.8,
+   "budget_left": 7487.11,
+   "creators": 1,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/1926b9eb-51bf-4bb3-a3af-4a0799e738fb",
+   "description": "Create viral clips for VALORANT and earn $1.80 per 1,000 views! Build hype around the upcoming OPERATION NIGHTFALL short film through Fade\u2019s new look, mysterious past, lore theories, cinematic edits, and creator reactions.",
+   "flags": [],
+   "brief": "Create viral clips for VALORANT and earn $1.80 per 1,000 views! Build hype around the upcoming OPERATION NIGHTFALL short film through Fade\u2019s new look, mysterious past, lore theories, cinematic edits, and creator reactions.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 1.8,
+    "min_payout": 1.8,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
+   },
+   "new": false
+  },
+  {
    "id": "0c020eb7-9d07-4866-b4ae-9a9dd22d088a",
    "title": "ZURU Girls Christmas \ud83c\udf81 Clipping",
    "brand": "Clip Influence",
@@ -155,7 +155,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7441.65,
+   "budget_left": 7369.55,
    "creators": 39,
    "platforms": [
     "instagram",
@@ -189,7 +189,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 7845.41,
+   "budget_left": 7822.52,
    "creators": 86,
    "platforms": [
     "instagram",
@@ -225,8 +225,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2848.18,
-   "creators": 174,
+   "budget_left": 2760.32,
+   "creators": 176,
    "platforms": [
     "instagram",
     "tiktok",
@@ -285,7 +285,7 @@
     "max_payout": 750.0,
     "views_to_first_payout": 2000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "da1b48e8-d67c-43ad-8518-93ac6fa936f4",
@@ -298,7 +298,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 4639.05,
+   "budget_left": 4607.78,
    "creators": 18,
    "platforms": [
     "instagram",
@@ -328,7 +328,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 19935.38,
+   "budget_left": 19795.21,
    "creators": 248,
    "platforms": [
     "instagram",
@@ -357,7 +357,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9492.36,
+   "budget_left": 9484.74,
    "creators": 19,
    "platforms": [
     "instagram",
@@ -387,8 +387,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 11517.98,
-   "creators": 246,
+   "budget_left": 11196.33,
+   "creators": 249,
    "platforms": [
     "instagram",
     "tiktok",
@@ -407,42 +407,6 @@
    "new": false
   },
   {
-   "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
-   "title": "$$7,500 Emiru Clipping Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "score": 36.8,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 2674.34,
-   "creators": 53,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
-   "description": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \"Resources\".\n\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
-   "flags": [],
-   "brief": "Content must be sourced from Emiru or ExtraEmily's streams on November 29th. Footage from both streams is linked under \\\"Resources\\\".\\n\\nRULES & REQUIREMENTS: https://reachclipping.com/Emiru",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 20.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 10000
-   },
-   "new": true
-  },
-  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -452,7 +416,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 5441.950000000001,
+   "budget_left": 5434.639999999999,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -480,17 +444,54 @@
    "new": false
   },
   {
+   "id": "4ea59b0e-dce1-4e30-bec6-f80164410c89",
+   "title": "Double Coverage Podcast",
+   "brand": "Reach",
+   "category": "Podcasts",
+   "score": 22.7,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 0.75,
+   "budget_left": 5384.219999999999,
+   "creators": 1285,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/4ea59b0e-dce1-4e30-bec6-f80164410c89",
+   "description": "Content must be from the Double Coverage x Sean O'Malley Podcast.\n\nRead the rules and requirements here:\nhttps://reachclipping.com/SeanOMalley",
+   "flags": [],
+   "brief": "Content must be from the Double Coverage x Sean O'Malley Podcast.\\n\\nRead the rules and requirements here:\\nhttps://reachclipping.com/SeanOMalley",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 0.75,
+    "min_payout": 7.5,
+    "max_payout": 250.0,
+    "views_to_first_payout": 10000
+   },
+   "new": true
+  },
+  {
    "id": "10b9e68d-6004-4730-a741-4b5b37ae0a20",
    "title": "John Furrier + NYSE/theCUBE",
    "brand": "ReelsBuilder",
    "category": "Technology",
-   "score": 18.6,
+   "score": 18.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 0.25,
-   "budget_left": 781.4499999999998,
-   "creators": 61,
+   "budget_left": 872.8100000000004,
+   "creators": 62,
    "platforms": [
     "facebook",
     "instagram",
