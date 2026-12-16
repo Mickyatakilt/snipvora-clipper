@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-16 03:01",
- "listed": 80,
- "kept": 55,
+ "scanned_at": "2026-12-16 07:06",
+ "listed": 81,
+ "kept": 56,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
@@ -13,8 +13,8 @@
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1568.3000000000002,
-   "creators": 2630,
+   "budget_left": 1564.58,
+   "creators": 2634,
    "platforms": [
     "instagram",
     "tiktok",
@@ -41,6 +41,42 @@
    "new": false
   },
   {
+   "id": "cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
+   "title": "Perplexity Rohith x Joe Rogan ",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "score": 47.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 15763.48,
+   "creators": 0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
+   "description": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
+   "flags": [],
+   "brief": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "title": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
@@ -50,7 +86,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4122.620000000001,
+   "budget_left": 4121.780000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -73,7 +109,7 @@
     "max_payout": 500.0,
     "views_to_first_payout": 2000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -83,7 +119,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2061.3700000000003,
+   "budget_left": 2061.3500000000004,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -120,7 +156,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10831.23,
+   "budget_left": 10750.630000000001,
    "creators": 82,
    "platforms": [
     "instagram",
@@ -154,7 +190,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6267.36,
+   "budget_left": 6250.95,
    "creators": 101,
    "platforms": [
     "instagram",
@@ -189,7 +225,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1963.12,
+   "budget_left": 1963.07,
    "creators": 35,
    "platforms": [
     "instagram",
@@ -215,17 +251,47 @@
    "new": false
   },
   {
+   "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
+   "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 22859.61,
+   "creators": 43,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
+   "description": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 2,
+    "requirements": 0,
+    "references": 2
+   },
+   "new": false
+  },
+  {
    "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
    "title": "Atomic Heart: The CUBE - Trailer Reaction",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.7,
+   "score": 41.6,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 16743.64,
-   "creators": 95,
+   "budget_left": 16563.43,
+   "creators": 106,
    "platforms": [
     "instagram",
     "tiktok",
@@ -247,71 +313,6 @@
     "max_payout": 350.0,
     "views_to_first_payout": 1250
    },
-   "new": true
-  },
-  {
-   "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
-   "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.6,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 22859.69,
-   "creators": 43,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
-   "description": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
-   "new": false
-  },
-  {
-   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
-   "brand": "creatorXchange",
-   "category": "Health & Wellness",
-   "score": 41.3,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 4107.59,
-   "creators": 256,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
-   "flags": [],
-   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
-   },
    "new": false
   },
   {
@@ -324,7 +325,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9213.42,
+   "budget_left": 9202.24,
    "creators": 16,
    "platforms": [
     "instagram",
@@ -354,7 +355,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 12183.76,
+   "budget_left": 12177.46,
    "creators": 15,
    "platforms": [
     "instagram",
@@ -371,7 +372,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
@@ -384,7 +385,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 34730.79,
+   "budget_left": 34620.91,
    "creators": 165,
    "platforms": [
     "instagram",
@@ -401,7 +402,7 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
@@ -413,7 +414,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17831.06,
+   "budget_left": 17829.510000000002,
    "creators": 281,
    "platforms": [
     "instagram",
@@ -442,7 +443,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2542.47,
+   "budget_left": 2537.46,
    "creators": 40,
    "platforms": [
     "instagram",
@@ -471,7 +472,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4524.34,
+   "budget_left": 4518.509999999998,
    "creators": 37,
    "platforms": [
     "facebook",
