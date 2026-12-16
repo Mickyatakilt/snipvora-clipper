@@ -1,19 +1,19 @@
 {
- "scanned_at": "2026-12-16 18:09",
- "listed": 80,
- "kept": 55,
+ "scanned_at": "2026-12-16 22:16",
+ "listed": 77,
+ "kept": 53,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 55.7,
+   "score": 55.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1678.75,
+   "budget_left": 1627.1,
    "creators": 2680,
    "platforms": [
     "instagram",
@@ -86,7 +86,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4052.8100000000004,
+   "budget_left": 4052.2200000000003,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -119,7 +119,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2058.6900000000005,
+   "budget_left": 2054.7200000000003,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -156,7 +156,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10545.77,
+   "budget_left": 10438.41,
    "creators": 85,
    "platforms": [
     "instagram",
@@ -190,8 +190,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6030.57,
-   "creators": 102,
+   "budget_left": 6065.13,
+   "creators": 101,
    "platforms": [
     "instagram",
     "tiktok",
@@ -225,7 +225,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1962.98,
+   "budget_left": 1962.92,
    "creators": 35,
    "platforms": [
     "instagram",
@@ -251,42 +251,6 @@
    "new": false
   },
   {
-   "id": "1a02ce97-1e93-43fb-bc4c-c8a582bad3f1",
-   "title": "VALORANT  \u00b7  Multi Angle Content",
-   "brand": "The Clip Ship",
-   "category": "Gaming",
-   "score": 42.0,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.8,
-   "budget_left": 1042.08,
-   "creators": 3,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/1a02ce97-1e93-43fb-bc4c-c8a582bad3f1",
-   "description": "Create engaging VALORANT clips using approved gameplay, character moments and existing content. Focus on entertaining edits, interesting details, and moments that get viewers to react and discuss.",
-   "flags": [],
-   "brief": "Create engaging VALORANT clips using approved gameplay, character moments and existing content. Focus on entertaining edits, interesting details, and moments that get viewers to react and discuss.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.8,
-    "min_payout": 3.6,
-    "max_payout": 300.0,
-    "views_to_first_payout": 2000
-   },
-   "new": true
-  },
-  {
    "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
    "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
    "brand": "Clipping Culture",
@@ -297,7 +261,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 22836.34,
+   "budget_left": 22836.28,
    "creators": 48,
    "platforms": [
     "instagram",
@@ -321,13 +285,13 @@
    "title": "Atomic Heart: The CUBE - Trailer Reaction",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.5,
+   "score": 41.3,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 16156.44,
-   "creators": 117,
+   "budget_left": 14149.869999999999,
+   "creators": 119,
    "platforms": [
     "instagram",
     "tiktok",
@@ -352,6 +316,41 @@
    "new": false
   },
   {
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "category": "Health & Wellness",
+   "score": 41.3,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 4052.39,
+   "creators": 257,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
+   "flags": [],
+   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -361,7 +360,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9123.54,
+   "budget_left": 9100.17,
    "creators": 17,
    "platforms": [
     "instagram",
@@ -391,7 +390,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 31460.809999999998,
+   "budget_left": 31323.33,
    "creators": 223,
    "platforms": [
     "instagram",
@@ -420,7 +419,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2527.07,
+   "budget_left": 2524.71,
    "creators": 40,
    "platforms": [
     "instagram",
@@ -449,7 +448,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17709.37,
+   "budget_left": 17706.25,
    "creators": 292,
    "platforms": [
     "instagram",
@@ -473,12 +472,12 @@
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
    "category": "Personal Brand",
-   "score": 25.6,
+   "score": 25.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4368.77,
+   "budget_left": 4359.189999999999,
    "creators": 37,
    "platforms": [
     "facebook",
