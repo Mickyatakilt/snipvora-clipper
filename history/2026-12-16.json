@@ -1,20 +1,20 @@
 {
- "scanned_at": "2026-12-16 07:06",
- "listed": 81,
- "kept": 56,
+ "scanned_at": "2026-12-16 18:09",
+ "listed": 80,
+ "kept": 55,
  "top": [
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 55.6,
+   "score": 55.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1564.58,
-   "creators": 2634,
+   "budget_left": 1678.75,
+   "creators": 2680,
    "platforms": [
     "instagram",
     "tiktok",
@@ -74,7 +74,7 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1500
    },
-   "new": true
+   "new": false
   },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -86,7 +86,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4121.780000000001,
+   "budget_left": 4052.8100000000004,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -119,7 +119,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2061.3500000000004,
+   "budget_left": 2058.6900000000005,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -151,13 +151,13 @@
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 44.3,
+   "score": 44.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10750.630000000001,
-   "creators": 82,
+   "budget_left": 10545.77,
+   "creators": 85,
    "platforms": [
     "instagram",
     "tiktok"
@@ -185,13 +185,13 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 43.4,
+   "score": 43.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6250.95,
-   "creators": 101,
+   "budget_left": 6030.57,
+   "creators": 102,
    "platforms": [
     "instagram",
     "tiktok",
@@ -225,7 +225,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1963.07,
+   "budget_left": 1962.98,
    "creators": 35,
    "platforms": [
     "instagram",
@@ -251,6 +251,42 @@
    "new": false
   },
   {
+   "id": "1a02ce97-1e93-43fb-bc4c-c8a582bad3f1",
+   "title": "VALORANT  \u00b7  Multi Angle Content",
+   "brand": "The Clip Ship",
+   "category": "Gaming",
+   "score": 42.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.8,
+   "budget_left": 1042.08,
+   "creators": 3,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/1a02ce97-1e93-43fb-bc4c-c8a582bad3f1",
+   "description": "Create engaging VALORANT clips using approved gameplay, character moments and existing content. Focus on entertaining edits, interesting details, and moments that get viewers to react and discuss.",
+   "flags": [],
+   "brief": "Create engaging VALORANT clips using approved gameplay, character moments and existing content. Focus on entertaining edits, interesting details, and moments that get viewers to react and discuss.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.8,
+    "min_payout": 3.6,
+    "max_payout": 300.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
    "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
    "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
    "brand": "Clipping Culture",
@@ -261,8 +297,8 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 22859.61,
-   "creators": 43,
+   "budget_left": 22836.34,
+   "creators": 48,
    "platforms": [
     "instagram",
     "tiktok",
@@ -285,13 +321,13 @@
    "title": "Atomic Heart: The CUBE - Trailer Reaction",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.6,
+   "score": 41.5,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 16563.43,
-   "creators": 106,
+   "budget_left": 16156.44,
+   "creators": 117,
    "platforms": [
     "instagram",
     "tiktok",
@@ -325,8 +361,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9202.24,
-   "creators": 16,
+   "budget_left": 9123.54,
+   "creators": 17,
    "platforms": [
     "instagram",
     "tiktok",
@@ -345,48 +381,18 @@
    "new": false
   },
   {
-   "id": "cf623964-f626-430b-9bd6-84990b0de5f3",
-   "title": "Canva - AI 2.1 Launch Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.1,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 12177.46,
-   "creators": 15,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/cf623964-f626-430b-9bd6-84990b0de5f3",
-   "description": "Clip Canva\u2019s official Canva AI 2.1 launch video and product videos.\nPost to TikTok, Instagram, or YouTube Shorts.\nUse only videos and images from Canva\u2019s official folder.\nAdd on-screen text that explains the new feature.\nMake posts for ever",
-   "flags": [],
-   "brief": "Clip Canva\u2019s official Canva AI 2.1 launch video and product videos.\\nPost to TikTok, Instagram, or YouTube Shorts.\\nUse only videos and images from Canva\u2019s official folder.\\nAdd on-screen text that explains the new feature.\\nMake posts for everyday creators or business audiences. Both are welcome.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": false
-  },
-  {
    "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
    "title": "Spyro A Realm Beyond - Reveal Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.0,
+   "score": 40.3,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 34620.91,
-   "creators": 165,
+   "budget_left": 31460.809999999998,
+   "creators": 223,
    "platforms": [
     "instagram",
     "tiktok",
@@ -405,35 +411,6 @@
    "new": false
   },
   {
-   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 36.9,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 17829.510000000002,
-   "creators": 281,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
-   "new": false
-  },
-  {
    "id": "da1b48e8-d67c-43ad-8518-93ac6fa936f4",
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
@@ -443,7 +420,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2537.46,
+   "budget_left": 2527.07,
    "creators": 40,
    "platforms": [
     "instagram",
@@ -463,6 +440,35 @@
    "new": false
   },
   {
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 36.8,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 17709.37,
+   "creators": 292,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 2,
+    "requirements": 0,
+    "references": 2
+   },
+   "new": false
+  },
+  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -472,7 +478,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4518.509999999998,
+   "budget_left": 4368.77,
    "creators": 37,
    "platforms": [
     "facebook",
