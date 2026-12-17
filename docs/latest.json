@@ -1,6 +1,6 @@
 {
- "scanned_at": "2026-12-17 14:29",
- "listed": 77,
+ "scanned_at": "2026-12-17 19:12",
+ "listed": 79,
  "kept": 50,
  "top": [
   {
@@ -14,8 +14,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 15590.84,
-   "creators": 3,
+   "budget_left": 15351.32,
+   "creators": 6,
    "platforms": [
     "instagram",
     "tiktok",
@@ -44,12 +44,12 @@
    "title": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
    "category": "Gaming",
-   "score": 46.5,
+   "score": 46.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4837.85,
+   "budget_left": 4796.790000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -82,7 +82,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2048.88,
+   "budget_left": 2048.86,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -119,8 +119,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10017.52,
-   "creators": 85,
+   "budget_left": 9973.2,
+   "creators": 84,
    "platforms": [
     "instagram",
     "tiktok",
@@ -154,7 +154,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6017.41,
+   "budget_left": 6007.85,
    "creators": 102,
    "platforms": [
     "instagram",
@@ -189,7 +189,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1893.92,
+   "budget_left": 1893.01,
    "creators": 39,
    "platforms": [
     "instagram",
@@ -215,41 +215,6 @@
    "new": false
   },
   {
-   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
-   "brand": "creatorXchange",
-   "category": "Health & Wellness",
-   "score": 41.3,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 4072.88,
-   "creators": 256,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
-   "flags": [],
-   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
-   },
-   "new": false
-  },
-  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -259,8 +224,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9006.67,
-   "creators": 17,
+   "budget_left": 8930.7,
+   "creators": 18,
    "platforms": [
     "instagram",
     "tiktok",
@@ -279,17 +244,52 @@
    "new": false
   },
   {
+   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "title": "Marvel Contest of Champions [GAMING]",
+   "brand": "BloxClips",
+   "category": "Gaming",
+   "score": 41.0,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 3576.75,
+   "creators": 267,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "flags": [],
+   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 10,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
+   },
+   "new": false
+  },
+  {
    "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
    "title": "Atomic Heart: The CUBE - Trailer Reaction",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.1,
+   "score": 40.8,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 13530.95,
-   "creators": 132,
+   "budget_left": 12959.470000000001,
+   "creators": 149,
    "platforms": [
     "instagram",
     "tiktok",
@@ -314,53 +314,18 @@
    "new": false
   },
   {
-   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "title": "Marvel Contest of Champions [GAMING]",
-   "brand": "BloxClips",
-   "category": "Gaming",
-   "score": 41.0,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 3611.87,
-   "creators": 266,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "flags": [],
-   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 10,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": true
-  },
-  {
    "id": "3d795017-57d5-41b6-9bec-d848f38697c6",
    "title": "Star Wars: Knights of the Old Republic \u2013 Remake",
    "brand": "Reach",
    "category": "Gaming",
-   "score": 40.6,
+   "score": 40.4,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.75,
-   "budget_left": 5411.15,
-   "creators": 15,
+   "budget_left": 5231.6900000000005,
+   "creators": 23,
    "platforms": [
     "instagram",
     "tiktok",
@@ -383,21 +348,21 @@
     "max_payout": 750.0,
     "views_to_first_payout": 2857
    },
-   "new": true
+   "new": false
   },
   {
    "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
    "title": "Spyro A Realm Beyond - Reveal Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.3,
+   "score": 39.2,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 22893.57,
-   "creators": 273,
+   "budget_left": 22015.76,
+   "creators": 281,
    "platforms": [
     "instagram",
     "tiktok",
@@ -416,6 +381,41 @@
    "new": false
   },
   {
+   "id": "2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
+   "title": "Dune Awakening Wave 2",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "score": 37.9,
+   "why": [
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 22122.7,
+   "creators": 18,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
+   "description": "Dune: Awakening is a big open-world survival game. Wave 2 runs around the new film, Dune: Part Three. Show the best game moments. Bring in film fans. You earn money for every view.",
+   "flags": [],
+   "brief": "Dune: Awakening is a big open-world survival game. Wave 2 runs around the new film, Dune: Part Three. Show the best game moments. Bring in film fans. You earn money for every view.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 2.25,
+    "max_payout": 300.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
@@ -425,7 +425,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17417.7,
+   "budget_left": 17227.4,
    "creators": 294,
    "platforms": [
     "instagram",
@@ -454,7 +454,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2317.41,
+   "budget_left": 2307.93,
    "creators": 48,
    "platforms": [
     "instagram",
@@ -478,13 +478,13 @@
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
    "category": "Personal Brand",
-   "score": 25.5,
+   "score": 25.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4328.470000000001,
-   "creators": 37,
+   "budget_left": 4057.209999999999,
+   "creators": 38,
    "platforms": [
     "facebook",
     "instagram",
