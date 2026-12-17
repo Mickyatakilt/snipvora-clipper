@@ -1,58 +1,21 @@
 {
- "scanned_at": "2026-12-16 22:16",
+ "scanned_at": "2026-12-17 14:29",
  "listed": 77,
- "kept": 53,
+ "kept": 50,
  "top": [
-  {
-   "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
-   "title": "Fundingpips Clipping",
-   "brand": "FundingPips",
-   "category": "Technology",
-   "score": 55.6,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 4.0,
-   "budget_left": 1627.1,
-   "creators": 2680,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
-   "description": "If you understand the psychology of the charts and know how to construct high-impact, scroll-stopping loops, we will give you the raw ammunition. Take the footage, map out aggressive cuts.Choose your file, engineer the hook, and claim your ",
-   "flags": [
-    "application"
-   ],
-   "brief": "Funding Pips Prop Firm Important Rules You Must know \ud83d\udea8\ud83d\udd34 \ud83d\udccd The Profit Concentration Policy brings more clarity and clear expectations to how evaluation results are assessed. If a single trade idea accounts for more than 60% of the profit target in any evaluation phase, the Master Account created after passing will require 4 minimum profitable days before each reward can be requested. \ud83d\udccd 2% Risk Per Trade in Master account. This rule will not apply in evolution phase. After passing the challenge This rule should be followed by traders. It Means you cannot risk More than 600$ in 50k and 1200$ in 100K. Related Questions Q. What counts as a trade idea? A trade idea is a single trade, or multiple positions on the same instrument in the same direction, including any new position opened within 10 minutes of closing a losing trade. All of these positions are grouped and assessed together when measuring profit concentration. Q. Minimum profitable days on the Master Account? If the policy is triggered, your Master Account will require 4 minimum profitable days before you can request a reward. A profitable day is a trading day where net realized profit is at least 0.5% of the account's initial balance on the Master Account. The 4 days do not need to be consecutive. Q. Does triggering the 60% threshold mean I fail the evaluation? No. Triggering the 60% threshold does not fail the evaluation. You still pass normally. The only consequence is that your Master Account will require 4 minimum pr",
-   "hidden_counts": {
-    "rules": 4,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 4.0,
-    "min_payout": 8.0,
-    "max_payout": 100.0,
-    "views_to_first_payout": 2000
-   },
-   "new": false
-  },
   {
    "id": "cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
    "title": "Perplexity Rohith x Joe Rogan ",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 47.6,
+   "score": 47.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 15763.48,
-   "creators": 0,
+   "budget_left": 15590.84,
+   "creators": 3,
    "platforms": [
     "instagram",
     "tiktok",
@@ -81,12 +44,12 @@
    "title": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
    "category": "Gaming",
-   "score": 46.2,
+   "score": 46.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4052.2200000000003,
+   "budget_left": 4837.85,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -119,7 +82,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2054.7200000000003,
+   "budget_left": 2048.88,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -156,11 +119,12 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10438.41,
+   "budget_left": 10017.52,
    "creators": 85,
    "platforms": [
     "instagram",
-    "tiktok"
+    "tiktok",
+    "youtube"
    ],
    "requires_application": false,
    "url": "https://contentrewards.com/c/campaigns/491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
@@ -190,8 +154,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6065.13,
-   "creators": 101,
+   "budget_left": 6017.41,
+   "creators": 102,
    "platforms": [
     "instagram",
     "tiktok",
@@ -220,13 +184,13 @@
    "title": "Tyr Gameplay Clipping",
    "brand": "ClipLaunch",
    "category": "Gaming",
-   "score": 42.5,
+   "score": 42.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1962.92,
-   "creators": 35,
+   "budget_left": 1893.92,
+   "creators": 39,
    "platforms": [
     "instagram",
     "tiktok",
@@ -251,32 +215,66 @@
    "new": false
   },
   {
-   "id": "d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
-   "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.6,
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "category": "Health & Wellness",
+   "score": 41.3,
    "why": [
-    "clippable source",
-    "new"
+    "clippable source"
    ],
-   "rate_per_1k": 2,
-   "budget_left": 22836.28,
-   "creators": 48,
+   "rate_per_1k": 2.0,
+   "budget_left": 4072.88,
+   "creators": 256,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
-   "description": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
    "flags": [],
-   "brief": "Clip the best moments from the new Act 4: Atami / Act 5: Shinjuku Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
+   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
    "hidden_counts": {
-    "rules": 2,
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": false
+  },
+  {
+   "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "title": "Reddit - Reviews Launch Clips",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.2,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.25,
+   "budget_left": 9006.67,
+   "creators": 17,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "description": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\nThe goal: get people to search for products on Reddit first.\nYour job: show the new Reddit Reviews feature in action.",
+   "flags": [],
+   "brief": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\\nThe goal: get people to search for products on Reddit first.\\nYour job: show the new Reddit Reviews feature in action.",
+   "hidden_counts": {
+    "rules": 0,
     "requirements": 0,
-    "references": 2
+    "references": 1
    },
    "new": false
   },
@@ -285,13 +283,13 @@
    "title": "Atomic Heart: The CUBE - Trailer Reaction",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.3,
+   "score": 41.1,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 14149.869999999999,
-   "creators": 119,
+   "budget_left": 13530.95,
+   "creators": 132,
    "platforms": [
     "instagram",
     "tiktok",
@@ -316,82 +314,90 @@
    "new": false
   },
   {
-   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
-   "brand": "creatorXchange",
-   "category": "Health & Wellness",
-   "score": 41.3,
+   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "title": "Marvel Contest of Champions [GAMING]",
+   "brand": "BloxClips",
+   "category": "Gaming",
+   "score": 41.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4052.39,
-   "creators": 257,
+   "budget_left": 3611.87,
+   "creators": 266,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
+   "url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "description": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
    "flags": [],
-   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
+   "brief": "Make short videos about Marvel Contest of Champions (MCOC), Kabam's Marvel fighting game, using only the approved clips. Post memes, MCOC fun facts and stream highlights that get new people interested in the game.",
    "hidden_counts": {
     "rules": 0,
-    "requirements": 1,
-    "references": 3
+    "requirements": 10,
+    "references": 1
    },
    "tiktok": {
     "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
+    "min_payout": 2.0,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
    },
    "new": true
   },
   {
-   "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
-   "title": "Reddit - Reviews Launch Clips",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.2,
+   "id": "3d795017-57d5-41b6-9bec-d848f38697c6",
+   "title": "Star Wars: Knights of the Old Republic \u2013 Remake",
+   "brand": "Reach",
+   "category": "Gaming",
+   "score": 40.6,
    "why": [
-    "clippable source"
+    "clippable source",
+    "new"
    ],
-   "rate_per_1k": 2.25,
-   "budget_left": 9100.17,
-   "creators": 17,
+   "rate_per_1k": 1.75,
+   "budget_left": 5411.15,
+   "creators": 15,
    "platforms": [
     "instagram",
     "tiktok",
+    "x",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
-   "description": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\nThe goal: get people to search for products on Reddit first.\nYour job: show the new Reddit Reviews feature in action.",
+   "url": "https://contentrewards.com/c/campaigns/3d795017-57d5-41b6-9bec-d848f38697c6",
+   "description": "Watch & react/clip from any streamers VOD's from the approved livestream list who watched The Game Awards and reacted in a positive light\n\n",
    "flags": [],
-   "brief": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\\nThe goal: get people to search for products on Reddit first.\\nYour job: show the new Reddit Reviews feature in action.",
+   "brief": "Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer. The second Revan appeared, Ludwig completely lost it \u2014 and then HK-47 showed up too, and that was it. Pure chaos, pure joy, exactly the reaction every longtime fan had watching this reveal. This is the moment fans have been waiting years for. Knights of the Old Republic is one of the most beloved stories ever told in a galaxy far, far away, and seeing it return with a full remake is a dream come true. Revan's return, the lightsaber duels, the atmosphere \u2014 everything about this trailer felt like it was made by people who truly understand why fans love this game so much. Were you watching live when this dropped? Did you catch Revan before Ludwig did, or did HK-47 catch you off guard too? Drop your reaction in the comments \u2014 and tell us, what are you most excited to see in the remake? \ud83d\udc47 #Kotor #whoisrevan #KnightsOfTheOldRepublic #KotORRemake #Revan #HK47 #TheGameAwards #Ludwig #StreamerReaction #Gaming51:[\"$\",\"$L72\",nu Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer.",
    "hidden_counts": {
     "rules": 0,
     "requirements": 0,
-    "references": 1
+    "references": 2
    },
-   "new": false
+   "tiktok": {
+    "rate_per_1k": 1.75,
+    "min_payout": 5.0,
+    "max_payout": 750.0,
+    "views_to_first_payout": 2857
+   },
+   "new": true
   },
   {
    "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
    "title": "Spyro A Realm Beyond - Reveal Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 40.3,
+   "score": 39.3,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 31323.33,
-   "creators": 223,
+   "budget_left": 22893.57,
+   "creators": 273,
    "platforms": [
     "instagram",
     "tiktok",
@@ -410,35 +416,6 @@
    "new": false
   },
   {
-   "id": "da1b48e8-d67c-43ad-8518-93ac6fa936f4",
-   "title": "TROLLHEIM: GNOMES Clipping",
-   "brand": "ClipUp Official",
-   "category": "PC Gaming",
-   "score": 36.8,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 2524.71,
-   "creators": 40,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/da1b48e8-d67c-43ad-8518-93ac6fa936f4",
-   "description": "Make short gameplay clips for TROLLHEIM: GNOMES. It is a survival co-op game where you play as a tiny gnome in a forest full of giant trolls. Make people want to play it with their friends.",
-   "flags": [],
-   "brief": "Make short gameplay clips for TROLLHEIM: GNOMES. It is a survival co-op game where you play as a tiny gnome in a forest full of giant trolls. Make people want to play it with their friends.",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 1,
-    "references": 1
-   },
-   "new": false
-  },
-  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
@@ -448,8 +425,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17706.25,
-   "creators": 292,
+   "budget_left": 17417.7,
+   "creators": 294,
    "platforms": [
     "instagram",
     "tiktok",
@@ -468,6 +445,35 @@
    "new": false
   },
   {
+   "id": "da1b48e8-d67c-43ad-8518-93ac6fa936f4",
+   "title": "TROLLHEIM: GNOMES Clipping",
+   "brand": "ClipUp Official",
+   "category": "PC Gaming",
+   "score": 36.6,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 2317.41,
+   "creators": 48,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/da1b48e8-d67c-43ad-8518-93ac6fa936f4",
+   "description": "Make short gameplay clips for TROLLHEIM: GNOMES. It is a survival co-op game where you play as a tiny gnome in a forest full of giant trolls. Make people want to play it with their friends.",
+   "flags": [],
+   "brief": "Make short gameplay clips for TROLLHEIM: GNOMES. It is a survival co-op game where you play as a tiny gnome in a forest full of giant trolls. Make people want to play it with their friends.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 1,
+    "references": 1
+   },
+   "new": false
+  },
+  {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
    "title": "Michael Sartain's Clipping Army",
    "brand": "Michael Sartain's Clipper Army",
@@ -477,7 +483,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4359.189999999999,
+   "budget_left": 4328.470000000001,
    "creators": 37,
    "platforms": [
     "facebook",
