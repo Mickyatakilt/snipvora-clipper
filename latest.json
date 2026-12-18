@@ -1,43 +1,44 @@
 {
- "scanned_at": "2026-12-17 19:12",
- "listed": 79,
- "kept": 50,
+ "scanned_at": "2026-12-18 14:08",
+ "listed": 82,
+ "kept": 56,
  "top": [
   {
-   "id": "cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
-   "title": "Perplexity Rohith x Joe Rogan ",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 47.5,
+   "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
+   "title": "Fundingpips Clipping",
+   "brand": "FundingPips",
+   "category": "Technology",
+   "score": 55.7,
    "why": [
-    "clippable source",
-    "new"
+    "clippable source"
    ],
-   "rate_per_1k": 2.0,
-   "budget_left": 15351.32,
-   "creators": 6,
+   "rate_per_1k": 4.0,
+   "budget_left": 1651.0500000000002,
+   "creators": 2771,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
-   "description": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
-   "flags": [],
-   "brief": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
+   "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
+   "description": "If you understand the psychology of the charts and know how to construct high-impact, scroll-stopping loops, we will give you the raw ammunition. Take the footage, map out aggressive cuts.Choose your file, engineer the hook, and claim your ",
+   "flags": [
+    "application"
+   ],
+   "brief": "Funding Pips Prop Firm Important Rules You Must know \ud83d\udea8\ud83d\udd34 \ud83d\udccd The Profit Concentration Policy brings more clarity and clear expectations to how evaluation results are assessed. If a single trade idea accounts for more than 60% of the profit target in any evaluation phase, the Master Account created after passing will require 4 minimum profitable days before each reward can be requested. \ud83d\udccd 2% Risk Per Trade in Master account. This rule will not apply in evolution phase. After passing the challenge This rule should be followed by traders. It Means you cannot risk More than 600$ in 50k and 1200$ in 100K. Related Questions Q. What counts as a trade idea? A trade idea is a single trade, or multiple positions on the same instrument in the same direction, including any new position opened within 10 minutes of closing a losing trade. All of these positions are grouped and assessed together when measuring profit concentration. Q. Minimum profitable days on the Master Account? If the policy is triggered, your Master Account will require 4 minimum profitable days before you can request a reward. A profitable day is a trading day where net realized profit is at least 0.5% of the account's initial balance on the Master Account. The 4 days do not need to be consecutive. Q. Does triggering the 60% threshold mean I fail the evaluation? No. Triggering the 60% threshold does not fail the evaluation. You still pass normally. The only consequence is that your Master Account will require 4 minimum pr",
    "hidden_counts": {
-    "rules": 1,
+    "rules": 4,
     "requirements": 0,
-    "references": 1
+    "references": 2
    },
    "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
+    "rate_per_1k": 4.0,
+    "min_payout": 8.0,
+    "max_payout": 100.0,
+    "views_to_first_payout": 2000
    },
-   "new": false
+   "new": true
   },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -49,7 +50,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4796.790000000001,
+   "budget_left": 4745.030000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -75,6 +76,42 @@
    "new": false
   },
   {
+   "id": "cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
+   "title": "Perplexity Rohith x Joe Rogan ",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "score": 45.9,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 9722,
+   "creators": 111,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
+   "description": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
+   "flags": [],
+   "brief": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": false
+  },
+  {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
    "title": "Stylit AI Outfit App | Up to $1,000 per Video",
    "brand": "Gorka Studio",
@@ -82,7 +119,7 @@
    "score": 45.6,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2048.86,
+   "budget_left": 2041.4300000000003,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -110,6 +147,42 @@
    "new": false
   },
   {
+   "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
+   "title": "Modo Rips Clipping",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "score": 45.2,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 120000,
+   "creators": 0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
+   "description": "Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view.",
+   "flags": [],
+   "brief": "Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 2.25,
+    "max_payout": 350.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
@@ -119,8 +192,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9973.2,
-   "creators": 84,
+   "budget_left": 10176.46,
+   "creators": 81,
    "platforms": [
     "instagram",
     "tiktok",
@@ -154,8 +227,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 6007.85,
-   "creators": 102,
+   "budget_left": 5931.02,
+   "creators": 103,
    "platforms": [
     "instagram",
     "tiktok",
@@ -180,41 +253,6 @@
    "new": false
   },
   {
-   "id": "206c3009-e2eb-4e9f-bfc8-9270efdd382c",
-   "title": "Tyr Gameplay Clipping",
-   "brand": "ClipLaunch",
-   "category": "Gaming",
-   "score": 42.4,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 1893.01,
-   "creators": 39,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/206c3009-e2eb-4e9f-bfc8-9270efdd382c",
-   "description": "Clip Tyr, the multiplayer tank shooter from Stoke Games where positioning, teamwork, and tank abilities can turn a fight around. Turn the best gameplay moments into short videos that introduce people to Tyr and get them interested in checki",
-   "flags": [],
-   "brief": "Clip Tyr, the multiplayer tank shooter from Stoke Games where positioning, teamwork, and tank abilities can turn a fight around. Turn the best gameplay moments into short videos that introduce people to Tyr and get them interested in checking it out on Steam.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 300.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -224,7 +262,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 8930.7,
+   "budget_left": 8803.2,
    "creators": 18,
    "platforms": [
     "instagram",
@@ -244,17 +282,52 @@
    "new": false
   },
   {
-   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
-   "title": "Marvel Contest of Champions [GAMING]",
-   "brand": "BloxClips",
-   "category": "Gaming",
-   "score": 41.0,
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "category": "Health & Wellness",
+   "score": 41.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3576.75,
-   "creators": 267,
+   "budget_left": 4036.08,
+   "creators": 257,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
+   "flags": [],
+   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
+   "id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+   "title": "Marvel Contest of Champions [GAMING]",
+   "brand": "BloxClips",
+   "category": "Gaming",
+   "score": 40.3,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 3110.01,
+   "creators": 321,
    "platforms": [
     "instagram",
     "tiktok",
@@ -279,53 +352,18 @@
    "new": false
   },
   {
-   "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
-   "title": "Atomic Heart: The CUBE - Trailer Reaction",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 40.8,
-   "why": [
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 12959.470000000001,
-   "creators": 149,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
-   "description": "The CUBE is a shared-world RPG shooter set in the Atomic Heart universe. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face. Make a home on the Vine, go on scientific expeditions, fight para",
-   "flags": [],
-   "brief": "The CUBE is a shared-world RPG shooter set in the Atomic Heart universe. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face. Make a home on the Vine, go on scientific expeditions, fight paradoxical bosses. Adapt and unite to solve the Cube's mystery.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.5,
-    "max_payout": 350.0,
-    "views_to_first_payout": 1250
-   },
-   "new": false
-  },
-  {
    "id": "3d795017-57d5-41b6-9bec-d848f38697c6",
    "title": "Star Wars: Knights of the Old Republic \u2013 Remake",
    "brand": "Reach",
    "category": "Gaming",
-   "score": 40.4,
+   "score": 39.7,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.75,
-   "budget_left": 5231.6900000000005,
-   "creators": 23,
+   "budget_left": 3704.97,
+   "creators": 54,
    "platforms": [
     "instagram",
     "tiktok",
@@ -336,7 +374,7 @@
    "url": "https://contentrewards.com/c/campaigns/3d795017-57d5-41b6-9bec-d848f38697c6",
    "description": "Watch & react/clip from any streamers VOD's from the approved livestream list who watched The Game Awards and reacted in a positive light\n\n",
    "flags": [],
-   "brief": "Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer. The second Revan appeared, Ludwig completely lost it \u2014 and then HK-47 showed up too, and that was it. Pure chaos, pure joy, exactly the reaction every longtime fan had watching this reveal. This is the moment fans have been waiting years for. Knights of the Old Republic is one of the most beloved stories ever told in a galaxy far, far away, and seeing it return with a full remake is a dream come true. Revan's return, the lightsaber duels, the atmosphere \u2014 everything about this trailer felt like it was made by people who truly understand why fans love this game so much. Were you watching live when this dropped? Did you catch Revan before Ludwig did, or did HK-47 catch you off guard too? Drop your reaction in the comments \u2014 and tell us, what are you most excited to see in the remake? \ud83d\udc47 #Kotor #whoisrevan #KnightsOfTheOldRepublic #KotORRemake #Revan #HK47 #TheGameAwards #Ludwig #StreamerReaction #Gaming51:[\"$\",\"$L72\",nu Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer.",
+   "brief": "Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer. The second Revan appeared, Ludwig completely lost it \u2014 and then HK-47 showed up too, and that was it. Pure chaos, pure joy, exactly the reaction every longtime fan had watching this reveal. This is the moment fans have been waiting years for. Knights of the Old Republic is one of the most beloved stories ever told in a galaxy far, far away, and seeing it return with a full remake is a dream come true. Revan's return, the lightsaber duels, the atmosphere \u2014 everything about this trailer felt like it was made by people who truly understand why fans love this game so much. Were you watching live when this dropped? Did you catch Revan before Ludwig did, or did HK-47 catch you off guard too? Drop your reaction in the comments \u2014 and tell us, what are you most excited to see in the remake? \ud83d\udc47 #Kotor #whoisrevan #KnightsOfTheOldRepublic #KotORRemake #Revan #HK47 #TheGameAwards #Ludwig #StreamerReaction #Gaming53:[\"$\",\"$L72\",nu Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer.",
    "hidden_counts": {
     "rules": 0,
     "requirements": 0,
@@ -355,14 +393,14 @@
    "title": "Spyro A Realm Beyond - Reveal Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.2,
+   "score": 39.0,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 22015.76,
-   "creators": 281,
+   "budget_left": 20423.45,
+   "creators": 291,
    "platforms": [
     "instagram",
     "tiktok",
@@ -381,41 +419,6 @@
    "new": false
   },
   {
-   "id": "2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
-   "title": "Dune Awakening Wave 2",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 37.9,
-   "why": [
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 22122.7,
-   "creators": 18,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
-   "description": "Dune: Awakening is a big open-world survival game. Wave 2 runs around the new film, Dune: Part Three. Show the best game moments. Bring in film fans. You earn money for every view.",
-   "flags": [],
-   "brief": "Dune: Awakening is a big open-world survival game. Wave 2 runs around the new film, Dune: Part Three. Show the best game moments. Bring in film fans. You earn money for every view.",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 2.25,
-    "max_payout": 300.0,
-    "views_to_first_payout": 1500
-   },
-   "new": true
-  },
-  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
@@ -425,7 +428,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17227.4,
+   "budget_left": 17216.69,
    "creators": 294,
    "platforms": [
     "instagram",
@@ -449,13 +452,13 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 36.6,
+   "score": 36.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2307.93,
-   "creators": 48,
+   "budget_left": 2143.33,
+   "creators": 55,
    "platforms": [
     "instagram",
     "tiktok",
@@ -483,7 +486,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 4057.209999999999,
+   "budget_left": 3992.5499999999993,
    "creators": 38,
    "platforms": [
     "facebook",
