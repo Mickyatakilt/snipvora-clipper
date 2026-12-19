@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-18 19:10",
+ "scanned_at": "2026-12-19 13:25",
  "listed": 84,
  "kept": 56,
  "top": [
@@ -8,13 +8,13 @@
    "title": "Cloud Girl Movie Clipping",
    "brand": "Eclipse",
    "category": "Entertainment",
-   "score": 56.3,
+   "score": 58.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.5,
-   "budget_left": 3306.3599999999997,
-   "creators": 26,
+   "budget_left": 22373.27,
+   "creators": 34,
    "platforms": [
     "instagram",
     "tiktok"
@@ -35,19 +35,19 @@
     "max_payout": 500.0,
     "views_to_first_payout": 714
    },
-   "new": true
+   "new": false
   },
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 55.7,
+   "score": 55.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1669.3400000000001,
+   "budget_left": 1585,
    "creators": 2781,
    "platforms": [
     "instagram",
@@ -84,7 +84,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4726.67,
+   "budget_left": 4676.51,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -114,10 +114,10 @@
    "title": "Stylit AI Outfit App | Up to $1,000 per Video",
    "brand": "Gorka Studio",
    "category": "Fashion",
-   "score": 45.6,
+   "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2041.4200000000005,
+   "budget_left": 2036.6500000000005,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -145,42 +145,6 @@
    "new": false
   },
   {
-   "id": "cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
-   "title": "Perplexity Rohith x Joe Rogan ",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 45.5,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 8453.97,
-   "creators": 125,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
-   "description": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
-   "flags": [],
-   "brief": "Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts use it on their shows. Your job is simple. Download the clips. Edit them well. Get paid for every view.",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
-   },
-   "new": false
-  },
-  {
    "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
@@ -191,8 +155,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 120000,
-   "creators": 0,
+   "budget_left": 119943.36,
+   "creators": 3,
    "platforms": [
     "instagram",
     "tiktok",
@@ -221,13 +185,13 @@
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 44.2,
+   "score": 43.9,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 10148.83,
-   "creators": 81,
+   "budget_left": 9667.55,
+   "creators": 101,
    "platforms": [
     "instagram",
     "tiktok",
@@ -261,8 +225,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5919.71,
-   "creators": 103,
+   "budget_left": 5880.72,
+   "creators": 104,
    "platforms": [
     "instagram",
     "tiktok",
@@ -287,17 +251,145 @@
    "new": false
   },
   {
+   "id": "ae377015-7086-449b-9bb1-8aec8fbf9cc2",
+   "title": "Usher \"On me\" On Stage - $2 per 1k Views",
+   "brand": "Any Given Friday - Clipping",
+   "category": "Music",
+   "score": 42.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 1000,
+   "creators": 0,
+   "platforms": [
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/ae377015-7086-449b-9bb1-8aec8fbf9cc2",
+   "description": "Create an engaging TikTok video using the provided clip of Usher having a fun interaction with a fan while performing on stage. Add your own funny, witty, and creative text on screen (TOS) that highlights the hilarious moment. Make it relat",
+   "flags": [],
+   "brief": "Create an engaging TikTok video using the provided clip of Usher having a fun interaction with a fan while performing on stage. Add your own funny, witty, and creative text on screen (TOS) that highlights the hilarious moment. Make it relatable, entertaining, and attention-grabbing. ",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 2
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 0.01,
+    "max_payout": 2.0,
+    "views_to_first_payout": 5
+   },
+   "new": true
+  },
+  {
+   "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
+   "title": "Spyro A Realm Beyond - Reveal Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.4,
+   "budget_left": 9714.029999999999,
+   "creators": 333,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c",
+   "description": "Clip the official reveal footage of Spyro: A Realm Beyond.\nShow how good the gameplay looks.\nShow how beautiful Emestria, the new world, looks.\nUse footage of the new game only.\nPost to TikTok, Instagram Reels, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the official reveal footage of Spyro: A Realm Beyond.\\nShow how good the gameplay looks.\\nShow how beautiful Emestria, the new world, looks.\\nUse footage of the new game only.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": false
+  },
+  {
+   "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "title": "Reddit - Reviews Launch Clips",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.2,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.25,
+   "budget_left": 9033.98,
+   "creators": 16,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
+   "description": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\nThe goal: get people to search for products on Reddit first.\nYour job: show the new Reddit Reviews feature in action.",
+   "flags": [],
+   "brief": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\\nThe goal: get people to search for products on Reddit first.\\nYour job: show the new Reddit Reviews feature in action.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": false
+  },
+  {
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "category": "Health & Wellness",
+   "score": 41.2,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 4026.04,
+   "creators": 257,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
+   "flags": [],
+   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
    "title": "The CUBE",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.2,
+   "score": 40.8,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 21828.86,
-   "creators": 180,
+   "budget_left": 19768.85,
+   "creators": 204,
    "platforms": [
     "instagram",
     "tiktok",
@@ -319,102 +411,6 @@
     "max_payout": 350.0,
     "views_to_first_payout": 1250
    },
-   "new": true
-  },
-  {
-   "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
-   "title": "Reddit - Reviews Launch Clips",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.1,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.25,
-   "budget_left": 8745.3,
-   "creators": 18,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
-   "description": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\nThe goal: get people to search for products on Reddit first.\nYour job: show the new Reddit Reviews feature in action.",
-   "flags": [],
-   "brief": "Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.\\nThe goal: get people to search for products on Reddit first.\\nYour job: show the new Reddit Reviews feature in action.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": false
-  },
-  {
-   "id": "3d795017-57d5-41b6-9bec-d848f38697c6",
-   "title": "Star Wars: Knights of the Old Republic \u2013 Remake",
-   "brand": "Reach",
-   "category": "Gaming",
-   "score": 39.7,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.75,
-   "budget_left": 3698.4,
-   "creators": 54,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/3d795017-57d5-41b6-9bec-d848f38697c6",
-   "description": "Watch & react/clip from any streamers VOD's from the approved livestream list who watched The Game Awards and reacted in a positive light\n\n",
-   "flags": [],
-   "brief": "Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer. The second Revan appeared, Ludwig completely lost it \u2014 and then HK-47 showed up too, and that was it. Pure chaos, pure joy, exactly the reaction every longtime fan had watching this reveal. This is the moment fans have been waiting years for. Knights of the Old Republic is one of the most beloved stories ever told in a galaxy far, far away, and seeing it return with a full remake is a dream come true. Revan's return, the lightsaber duels, the atmosphere \u2014 everything about this trailer felt like it was made by people who truly understand why fans love this game so much. Were you watching live when this dropped? Did you catch Revan before Ludwig did, or did HK-47 catch you off guard too? Drop your reaction in the comments \u2014 and tell us, what are you most excited to see in the remake? \ud83d\udc47 #Kotor #whoisrevan #KnightsOfTheOldRepublic #KotORRemake #Revan #HK47 #TheGameAwards #Ludwig #StreamerReaction #Gaming55:[\"$\",\"$L75\",nu Ludwig lost it when he saw who showed up last \ud83d\ude31\ud83d\udd25 Watching The Game Awards live, Ludwig was already fully on board with the Star Wars: Knights of the Old Republic \u2013 Remake reveal. The yellow lightsaber duels had him hyped, but nothing prepared him for the final moments of the trailer.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 1.75,
-    "min_payout": 5.0,
-    "max_payout": 750.0,
-    "views_to_first_payout": 2857
-   },
-   "new": false
-  },
-  {
-   "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
-   "title": "Spyro A Realm Beyond - Reveal Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 39.0,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 20147.16,
-   "creators": 291,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c",
-   "description": "Clip the official reveal footage of Spyro: A Realm Beyond.\nShow how good the gameplay looks.\nShow how beautiful Emestria, the new world, looks.\nUse footage of the new game only.\nPost to TikTok, Instagram Reels, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the official reveal footage of Spyro: A Realm Beyond.\\nShow how good the gameplay looks.\\nShow how beautiful Emestria, the new world, looks.\\nUse footage of the new game only.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
    "new": false
   },
   {
@@ -422,13 +418,13 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 36.8,
+   "score": 36.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 17055.97,
-   "creators": 294,
+   "budget_left": 16929.21,
+   "creators": 304,
    "platforms": [
     "instagram",
     "tiktok",
@@ -451,13 +447,13 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 36.4,
+   "score": 36.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 2119.66,
-   "creators": 55,
+   "budget_left": 1783.87,
+   "creators": 65,
    "platforms": [
     "instagram",
     "tiktok",
@@ -485,7 +481,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 3761.290000000001,
+   "budget_left": 3657.9900000000016,
    "creators": 38,
    "platforms": [
     "facebook",
