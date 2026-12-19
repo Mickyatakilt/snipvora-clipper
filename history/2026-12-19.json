@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-19 13:25",
- "listed": 84,
- "kept": 56,
+ "scanned_at": "2026-12-19 18:40",
+ "listed": 83,
+ "kept": 54,
  "top": [
   {
    "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.5,
-   "budget_left": 22373.27,
+   "budget_left": 22189.780000000002,
    "creators": 34,
    "platforms": [
     "instagram",
@@ -47,7 +47,7 @@
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1585,
+   "budget_left": 1555.5100000000002,
    "creators": 2781,
    "platforms": [
     "instagram",
@@ -84,7 +84,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4676.51,
+   "budget_left": 4657.97,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -155,7 +155,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 119943.36,
+   "budget_left": 119941.87,
    "creators": 3,
    "platforms": [
     "instagram",
@@ -190,7 +190,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9667.55,
+   "budget_left": 9520.79,
    "creators": 101,
    "platforms": [
     "instagram",
@@ -225,7 +225,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5880.72,
+   "budget_left": 5872.23,
    "creators": 104,
    "platforms": [
     "instagram",
@@ -251,52 +251,18 @@
    "new": false
   },
   {
-   "id": "ae377015-7086-449b-9bb1-8aec8fbf9cc2",
-   "title": "Usher \"On me\" On Stage - $2 per 1k Views",
-   "brand": "Any Given Friday - Clipping",
-   "category": "Music",
-   "score": 42.0,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 1000,
-   "creators": 0,
-   "platforms": [
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/ae377015-7086-449b-9bb1-8aec8fbf9cc2",
-   "description": "Create an engaging TikTok video using the provided clip of Usher having a fun interaction with a fan while performing on stage. Add your own funny, witty, and creative text on screen (TOS) that highlights the hilarious moment. Make it relat",
-   "flags": [],
-   "brief": "Create an engaging TikTok video using the provided clip of Usher having a fun interaction with a fan while performing on stage. Add your own funny, witty, and creative text on screen (TOS) that highlights the hilarious moment. Make it relatable, entertaining, and attention-grabbing. ",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 0.01,
-    "max_payout": 2.0,
-    "views_to_first_payout": 5
-   },
-   "new": true
-  },
-  {
    "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
    "title": "Spyro A Realm Beyond - Reveal Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.6,
+   "score": 41.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 9714.029999999999,
-   "creators": 333,
+   "budget_left": 9167.880000000001,
+   "creators": 337,
    "platforms": [
     "instagram",
     "tiktok",
@@ -315,6 +281,44 @@
    "new": false
   },
   {
+   "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
+   "title": "Mo Gawdat on AI & the Global South | $2/1K",
+   "brand": "Global Southing Podcast",
+   "category": "Interview Podcast",
+   "score": 41.4,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 1341.42,
+   "creators": 102,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd",
+   "description": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing ta",
+   "flags": [
+    "branding rules"
+   ],
+   "brief": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 2
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -324,7 +328,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9033.98,
+   "budget_left": 9010.57,
    "creators": 16,
    "platforms": [
     "instagram",
@@ -353,7 +357,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4026.04,
+   "budget_left": 4022.4,
    "creators": 257,
    "platforms": [
     "instagram",
@@ -376,20 +380,20 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1500
    },
-   "new": true
+   "new": false
   },
   {
    "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
    "title": "The CUBE",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 40.8,
+   "score": 40.7,
    "why": [
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 19768.85,
-   "creators": 204,
+   "budget_left": 19267.54,
+   "creators": 214,
    "platforms": [
     "instagram",
     "tiktok",
@@ -423,7 +427,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 16929.21,
+   "budget_left": 16920.16,
    "creators": 304,
    "platforms": [
     "instagram",
@@ -447,13 +451,13 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 36.1,
+   "score": 36.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 1783.87,
-   "creators": 65,
+   "budget_left": 1659.6599999999999,
+   "creators": 70,
    "platforms": [
     "instagram",
     "tiktok",
@@ -481,7 +485,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 3657.9900000000016,
+   "budget_left": 3651.8600000000006,
    "creators": 38,
    "platforms": [
     "facebook",
