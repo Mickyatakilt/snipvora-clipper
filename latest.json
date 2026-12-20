@@ -1,6 +1,6 @@
 {
- "scanned_at": "2026-12-19 18:40",
- "listed": 83,
+ "scanned_at": "2026-12-20 13:35",
+ "listed": 82,
  "kept": 54,
  "top": [
   {
@@ -8,13 +8,13 @@
    "title": "Cloud Girl Movie Clipping",
    "brand": "Eclipse",
    "category": "Entertainment",
-   "score": 58.7,
+   "score": 58.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.5,
-   "budget_left": 22189.780000000002,
-   "creators": 34,
+   "budget_left": 21223.54,
+   "creators": 35,
    "platforms": [
     "instagram",
     "tiktok"
@@ -47,8 +47,8 @@
     "clippable source"
    ],
    "rate_per_1k": 4.0,
-   "budget_left": 1555.5100000000002,
-   "creators": 2781,
+   "budget_left": 1563.2800000000002,
+   "creators": 2780,
    "platforms": [
     "instagram",
     "tiktok",
@@ -75,6 +75,42 @@
    "new": false
   },
   {
+   "id": "91b73693-7d68-48e8-97b0-1b1b60bd0fd1",
+   "title": "ZURU Christmas Live Clipping",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "score": 46.6,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 9276.97,
+   "creators": 27,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/91b73693-7d68-48e8-97b0-1b1b60bd0fd1",
+   "description": "Earn $2 per 1,000 views clipping ZURU\u2019s official Christmas livestream. Feature Slime Mart, Fuggler, Sad Baby, My Mini, and Mini Brands through product reveals, funny reactions, satisfying moments, and holiday gift ideas. Direct viewers to s",
+   "flags": [],
+   "brief": "Earn $2 per 1,000 views clipping ZURU\u2019s official Christmas livestream. Feature Slime Mart, Fuggler, Sad Baby, My Mini, and Mini Brands through product reveals, funny reactions, satisfying moments, and holiday gift ideas. Direct viewers to shop ZURU at Walmart.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout": 600.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
+  {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "title": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
@@ -84,7 +120,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4657.97,
+   "budget_left": 4602.030000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -117,7 +153,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2036.6500000000005,
+   "budget_left": 2036.6000000000004,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -149,14 +185,14 @@
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 45.2,
+   "score": 45.0,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 119941.87,
-   "creators": 3,
+   "budget_left": 119686.6,
+   "creators": 20,
    "platforms": [
     "instagram",
     "tiktok",
@@ -185,13 +221,13 @@
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 43.9,
+   "score": 43.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 9520.79,
-   "creators": 101,
+   "budget_left": 9022.35,
+   "creators": 123,
    "platforms": [
     "instagram",
     "tiktok",
@@ -220,13 +256,13 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 43.3,
+   "score": 43.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5872.23,
-   "creators": 104,
+   "budget_left": 5776.27,
+   "creators": 106,
    "platforms": [
     "instagram",
     "tiktok",
@@ -251,74 +287,6 @@
    "new": false
   },
   {
-   "id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
-   "title": "Spyro A Realm Beyond - Reveal Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 41.5,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.4,
-   "budget_left": 9167.880000000001,
-   "creators": 337,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c",
-   "description": "Clip the official reveal footage of Spyro: A Realm Beyond.\nShow how good the gameplay looks.\nShow how beautiful Emestria, the new world, looks.\nUse footage of the new game only.\nPost to TikTok, Instagram Reels, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the official reveal footage of Spyro: A Realm Beyond.\\nShow how good the gameplay looks.\\nShow how beautiful Emestria, the new world, looks.\\nUse footage of the new game only.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": false
-  },
-  {
-   "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
-   "title": "Mo Gawdat on AI & the Global South | $2/1K",
-   "brand": "Global Southing Podcast",
-   "category": "Interview Podcast",
-   "score": 41.4,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 1341.42,
-   "creators": 102,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd",
-   "description": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing ta",
-   "flags": [
-    "branding rules"
-   ],
-   "brief": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 200.0,
-    "views_to_first_payout": 1500
-   },
-   "new": true
-  },
-  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
@@ -328,8 +296,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9010.57,
-   "creators": 16,
+   "budget_left": 8921.09,
+   "creators": 19,
    "platforms": [
     "instagram",
     "tiktok",
@@ -357,7 +325,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4022.4,
+   "budget_left": 4021.7,
    "creators": 257,
    "platforms": [
     "instagram",
@@ -383,39 +351,78 @@
    "new": false
   },
   {
-   "id": "d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
-   "title": "The CUBE",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 40.7,
+   "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
+   "title": "Mo Gawdat on AI & the Global South | $2/1K",
+   "brand": "Global Southing Podcast",
+   "category": "Interview Podcast",
+   "score": 41.1,
    "why": [
+    "clippable source",
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 19267.54,
-   "creators": 214,
+   "budget_left": 1218.0099999999998,
+   "creators": 116,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
-   "description": "The CUBE is a shared-world RPG shooter set in the Atomic Heart universe. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face. Make a home on the Vine, go on scientific expeditions, fight para",
-   "flags": [],
-   "brief": "The CUBE is a shared-world RPG shooter set in the Atomic Heart universe. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face. Make a home on the Vine, go on scientific expeditions, fight paradoxical bosses. Adapt and unite to solve the Cube's mystery.",
+   "url": "https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd",
+   "description": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing ta",
+   "flags": [
+    "branding rules"
+   ],
+   "brief": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption.",
    "hidden_counts": {
     "rules": 0,
     "requirements": 0,
-    "references": 1
+    "references": 2
    },
    "tiktok": {
     "rate_per_1k": 2.0,
-    "min_payout": 2.5,
-    "max_payout": 350.0,
-    "views_to_first_payout": 1250
+    "min_payout": 3.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 1500
    },
    "new": false
+  },
+  {
+   "id": "5f71b91c-d8fc-4044-b24e-f0278310731b",
+   "title": "WellWithAll Energy |  Taste Reaction",
+   "brand": "Wellwithall",
+   "category": "Entertainment",
+   "score": 39.4,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 2023.83,
+   "creators": 50,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/5f71b91c-d8fc-4044-b24e-f0278310731b",
+   "description": "Scott Evans show House Guest tries WellWithAll Energy and instantly falls in love with it. Create engaging, scroll-stopping clips that highlight their authentic reaction, showcase the product, and introduce WellWithAll Energy to new audienc",
+   "flags": [],
+   "brief": "Scott Evans show House Guest tries WellWithAll Energy and instantly falls in love with it. Create engaging, scroll-stopping clips that highlight their authentic reaction, showcase the product, and introduce WellWithAll Energy to new audiences.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 5
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 2500
+   },
+   "new": true
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
@@ -427,8 +434,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 16920.16,
-   "creators": 304,
+   "budget_left": 16694.97,
+   "creators": 309,
    "platforms": [
     "instagram",
     "tiktok",
@@ -451,12 +458,12 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 36.0,
+   "score": 35.9,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 1659.6599999999999,
+   "budget_left": 1622.6899999999996,
    "creators": 70,
    "platforms": [
     "instagram",
@@ -485,7 +492,7 @@
     "clippable source"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 3651.8600000000006,
+   "budget_left": 3593.9900000000016,
    "creators": 38,
    "platforms": [
     "facebook",
