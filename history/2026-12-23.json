@@ -1,6 +1,6 @@
 {
- "scanned_at": "2026-12-23 15:00",
- "listed": 77,
+ "scanned_at": "2026-12-23 20:06",
+ "listed": 78,
  "kept": 46,
  "top": [
   {
@@ -8,13 +8,13 @@
    "title": "Cloud Girl Movie Clipping",
    "brand": "Eclipse",
    "category": "Entertainment",
-   "score": 58.1,
+   "score": 58.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.5,
-   "budget_left": 18113.75,
-   "creators": 69,
+   "budget_left": 17946.18,
+   "creators": 72,
    "platforms": [
     "instagram",
     "tiktok"
@@ -47,7 +47,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4328.77,
+   "budget_left": 4327.72,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -83,8 +83,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 118546.48,
-   "creators": 108,
+   "budget_left": 118495.28,
+   "creators": 110,
    "platforms": [
     "instagram",
     "tiktok",
@@ -118,7 +118,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5294.18,
+   "budget_left": 5211.78,
    "creators": 114,
    "platforms": [
     "instagram",
@@ -144,17 +144,52 @@
    "new": false
   },
   {
+   "id": "206c3009-e2eb-4e9f-bfc8-9270efdd382c",
+   "title": "Tyr Gameplay Clipping",
+   "brand": "ClipLaunch",
+   "category": "Gaming",
+   "score": 42.3,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 1818,
+   "creators": 44,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/206c3009-e2eb-4e9f-bfc8-9270efdd382c",
+   "description": "Clip Tyr, the multiplayer tank shooter from Stoke Games where positioning, teamwork, and tank abilities can turn a fight around. Turn the best gameplay moments into short videos that introduce people to Tyr and get them interested in checki",
+   "flags": [],
+   "brief": "Clip Tyr, the multiplayer tank shooter from Stoke Games where positioning, teamwork, and tank abilities can turn a fight around. Turn the best gameplay moments into short videos that introduce people to Tyr and get them interested in checking it out on Steam.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 4.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "title": "Reddit - Reviews Launch Clips",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.2,
+   "score": 41.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9135.119999999999,
-   "creators": 19,
+   "budget_left": 9104.34,
+   "creators": 24,
    "platforms": [
     "instagram",
     "tiktok",
@@ -173,18 +208,47 @@
    "new": false
   },
   {
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 40.4,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.4,
+   "budget_left": 15422.11,
+   "creators": 320,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 2,
+    "requirements": 0,
+    "references": 2
+   },
+   "new": false
+  },
+  {
    "id": "a3402d4f-c615-4805-b5b4-b00fa3572d99",
    "title": "Call of Duty - MW4 DMZ Action Extraction Clipping",
    "brand": "Clipping Culture",
    "category": "Gaming",
-   "score": 40.1,
+   "score": 39.9,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 8661.45,
-   "creators": 72,
+   "budget_left": 7949.65,
+   "creators": 78,
    "platforms": [
     "instagram",
     "tiktok"
@@ -202,17 +266,53 @@
    "new": false
   },
   {
+   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "title": "Terror on Tubi Clipping",
+   "brand": "ClipLaunch",
+   "category": "Movies & TV",
+   "score": 39.8,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 4882.96,
+   "creators": 122,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips",
+   "flags": [],
+   "brief": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 6,
+    "references": 2
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 3.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 39.7,
+   "score": 39.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3395.629999999999,
-   "creators": 394,
+   "budget_left": 3222.1000000000004,
+   "creators": 393,
    "platforms": [
     "instagram",
     "tiktok",
@@ -241,13 +341,13 @@
    "title": "Mo Gawdat on AI & the Global South | $2/1K",
    "brand": "Global Southing Podcast",
    "category": "Interview Podcast",
-   "score": 38.5,
+   "score": 38.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 880.06,
-   "creators": 130,
+   "budget_left": 789.6499999999999,
+   "creators": 138,
    "platforms": [
     "instagram",
     "tiktok",
@@ -278,12 +378,12 @@
    "title": "WellWithAll Energy |  Taste Reaction",
    "brand": "Wellwithall",
    "category": "Entertainment",
-   "score": 37.1,
+   "score": 37.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1661.5100000000002,
+   "budget_left": 1549.6000000000004,
    "creators": 54,
    "platforms": [
     "instagram",
@@ -309,45 +409,16 @@
    "new": false
   },
   {
-   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 36.4,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 15489.29,
-   "creators": 316,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
-   "new": false
-  },
-  {
    "id": "da1b48e8-d67c-43ad-8518-93ac6fa936f4",
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 34.3,
+   "score": 34.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 508.97999999999956,
+   "budget_left": 501.2600000000002,
    "creators": 86,
    "platforms": [
     "instagram",
@@ -363,36 +434,6 @@
     "rules": 1,
     "requirements": 1,
     "references": 1
-   },
-   "new": false
-  },
-  {
-   "id": "222867c0-d182-4a4a-bfc9-9d30c13b3079",
-   "title": "Bad Taste Clipping",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 32.2,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 1136.8400000000001,
-   "creators": 100,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/222867c0-d182-4a4a-bfc9-9d30c13b3079",
-   "description": "Bad Taste is a food game show by Sorted Food on YouTube. Clip the best bites and reactions. Get people to watch the full show on YouTube.",
-   "flags": [],
-   "brief": "Bad Taste is a food game show by Sorted Food on YouTube. Clip the best bites and reactions. Get people to watch the full show on YouTube.",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
    },
    "new": false
   },
@@ -429,7 +470,7 @@
     "max_payout": 300.0,
     "views_to_first_payout": 20000
    },
-   "new": true
+   "new": false
   }
  ],
  "watch": [
@@ -477,11 +518,7 @@
   },
   {
    "id": "835da2bd-6a51-4024-8dfd-d603a8f5e761",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
+   "hidden_counts": null,
    "listed": false,
    "budget_left": null
   },
