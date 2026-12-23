@@ -1,20 +1,20 @@
 {
- "scanned_at": "2026-12-22 20:29",
- "listed": 73,
- "kept": 45,
+ "scanned_at": "2026-12-23 15:00",
+ "listed": 77,
+ "kept": 46,
  "top": [
   {
    "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
    "title": "Cloud Girl Movie Clipping",
    "brand": "Eclipse",
    "category": "Entertainment",
-   "score": 58.2,
+   "score": 58.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.5,
-   "budget_left": 18917.920000000002,
-   "creators": 66,
+   "budget_left": 18113.75,
+   "creators": 69,
    "platforms": [
     "instagram",
     "tiktok"
@@ -47,7 +47,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4362.580000000001,
+   "budget_left": 4328.77,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -77,14 +77,14 @@
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 44.5,
+   "score": 44.1,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 119055.14,
-   "creators": 68,
+   "budget_left": 118546.48,
+   "creators": 108,
    "platforms": [
     "instagram",
     "tiktok",
@@ -109,52 +109,17 @@
    "new": false
   },
   {
-   "id": "1845ff40-a3ea-4e43-b8be-bc97e648723f",
-   "title": "Winning Friends Podcast Clipping",
-   "brand": "Sweep Clipping International",
-   "category": "Entrepreneurship",
-   "score": 44.2,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.5,
-   "budget_left": 768.3200000000002,
-   "creators": 44,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/1845ff40-a3ea-4e43-b8be-bc97e648723f",
-   "description": "Winning Friends is a global entrepreneurship podcast powered by e-Residency of Estonia. We host founders, innovators, and creators from around the world and dive into stories of building businesses without borders.",
-   "flags": [],
-   "brief": "Winning Friends is a global entrepreneurship podcast powered by e-Residency of Estonia. We host founders, innovators, and creators from around the world and dive into stories of building businesses without borders.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 2.5,
-    "min_payout": 5.0,
-    "max_payout": 125.0,
-    "views_to_first_payout": 2000
-   },
-   "new": false
-  },
-  {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 43.2,
+   "score": 43.0,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5585.12,
-   "creators": 109,
+   "budget_left": 5294.18,
+   "creators": 114,
    "platforms": [
     "instagram",
     "tiktok",
@@ -188,7 +153,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9135.5,
+   "budget_left": 9135.119999999999,
    "creators": 19,
    "platforms": [
     "instagram",
@@ -212,14 +177,14 @@
    "title": "Call of Duty - MW4 DMZ Action Extraction Clipping",
    "brand": "Clipping Culture",
    "category": "Gaming",
-   "score": 40.7,
+   "score": 40.1,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 11591.29,
-   "creators": 47,
+   "budget_left": 8661.45,
+   "creators": 72,
    "platforms": [
     "instagram",
     "tiktok"
@@ -237,47 +202,17 @@
    "new": false
   },
   {
-   "id": "b5cedc66-d4ad-489e-8bc7-75d768314044",
-   "title": "Plotsy - The Life & Adventures of Santa Claus",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 40.0,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 6503.26,
-   "creators": 43,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/b5cedc66-d4ad-489e-8bc7-75d768314044",
-   "description": "Make 15 to 45 second vertical videos about the film The Life & Adventures of Santa Claus.\nUse the trailers, film footage, and promo assets in the content folder.\nGrab attention in the first 1 to 3 seconds.\nPost on TikTok, Instagram, and You",
-   "flags": [],
-   "brief": "Make 15 to 45 second vertical videos about the film The Life & Adventures of Santa Claus.\\nUse the trailers, film footage, and promo assets in the content folder.\\nGrab attention in the first 1 to 3 seconds.\\nPost on TikTok, Instagram, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
-   "new": false
-  },
-  {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 39.8,
+   "score": 39.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4259.65,
-   "creators": 404,
+   "budget_left": 3395.629999999999,
+   "creators": 394,
    "platforms": [
     "instagram",
     "tiktok",
@@ -299,20 +234,20 @@
     "max_payout": 500.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
    "title": "Mo Gawdat on AI & the Global South | $2/1K",
    "brand": "Global Southing Podcast",
    "category": "Interview Podcast",
-   "score": 38.7,
+   "score": 38.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 984.7199999999999,
-   "creators": 125,
+   "budget_left": 880.06,
+   "creators": 130,
    "platforms": [
     "instagram",
     "tiktok",
@@ -336,42 +271,6 @@
     "max_payout": 200.0,
     "views_to_first_payout": 1500
    },
-   "new": true
-  },
-  {
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "title": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "category": "Movies & TV",
-   "score": 37.6,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 6030.08,
-   "creators": 72,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips",
-   "flags": [],
-   "brief": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 6,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 4.5,
-    "max_payout": 300.0,
-    "views_to_first_payout": 3000
-   },
    "new": false
   },
   {
@@ -379,12 +278,12 @@
    "title": "WellWithAll Energy |  Taste Reaction",
    "brand": "Wellwithall",
    "category": "Entertainment",
-   "score": 37.5,
+   "score": 37.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2147.44,
+   "budget_left": 1661.5100000000002,
    "creators": 54,
    "platforms": [
     "instagram",
@@ -414,13 +313,13 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 36.5,
+   "score": 36.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 15934.64,
-   "creators": 310,
+   "budget_left": 15489.29,
+   "creators": 316,
    "platforms": [
     "instagram",
     "tiktok",
@@ -443,13 +342,13 @@
    "title": "TROLLHEIM: GNOMES Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 34.7,
+   "score": 34.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 703.4200000000001,
-   "creators": 82,
+   "budget_left": 508.97999999999956,
+   "creators": 86,
    "platforms": [
     "instagram",
     "tiktok",
@@ -472,14 +371,14 @@
    "title": "Bad Taste Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 32.3,
+   "score": 32.2,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 1273.9399999999996,
-   "creators": 99,
+   "budget_left": 1136.8400000000001,
+   "creators": 100,
    "platforms": [
     "instagram",
     "tiktok",
@@ -494,6 +393,41 @@
     "rules": 2,
     "requirements": 0,
     "references": 2
+   },
+   "new": false
+  },
+  {
+   "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "title": "GTA 6 x Foltyn",
+   "brand": "Clipping Hall of Fame",
+   "category": "Gaming",
+   "score": 27.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 4500,
+   "creators": 0,
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "description": "Clip any Foltyn GTA 6 video and get paid!",
+   "flags": [],
+   "brief": "Clip any Foltyn GTA 6 video and get paid!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 30.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 20000
    },
    "new": true
   }
