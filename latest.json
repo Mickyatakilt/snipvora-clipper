@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-24 14:58",
- "listed": 75,
- "kept": 45,
+ "scanned_at": "2026-12-24 20:09",
+ "listed": 73,
+ "kept": 42,
  "top": [
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4248.21,
+   "budget_left": 4247.870000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -46,7 +46,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2010.0200000000004,
+   "budget_left": 2008.2000000000003,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -71,7 +71,7 @@
     "max_payout": 1000.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
@@ -84,8 +84,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 117870.46,
-   "creators": 137,
+   "budget_left": 117856.29,
+   "creators": 138,
    "platforms": [
     "instagram",
     "tiktok",
@@ -119,8 +119,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 5010.9,
-   "creators": 115,
+   "budget_left": 4987.24,
+   "creators": 114,
    "platforms": [
     "instagram",
     "tiktok",
@@ -145,6 +145,35 @@
    "new": false
   },
   {
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 41.5,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.4,
+   "budget_left": 37275.18,
+   "creators": 320,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
+   "flags": [],
+   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
+   "hidden_counts": {
+    "rules": 2,
+    "requirements": 0,
+    "references": 2
+   },
+   "new": false
+  },
+  {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
    "brand": "Clipping Culture",
@@ -155,7 +184,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 20286.49,
+   "budget_left": 20283.57,
    "creators": 68,
    "platforms": [
     "instagram",
@@ -172,7 +201,7 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
@@ -184,7 +213,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9106.78,
+   "budget_left": 9106.65,
    "creators": 23,
    "platforms": [
     "instagram",
@@ -213,7 +242,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3909.91,
+   "budget_left": 3909.51,
    "creators": 266,
    "platforms": [
     "instagram",
@@ -236,35 +265,6 @@
     "max_payout": 250.0,
     "views_to_first_payout": 1500
    },
-   "new": true
-  },
-  {
-   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 40.4,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.4,
-   "budget_left": 15263.14,
-   "creators": 320,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "description": "Clip the best moments from the new Minami Story Trailer.\nPost to TikTok, Instagram, and YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip the best moments from the new Minami Story Trailer.\\nPost to TikTok, Instagram, and YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
    "new": false
   },
   {
@@ -278,7 +278,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 7381.389999999999,
+   "budget_left": 7269.01,
    "creators": 79,
    "platforms": [
     "instagram",
@@ -301,12 +301,12 @@
    "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
    "brand": "ClippedIn",
    "category": "Technology",
-   "score": 38.8,
+   "score": 38.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1929.75,
+   "budget_left": 1635.83,
    "creators": 410,
    "platforms": [
     "instagram",
@@ -332,53 +332,89 @@
    "new": false
   },
   {
-   "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
-   "title": "Mo Gawdat on AI & the Global South | $2/1K",
-   "brand": "Global Southing Podcast",
+   "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "title": "Bringing Extinct Animals Back to Life",
+   "brand": "ClipHaus",
    "category": "Interview Podcast",
-   "score": 38.3,
+   "score": 37.9,
    "why": [
-    "clippable source"
+    "clippable source",
+    "new"
    ],
-   "rate_per_1k": 2.0,
-   "budget_left": 795.79,
-   "creators": 142,
+   "rate_per_1k": 1.0,
+   "budget_left": 19885.42,
+   "creators": 1,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "description": "What if we could bring extinct animals back to life? \ud83e\udda3\ud83e\uddec\n\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost specie",
+   "flags": [],
+   "brief": "What if we could bring extinct animals back to life? \ud83e\udda3\ud83e\uddec\\n\\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.\\n\\nTurn mind-blowing conversations into short clips!",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.0,
+    "min_payout": 2.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
+   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "brand": "ClipHaus",
+   "category": "Gaming",
+   "score": 37.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.0,
+   "budget_left": 10000,
+   "creators": 0,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd",
-   "description": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing ta",
-   "flags": [
-    "branding rules"
-   ],
-   "brief": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption.",
+   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "description": "Create entertaining League of Legends clips featuring Coinbase\u2019s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
+   "flags": [],
+   "brief": "Create entertaining League of Legends clips featuring Coinbase\u2019s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
    "hidden_counts": {
-    "rules": 0,
+    "rules": 1,
     "requirements": 0,
-    "references": 2
+    "references": 1
    },
    "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 200.0,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.5,
+    "max_payout": 150.0,
     "views_to_first_payout": 1500
    },
-   "new": false
+   "new": true
   },
   {
    "id": "5f71b91c-d8fc-4044-b24e-f0278310731b",
    "title": "WellWithAll Energy |  Taste Reaction",
    "brand": "Wellwithall",
    "category": "Entertainment",
-   "score": 36.9,
+   "score": 36.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 1398.5600000000004,
+   "budget_left": 1235.6899999999996,
    "creators": 54,
    "platforms": [
     "instagram",
@@ -414,7 +450,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 1044.6999999999998,
+   "budget_left": 1044.4300000000003,
    "creators": 101,
    "platforms": [
     "instagram",
@@ -431,7 +467,7 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
@@ -444,7 +480,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 4466.09,
+   "budget_left": 4459.21,
    "creators": 1,
    "platforms": [
     "tiktok",
