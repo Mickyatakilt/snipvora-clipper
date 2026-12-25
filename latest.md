@@ -1,9 +1,9 @@
-# Campaign scout - 2026-12-25 14:57
-79 campaigns listed, 45 fit (TikTok, English, open budget, no gambling/crypto/etc).
+# Campaign scout - 2026-12-25 20:01
+78 campaigns listed, 45 fit (TikTok, English, open budget, no gambling/crypto/etc).
 Score favors: low views-to-first-payout, no dedicated-page/Tier-1/deadline traps, a clippable source, healthy budget.
 
-## 1. SEGA - Catalog Steam Winter Sale Clipping  (score 68.7)  NEW
-- $5/1k TikTok | first payout at ~? views ($? min) | $1995 left | 23 creators | open join
+## 1. SEGA - Catalog Steam Winter Sale Clipping  (score 68.4)
+- $5/1k TikTok | first payout at ~? views ($? min) | $1634 left | 24 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip SEGA games from the content folder below. These games are in the sale.
 The sale is for a limited time. It ends January 3.
@@ -23,42 +23,33 @@ Post to TikTok, Instagr
 - Make short videos showing Stylit, the app that puts outfits on you with AI. Built for AI and faceless creators, real faces welcome too. Proven formats, scripts, AI video generator, and personal coachi
 - https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4
 
-## 4. Fundingpips Clipping  (score 45.4)  NEW
-- $3.0/1k TikTok | first payout at ~2000 views ($6.0 min) | $1357 left | 2992 creators | open join
+## 4. Fundingpips Clipping  (score 45.4)
+- $3.0/1k TikTok | first payout at ~2000 views ($6.0 min) | $1342 left | 2991 creators | open join
 - flags: application
 - If you understand the psychology of the charts and know how to construct high-impact, scroll-stopping loops, we will give you the raw ammunition. Take the footage, map out aggressive cuts.Choose your 
 - https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465
 
-## 5. Modo Rips Clipping  (score 43.7)
-- $1.5/1k TikTok | first payout at ~1500 views ($2.25 min) | $117532 left | 155 creators | open join
+## 5. Modo Rips Clipping  (score 43.6)
+- $1.5/1k TikTok | first payout at ~1500 views ($2.25 min) | $117491 left | 157 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money
 - https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602
 
 ## 6. Mumford & Sons / Chris Stapleton Live Performance  (score 42.9)
-- $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $4934 left | 113 creators | open join
+- $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $4921 left | 113 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip the live performance of Mumford & Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live.
 - https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26
 
-## 7. SEGA - STRANGER THAN HEAVEN Minami Story Trailer  (score 41.3)
-- $2.4/1k TikTok | first payout at ~? views ($? min) | $37113 left | 336 creators | open join
+## 7. SEGA - STRANGER THAN HEAVEN Minami Story Trailer  (score 41.4)
+- $2.4/1k TikTok | first payout at ~? views ($? min) | $37095 left | 334 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip the best moments from the new Minami Story Trailer.
 Post to TikTok, Instagram, and YouTube Shorts.
 
 - https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738
 
-## 8. SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping  (score 41.2)
-- $2/1k TikTok | first payout at ~? views ($? min) | $20278 left | 68 creators | open join
-- flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
-- Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo.
-Combat, cinematics, exploration, and side content are all good to clip.
-Post to TikTok, Instagram Reels, or YouTube Shorts.
-
-- https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91
-
-## 9. Reddit - Reviews Launch Clips  (score 41.1)
+## 8. Reddit - Reviews Launch Clips  (score 41.1)
 - $2.25/1k TikTok | first payout at ~? views ($? min) | $9065 left | 28 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.
@@ -66,8 +57,17 @@ The goal: get people to search for products on Reddit first.
 Your job: show the new Reddit Re
 - https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa
 
-## 10. Kim Constable · FAN PAGE CLIPPING  (score 41.1)
+## 9. Kim Constable · FAN PAGE CLIPPING  (score 41.1)
 - $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $3902 left | 266 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial 
 - https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b
+
+## 10. SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping  (score 40.6)
+- $2/1k TikTok | first payout at ~? views ($? min) | $18652 left | 118 creators | open join
+- flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
+- Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo.
+Combat, cinematics, exploration, and side content are all good to clip.
+Post to TikTok, Instagram Reels, or YouTube Shorts.
+
+- https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91
