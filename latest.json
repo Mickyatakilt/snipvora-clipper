@@ -1,38 +1,8 @@
 {
- "scanned_at": "2026-12-25 20:01",
- "listed": 78,
- "kept": 45,
+ "scanned_at": "2026-12-26 14:19",
+ "listed": 76,
+ "kept": 42,
  "top": [
-  {
-   "id": "0d274804-efd2-4def-a177-ea631cc2ab61",
-   "title": "SEGA - Catalog Steam Winter Sale Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 68.4,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 5,
-   "budget_left": 1634.4099999999999,
-   "creators": 24,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/0d274804-efd2-4def-a177-ea631cc2ab61",
-   "description": "Clip SEGA games from the content folder below. These games are in the sale.\nThe sale is for a limited time. It ends January 3.\nGet viewers excited to play before the sale ends.\nPost to TikTok, Instagram Reels, or YouTube Shorts.\n",
-   "flags": [],
-   "brief": "Clip SEGA games from the content folder below. These games are in the sale.\\nThe sale is for a limited time. It ends January 3.\\nGet viewers excited to play before the sale ends.\\nPost to TikTok, Instagram Reels, or YouTube Shorts.\\n",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": false
-  },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "title": "Eneba - Never Pay Full Price for Games",
@@ -43,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4245.580000000001,
+   "budget_left": 4243.870000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -76,7 +46,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2006.7400000000002,
+   "budget_left": 2003.6800000000003,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -113,7 +83,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1342.38,
+   "budget_left": 1330.2600000000002,
    "creators": 2991,
    "platforms": [
     "instagram",
@@ -145,14 +115,14 @@
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 43.6,
+   "score": 43.4,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 117490.64,
-   "creators": 157,
+   "budget_left": 117157.06,
+   "creators": 182,
    "platforms": [
     "instagram",
     "tiktok",
@@ -186,8 +156,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4921.46,
-   "creators": 113,
+   "budget_left": 4887.51,
+   "creators": 114,
    "platforms": [
     "instagram",
     "tiktok",
@@ -212,6 +182,42 @@
    "new": false
   },
   {
+   "id": "32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+   "title": "Kitsch x Friends of Normie",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "score": 41.9,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 9816.93,
+   "creators": 12,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+   "description": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\n",
+   "flags": [],
+   "brief": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\\n",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 2.25,
+    "max_payout": 350.0,
+    "views_to_first_payout": 1500
+   },
+   "new": true
+  },
+  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
@@ -221,8 +227,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 37095.11,
-   "creators": 334,
+   "budget_left": 36961.11,
+   "creators": 333,
    "platforms": [
     "instagram",
     "tiktok",
@@ -250,8 +256,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9065.1,
-   "creators": 28,
+   "budget_left": 9081.45,
+   "creators": 27,
    "platforms": [
     "instagram",
     "tiktok",
@@ -279,7 +285,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3901.99,
+   "budget_left": 3827.7799999999997,
    "creators": 266,
    "platforms": [
     "instagram",
@@ -309,14 +315,14 @@
    "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 40.6,
+   "score": 40.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 18651.98,
-   "creators": 118,
+   "budget_left": 18453.61,
+   "creators": 134,
    "platforms": [
     "instagram",
     "tiktok",
@@ -335,72 +341,75 @@
    "new": false
   },
   {
-   "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
-   "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
-   "brand": "ClippedIn",
-   "category": "Technology",
-   "score": 38.3,
+   "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "title": "Bringing Extinct Animals Back to Life",
+   "brand": "ClipHaus",
+   "category": "Interview Podcast",
+   "score": 37.8,
    "why": [
-    "clippable source"
+    "clippable source",
+    "new"
    ],
-   "rate_per_1k": 2.0,
-   "budget_left": 1550.0699999999997,
-   "creators": 427,
+   "rate_per_1k": 1.0,
+   "budget_left": 18983.68,
+   "creators": 5,
    "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
-   "description": "Samsung Galaxy Foldable Campaign.\nApproved Samsung assets only.\nOwn text hook in the first 2 seconds. No other brands or phones.\nCaption: model name + creator's handle + #Ad #ExploreGalaxy\n20%+ US, UK, AU audience.\n$2 CPM, up to $500 per cl",
-   "flags": [],
-   "brief": "Samsung Galaxy Foldable Campaign.\\nApproved Samsung assets only.\\nOwn text hook in the first 2 seconds. No other brands or phones.\\nCaption: model name + creator's handle + #Ad #ExploreGalaxy\\n20%+ US, UK, AU audience.\\n$2 CPM, up to $500 per clip.\\nAsset links and full rules in the guidelines.",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 2.0,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
-   "id": "49df0005-b73e-4cc8-a49b-8c11ef072fa9",
-   "title": "BOXABL",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 34.9,
-   "why": [],
-   "rate_per_1k": 2.0,
-   "budget_left": 95154.51000000001,
-   "creators": 1117,
-   "platforms": [
-    "facebook",
     "instagram",
     "tiktok",
     "x",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/49df0005-b73e-4cc8-a49b-8c11ef072fa9",
-   "description": "Make funny AI videos starring BOXABL. Flying houses, celebrity cameos, the founders, pop culture, total chaos. The more deranged, the better. You have full creative freedom with two conditions: BOXABL is the star of the video, and everyone ",
+   "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "description": "What if we could bring extinct animals back to life? \ud83e\udda3\ud83e\uddec\n\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost specie",
    "flags": [],
-   "brief": "Make funny AI videos starring BOXABL. Flying houses, celebrity cameos, the founders, pop culture, total chaos. The more deranged, the better. You have full creative freedom with two conditions: BOXABL is the star of the video, and everyone in it looks good.",
+   "brief": "What if we could bring extinct animals back to life? \ud83e\udda3\ud83e\uddec\\n\\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.\\n\\nTurn mind-blowing conversations into short clips!",
    "hidden_counts": {
-    "rules": 0,
+    "rules": 1,
     "requirements": 0,
     "references": 1
    },
    "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 5.0,
-    "max_payout": 400.0,
-    "views_to_first_payout": 2500
+    "rate_per_1k": 1.0,
+    "min_payout": 2.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
+   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "brand": "ClipHaus",
+   "category": "Gaming",
+   "score": 37.0,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.0,
+   "budget_left": 9987.88,
+   "creators": 2,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "description": "Create entertaining League of Legends clips featuring Coinbase\u2019s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
+   "flags": [],
+   "brief": "Create entertaining League of Legends clips featuring Coinbase\u2019s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.0,
+    "min_payout": 1.5,
+    "max_payout": 150.0,
+    "views_to_first_payout": 1500
    },
    "new": true
   },
@@ -409,14 +418,14 @@
    "title": "Bad Taste Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 34.4,
+   "score": 33.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 3525.04,
-   "creators": 21,
+   "budget_left": 2335.19,
+   "creators": 60,
    "platforms": [
     "instagram",
     "tiktok",
@@ -445,7 +454,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 4357.17,
+   "budget_left": 4356.77,
    "creators": 3,
    "platforms": [
     "tiktok",
