@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-26 14:19",
- "listed": 76,
- "kept": 42,
+ "scanned_at": "2026-12-26 19:00",
+ "listed": 74,
+ "kept": 40,
  "top": [
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4243.870000000001,
+   "budget_left": 4243.650000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -46,7 +46,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2003.6800000000003,
+   "budget_left": 2003.6700000000005,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -83,7 +83,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1330.2600000000002,
+   "budget_left": 1327.65,
    "creators": 2991,
    "platforms": [
     "instagram",
@@ -121,8 +121,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 117157.06,
-   "creators": 182,
+   "budget_left": 117129.88,
+   "creators": 185,
    "platforms": [
     "instagram",
     "tiktok",
@@ -156,7 +156,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4887.51,
+   "budget_left": 4873.96,
    "creators": 114,
    "platforms": [
     "instagram",
@@ -182,53 +182,17 @@
    "new": false
   },
   {
-   "id": "32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
-   "title": "Kitsch x Friends of Normie",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 41.9,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 9816.93,
-   "creators": 12,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
-   "description": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\n",
-   "flags": [],
-   "brief": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 2.25,
-    "max_payout": 350.0,
-    "views_to_first_payout": 1500
-   },
-   "new": true
-  },
-  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 41.4,
+   "score": 41.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 36961.11,
-   "creators": 333,
+   "budget_left": 36821.98,
+   "creators": 344,
    "platforms": [
     "instagram",
     "tiktok",
@@ -256,8 +220,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.25,
-   "budget_left": 9081.45,
-   "creators": 27,
+   "budget_left": 8973.18,
+   "creators": 30,
    "platforms": [
     "instagram",
     "tiktok",
@@ -285,7 +249,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3827.7799999999997,
+   "budget_left": 3827.7,
    "creators": 266,
    "platforms": [
     "instagram",
@@ -321,7 +285,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 18453.61,
+   "budget_left": 18419.81,
    "creators": 134,
    "platforms": [
     "instagram",
@@ -351,7 +315,7 @@
     "new"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 18983.68,
+   "budget_left": 18859.75,
    "creators": 5,
    "platforms": [
     "instagram",
@@ -375,21 +339,21 @@
     "max_payout": 200.0,
     "views_to_first_payout": 2000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
    "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
    "brand": "ClipHaus",
    "category": "Gaming",
-   "score": 37.0,
+   "score": 36.8,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 9987.88,
-   "creators": 2,
+   "budget_left": 9944.53,
+   "creators": 16,
    "platforms": [
     "instagram",
     "tiktok",
@@ -411,6 +375,40 @@
     "max_payout": 150.0,
     "views_to_first_payout": 1500
    },
+   "new": false
+  },
+  {
+   "id": "269431eb-3347-41d2-a44c-23307aeefcc3",
+   "title": "Gibson & Haven x Win the Mall [Clipping Campaign]",
+   "brand": "ClipHouse",
+   "category": "Entertainment",
+   "score": 35.7,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 1.25,
+   "budget_left": 2496.38,
+   "creators": 2,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/269431eb-3347-41d2-a44c-23307aeefcc3",
+   "description": "Get paid to clip Gibson and Haven\u2019s best moments from Netflix\u2019s Win the Mall! Create entertaining personality clips, storyline and aura edits, or viral text-driven videos. Earn $1.25 per 1,000 approved organic views on TikTok and Instagram ",
+   "flags": [],
+   "brief": "Get paid to clip Gibson and Haven\u2019s best moments from Netflix\u2019s Win the Mall! Create entertaining personality clips, storyline and aura edits, or viral text-driven videos. Earn $1.25 per 1,000 approved organic views on TikTok and Instagram Reels with a minimum 50% US audience.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.25,
+    "min_payout": 1.25,
+    "max_payout": 150.0,
+    "views_to_first_payout": 1000
+   },
    "new": true
   },
   {
@@ -418,14 +416,14 @@
    "title": "Bad Taste Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 33.5,
+   "score": 33.3,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 2335.19,
-   "creators": 60,
+   "budget_left": 2129.05,
+   "creators": 65,
    "platforms": [
     "instagram",
     "tiktok",
@@ -448,14 +446,14 @@
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 26.9,
+   "score": 26.8,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 4356.77,
-   "creators": 3,
+   "budget_left": 4154.99,
+   "creators": 6,
    "platforms": [
     "tiktok",
     "youtube"

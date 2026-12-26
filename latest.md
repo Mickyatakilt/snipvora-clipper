@@ -1,5 +1,5 @@
-# Campaign scout - 2026-12-26 14:19
-76 campaigns listed, 42 fit (TikTok, English, open budget, no gambling/crypto/etc).
+# Campaign scout - 2026-12-26 19:00
+74 campaigns listed, 40 fit (TikTok, English, open budget, no gambling/crypto/etc).
 Score favors: low views-to-first-payout, no dedicated-page/Tier-1/deadline traps, a clippable source, healthy budget.
 
 ## 1. Eneba - Never Pay Full Price for Games  (score 46.3)
@@ -15,57 +15,58 @@ Score favors: low views-to-first-payout, no dedicated-page/Tier-1/deadline traps
 - https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4
 
 ## 3. Fundingpips Clipping  (score 45.4)
-- $3.0/1k TikTok | first payout at ~2000 views ($6.0 min) | $1330 left | 2991 creators | open join
+- $3.0/1k TikTok | first payout at ~2000 views ($6.0 min) | $1328 left | 2991 creators | open join
 - flags: application
 - If you understand the psychology of the charts and know how to construct high-impact, scroll-stopping loops, we will give you the raw ammunition. Take the footage, map out aggressive cuts.Choose your 
 - https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465
 
 ## 4. Modo Rips Clipping  (score 43.4)
-- $1.5/1k TikTok | first payout at ~1500 views ($2.25 min) | $117157 left | 182 creators | open join
+- $1.5/1k TikTok | first payout at ~1500 views ($2.25 min) | $117130 left | 185 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money
 - https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602
 
 ## 5. Mumford & Sons / Chris Stapleton Live Performance  (score 42.9)
-- $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $4888 left | 114 creators | open join
+- $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $4874 left | 114 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip the live performance of Mumford & Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live.
 - https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26
 
-## 6. Kitsch x Friends of Normie  (score 41.9)  NEW
-- $1.5/1k TikTok | first payout at ~1500 views ($2.25 min) | $9817 left | 12 creators | open join
-- flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
-- Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.
-
-- https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a
-
-## 7. SEGA - STRANGER THAN HEAVEN Minami Story Trailer  (score 41.4)
-- $2.4/1k TikTok | first payout at ~? views ($? min) | $36961 left | 333 creators | open join
+## 6. SEGA - STRANGER THAN HEAVEN Minami Story Trailer  (score 41.3)
+- $2.4/1k TikTok | first payout at ~? views ($? min) | $36822 left | 344 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip the best moments from the new Minami Story Trailer.
 Post to TikTok, Instagram, and YouTube Shorts.
 
 - https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738
 
-## 8. Reddit - Reviews Launch Clips  (score 41.1)
-- $2.25/1k TikTok | first payout at ~? views ($? min) | $9081 left | 27 creators | open join
+## 7. Reddit - Reviews Launch Clips  (score 41.1)
+- $2.25/1k TikTok | first payout at ~? views ($? min) | $8973 left | 30 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Reddit just launched Reddit Reviews: search a product on Reddit and see what real people liked and didn't.
 The goal: get people to search for products on Reddit first.
 Your job: show the new Reddit Re
 - https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa
 
-## 9. Kim Constable · FAN PAGE CLIPPING  (score 41.1)
+## 8. Kim Constable · FAN PAGE CLIPPING  (score 41.1)
 - $2.0/1k TikTok | first payout at ~1500 views ($3.0 min) | $3828 left | 266 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial 
 - https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b
 
-## 10. SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping  (score 40.5)
-- $2/1k TikTok | first payout at ~? views ($? min) | $18454 left | 134 creators | open join
+## 9. SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping  (score 40.5)
+- $2/1k TikTok | first payout at ~? views ($? min) | $18420 left | 134 creators | open join
 - flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
 - Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo.
 Combat, cinematics, exploration, and side content are all good to clip.
 Post to TikTok, Instagram Reels, or YouTube Shorts.
 
 - https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91
+
+## 10. Bringing Extinct Animals Back to Life  (score 37.8)
+- $1.0/1k TikTok | first payout at ~2000 views ($2.0 min) | $18860 left | 5 creators | open join
+- flags: none visible - the written rules are hidden until you join, so CHECK THEM before relying on this
+- What if we could bring extinct animals back to life? 🦣🧬
+
+Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation
+- https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467
