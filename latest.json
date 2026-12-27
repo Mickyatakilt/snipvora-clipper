@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-27 14:42",
- "listed": 77,
- "kept": 40,
+ "scanned_at": "2026-12-27 19:01",
+ "listed": 79,
+ "kept": 39,
  "top": [
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4238.39,
+   "budget_left": 4238.09,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -46,7 +46,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 2000.7600000000002,
+   "budget_left": 2000.7400000000002,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -83,7 +83,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1294.5500000000002,
+   "budget_left": 1293.83,
    "creators": 2991,
    "platforms": [
     "instagram",
@@ -121,8 +121,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 116959.22,
-   "creators": 198,
+   "budget_left": 116937.12,
+   "creators": 201,
    "platforms": [
     "instagram",
     "tiktok",
@@ -156,7 +156,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4599,
+   "budget_left": 4593.46,
    "creators": 116,
    "platforms": [
     "instagram",
@@ -191,7 +191,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 36547.28,
+   "budget_left": 36538.91,
    "creators": 352,
    "platforms": [
     "instagram",
@@ -220,7 +220,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3805.29,
+   "budget_left": 3805.27,
    "creators": 266,
    "platforms": [
     "instagram",
@@ -256,7 +256,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 15334.3,
+   "budget_left": 15247.39,
    "creators": 197,
    "platforms": [
     "instagram",
@@ -276,6 +276,70 @@
    "new": false
   },
   {
+   "id": "3b8c54ef-b8ce-46c8-854b-b6c8bc744f48",
+   "title": "Tommy & Paulina Clipping",
+   "brand": "Pervasive Clipping",
+   "category": "Entertainment",
+   "score": 38.5,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.0,
+   "budget_left": 389.56999999999994,
+   "creators": 26,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/3b8c54ef-b8ce-46c8-854b-b6c8bc744f48",
+   "description": "Clip the latest youtube videos of Tommy and Paulina reactions and post clips redirecting the views into Tommy and Paulina Youtube Channel.\nGerman ONLY.",
+   "flags": [],
+   "brief": "Clip the latest youtube videos of Tommy and Paulina reactions and post clips redirecting the views into Tommy and Paulina Youtube Channel.\\nGerman ONLY.",
+   "hidden_counts": {
+    "rules": 1,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 4.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 2000
+   },
+   "new": true
+  },
+  {
+   "id": "91e81c1b-126d-4449-84da-c4eecd21efbe",
+   "title": "Cal.com - Bailey Pumfleet Founder Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 37.8,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 8877.08,
+   "creators": 105,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/91e81c1b-126d-4449-84da-c4eecd21efbe",
+   "description": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\nEach clip must make sense on its own.\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
+   "flags": [],
+   "brief": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\\nEach clip must make sense on its own.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": true
+  },
+  {
    "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
    "title": "Bringing Extinct Animals Back to Life",
    "brand": "ClipHaus",
@@ -286,7 +350,7 @@
     "new"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 18680.24,
+   "budget_left": 18670.41,
    "creators": 5,
    "platforms": [
     "instagram",
@@ -317,14 +381,14 @@
    "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
    "brand": "ClipHaus",
    "category": "Gaming",
-   "score": 36.8,
+   "score": 36.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.0,
-   "budget_left": 9939.38,
-   "creators": 16,
+   "budget_left": 9768.1,
+   "creators": 46,
    "platforms": [
     "instagram",
     "tiktok",
@@ -349,87 +413,18 @@
    "new": false
   },
   {
-   "id": "269431eb-3347-41d2-a44c-23307aeefcc3",
-   "title": "Gibson & Haven x Win the Mall [Clipping Campaign]",
-   "brand": "ClipHouse",
-   "category": "Entertainment",
-   "score": 35.7,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 1.25,
-   "budget_left": 2495.9,
-   "creators": 2,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/269431eb-3347-41d2-a44c-23307aeefcc3",
-   "description": "Get paid to clip Gibson and Haven\u2019s best moments from Netflix\u2019s Win the Mall! Create entertaining personality clips, storyline and aura edits, or viral text-driven videos. Earn $1.25 per 1,000 approved organic views on TikTok and Instagram ",
-   "flags": [],
-   "brief": "Get paid to clip Gibson and Haven\u2019s best moments from Netflix\u2019s Win the Mall! Create entertaining personality clips, storyline and aura edits, or viral text-driven videos. Earn $1.25 per 1,000 approved organic views on TikTok and Instagram Reels with a minimum 50% US audience.",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.25,
-    "min_payout": 1.25,
-    "max_payout": 150.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
-  },
-  {
-   "id": "49df0005-b73e-4cc8-a49b-8c11ef072fa9",
-   "title": "BOXABL",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 34.8,
-   "why": [],
-   "rate_per_1k": 2.0,
-   "budget_left": 83767.86000000002,
-   "creators": 1144,
-   "platforms": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/49df0005-b73e-4cc8-a49b-8c11ef072fa9",
-   "description": "Make funny AI videos starring BOXABL. Flying houses, celebrity cameos, the founders, pop culture, total chaos. The more deranged, the better. You have full creative freedom with two conditions: BOXABL is the star of the video, and everyone ",
-   "flags": [],
-   "brief": "Make funny AI videos starring BOXABL. Flying houses, celebrity cameos, the founders, pop culture, total chaos. The more deranged, the better. You have full creative freedom with two conditions: BOXABL is the star of the video, and everyone in it looks good.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 5.0,
-    "max_payout": 400.0,
-    "views_to_first_payout": 2500
-   },
-   "new": true
-  },
-  {
    "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 26.8,
+   "score": 26.7,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 4148.77,
-   "creators": 7,
+   "budget_left": 3920.63,
+   "creators": 11,
    "platforms": [
     "tiktok",
     "youtube"
@@ -457,14 +452,14 @@
    "title": "CAYLUS GTA 6",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 26.2,
+   "score": 26.1,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 2437.1,
-   "creators": 0,
+   "budget_left": 2379.33,
+   "creators": 1,
    "platforms": [
     "instagram",
     "tiktok",
