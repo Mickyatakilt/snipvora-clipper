@@ -203,12 +203,16 @@
   "url": "https://www.tiktok.com/@snipvora/video/7712771058482318644",
   "postedAt": "2026-11-27T08:51:36.495Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-27T08:51:36Z",
+  "deleteNoticeSent": true
  },
  "clips/clips-20261127-0847-463491d6/dulude_network.mp4": {
   "url": "https://www.tiktok.com/@snipvora/video/7712771554127514932",
   "postedAt": "2026-11-27T08:53:20.879Z",
   "campaignUrl": "https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735",
-  "submitted": true
+  "submitted": true,
+  "deleteAfter": "2026-12-27T08:53:20Z",
+  "deleteNoticeSent": true
  }
 }
