@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-28 17:58",
- "listed": 80,
- "kept": 46,
+ "scanned_at": "2026-12-28 23:55",
+ "listed": 81,
+ "kept": 45,
  "top": [
   {
    "id": "298c02ed-5cdc-4d1f-a1f6-15d3101a92ee",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 4,
-   "budget_left": 6347.77,
+   "budget_left": 6283.31,
    "creators": 40,
    "platforms": [
     "instagram",
@@ -30,7 +30,7 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -42,7 +42,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4235.93,
+   "budget_left": 4227.280000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -100,7 +100,7 @@
     "max_payout": 200.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -110,7 +110,7 @@
    "score": 45.5,
    "why": [],
    "rate_per_1k": 3.0,
-   "budget_left": 1997.3600000000001,
+   "budget_left": 1995.7700000000004,
    "creators": 38,
    "platforms": [
     "instagram",
@@ -147,7 +147,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1267.8400000000001,
+   "budget_left": 1243.48,
    "creators": 3134,
    "platforms": [
     "instagram",
@@ -184,7 +184,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 10960.05,
+   "budget_left": 10959.57,
    "creators": 45,
    "platforms": [
     "instagram",
@@ -201,7 +201,7 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -213,8 +213,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 4571.95,
-   "creators": 116,
+   "budget_left": 4565.9,
+   "creators": 117,
    "platforms": [
     "instagram",
     "tiktok",
@@ -248,7 +248,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 830.8499999999999,
+   "budget_left": 829.8200000000002,
    "creators": 29,
    "platforms": [
     "instagram",
@@ -273,20 +273,20 @@
     "max_payout": 250.0,
     "views_to_first_payout": 3000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 41.0,
+   "score": 40.9,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 116613.66,
-   "creators": 222,
+   "budget_left": 116524.02,
+   "creators": 228,
    "platforms": [
     "instagram",
     "tiktok",
@@ -320,7 +320,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3470.99,
+   "budget_left": 3571.65,
    "creators": 271,
    "platforms": [
     "instagram",
@@ -355,8 +355,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 35416.29,
-   "creators": 381,
+   "budget_left": 35444.08,
+   "creators": 380,
    "platforms": [
     "instagram",
     "tiktok",
@@ -375,18 +375,53 @@
    "new": false
   },
   {
-   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 39.5,
+   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "title": "My Mini Pregnant Doll V5 Clipping",
+   "brand": "Clip Influence",
+   "category": "Consumer Brand",
+   "score": 39.3,
    "why": [
     "clippable source",
     "new"
    ],
+   "rate_per_1k": 1.15,
+   "budget_left": 25884.45,
+   "creators": 40,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
+   "flags": [],
+   "brief": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 1.15,
+    "min_payout": 1.15,
+    "max_payout": 500.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
+  {
+   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 37.3,
+   "why": [
+    "clippable source"
+   ],
    "rate_per_1k": 2,
-   "budget_left": 14847.34,
-   "creators": 197,
+   "budget_left": 14264.880000000001,
+   "creators": 216,
    "platforms": [
     "instagram",
     "tiktok",
@@ -405,73 +440,6 @@
    "new": false
   },
   {
-   "id": "f0ae8d65-caff-47e3-ac24-c5264a0c8880",
-   "title": "Clash x HOH \"Guess The Secret Lebron Teammate\"",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 31.5,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.25,
-   "budget_left": 2347.86,
-   "creators": 8,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/f0ae8d65-caff-47e3-ac24-c5264a0c8880",
-   "description": "CLASH is a sports show channel from House of Highlights. New episodes come out every week. For this campaign you are tasked with clipping the \u201cGuess The Secret Lebron Teammate\u201d Episode. Clip the best parts. Get people to watch CLASH.\n",
-   "flags": [],
-   "brief": "CLASH is a sports show channel from House of Highlights. New episodes come out every week. For this campaign you are tasked with clipping the \u201cGuess The Secret Lebron Teammate\u201d Episode. Clip the best parts. Get people to watch CLASH.\\n",
-   "hidden_counts": {
-    "rules": 1,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": true
-  },
-  {
-   "id": "4f0eff80-548c-4eb0-a8be-d1738ed33de5",
-   "title": "$$15,000 Avatar Legends: The Fighting Game Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "score": 31.4,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.0,
-   "budget_left": 14516.98,
-   "creators": 13,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/4f0eff80-548c-4eb0-a8be-d1738ed33de5",
-   "description": "Get paid to clip from the Dec 21 Tagah update streams with Im_Dontai, Fuslie and Squeex.\n\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/KWNBs6KxjnKfuSCtI2RjvpYB",
-   "flags": [],
-   "brief": "Get paid to clip from the Dec 21 Tagah update streams with Im_Dontai, Fuslie and Squeex.\\n\\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/KWNBs6KxjnKfuSCtI2RjvpYB",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 4
-   },
-   "tiktok": {
-    "rate_per_1k": 1.0,
-    "min_payout": 10.0,
-    "max_payout": 750.0,
-    "views_to_first_payout": 10000
-   },
-   "new": true
-  },
-  {
    "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
@@ -482,8 +450,8 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 3208.49,
-   "creators": 20,
+   "budget_left": 3156.02,
+   "creators": 21,
    "platforms": [
     "tiktok",
     "youtube"
@@ -505,6 +473,42 @@
     "views_to_first_payout": 20000
    },
    "new": false
+  },
+  {
+   "id": "f7ccafae-9229-4271-a843-e1356139c066",
+   "title": "CAYLUS GTA 6",
+   "brand": "Clipping Hall of Fame",
+   "category": "Gaming",
+   "score": 25.4,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 1425.2199999999998,
+   "creators": 8,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/f7ccafae-9229-4271-a843-e1356139c066",
+   "description": "Clip any Caylus GTA 6 video and get paid!",
+   "flags": [],
+   "brief": "Clip any Caylus GTA 6 video and get paid!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 30.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 20000
+   },
+   "new": true
   }
  ],
  "watch": [
