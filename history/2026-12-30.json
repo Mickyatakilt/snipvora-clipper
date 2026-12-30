@@ -1,21 +1,21 @@
 {
- "scanned_at": "2026-12-30 15:21",
+ "scanned_at": "2026-12-30 20:50",
  "listed": 84,
- "kept": 48,
+ "kept": 50,
  "top": [
   {
    "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
    "title": "Terror on Tubi Clipping",
    "brand": "ClipLaunch",
    "category": "Movies & TV",
-   "score": 52.1,
+   "score": 51.4,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1198,
-   "creators": 218,
+   "budget_left": 708.1700000000001,
+   "creators": 219,
    "platforms": [
     "instagram",
     "tiktok"
@@ -32,9 +32,9 @@
    },
    "tiktok": {
     "rate_per_1k": 3.0,
-    "min_payout": 3.0,
+    "min_payout": 6.0,
     "max_payout": 200.0,
-    "views_to_first_payout": 1000
+    "views_to_first_payout": 2000
    },
    "new": false
   },
@@ -48,7 +48,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4223.84,
+   "budget_left": 4223.830000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -118,7 +118,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1261.7399999999998,
+   "budget_left": 1247.69,
    "creators": 3237,
    "platforms": [
     "instagram",
@@ -155,7 +155,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1549.04,
+   "budget_left": 1545.9,
    "creators": 30,
    "platforms": [
     "facebook",
@@ -191,7 +191,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 10690.380000000001,
+   "budget_left": 10680.45,
    "creators": 56,
    "platforms": [
     "instagram",
@@ -208,20 +208,20 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 42.3,
+   "score": 42.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3387.59,
-   "creators": 126,
+   "budget_left": 3095.8899999999994,
+   "creators": 127,
    "platforms": [
     "instagram",
     "tiktok",
@@ -255,7 +255,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 743.7399999999998,
+   "budget_left": 740.6199999999999,
    "creators": 30,
    "platforms": [
     "instagram",
@@ -281,42 +281,6 @@
     "views_to_first_payout": 3000
    },
    "new": false
-  },
-  {
-   "id": "32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
-   "title": "Kitsch x Friends of Normie",
-   "brand": "Clip Farm",
-   "category": "Entertainment",
-   "score": 41.2,
-   "why": [
-    "clippable source",
-    "new"
-   ],
-   "rate_per_1k": 1.5,
-   "budget_left": 7854.35,
-   "creators": 47,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
-   "description": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\n",
-   "flags": [],
-   "brief": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\\n",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "tiktok": {
-    "rate_per_1k": 1.5,
-    "min_payout": 2.25,
-    "max_payout": 350.0,
-    "views_to_first_payout": 1500
-   },
-   "new": true
   },
   {
    "id": "6cde2caf-af73-43a9-8821-c6ee0621d4e7",
@@ -363,7 +327,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3321.3,
+   "budget_left": 3302.25,
    "creators": 275,
    "platforms": [
     "instagram",
@@ -398,8 +362,8 @@
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 115934.87,
-   "creators": 248,
+   "budget_left": 115878.47,
+   "creators": 251,
    "platforms": [
     "instagram",
     "tiktok",
@@ -428,13 +392,13 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 40.4,
+   "score": 40.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 34165.21,
-   "creators": 425,
+   "budget_left": 34143.47,
+   "creators": 426,
    "platforms": [
     "instagram",
     "tiktok",
@@ -453,53 +417,46 @@
    "new": false
   },
   {
-   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "title": "My Mini Pregnant Doll V5 Clipping",
-   "brand": "Clip Influence",
-   "category": "Consumer Brand",
-   "score": 38.5,
+   "id": "91e81c1b-126d-4449-84da-c4eecd21efbe",
+   "title": "Cal.com - Bailey Pumfleet Founder Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 37.5,
    "why": [
-    "clippable source",
-    "new"
+    "clippable source"
    ],
-   "rate_per_1k": 1.15,
-   "budget_left": 18693.46,
-   "creators": 85,
+   "rate_per_1k": 2,
+   "budget_left": 8537.02,
+   "creators": 130,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
+   "url": "https://contentrewards.com/c/campaigns/91e81c1b-126d-4449-84da-c4eecd21efbe",
+   "description": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\nEach clip must make sense on its own.\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
    "flags": [],
-   "brief": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
+   "brief": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\\nEach clip must make sense on its own.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
    "hidden_counts": {
     "rules": 0,
-    "requirements": 1,
-    "references": 3
+    "requirements": 0,
+    "references": 1
    },
-   "tiktok": {
-    "rate_per_1k": 1.15,
-    "min_payout": 1.15,
-    "max_payout": 500.0,
-    "views_to_first_payout": 1000
-   },
-   "new": false
+   "new": true
   },
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 35.8,
+   "score": 35.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 8770.01,
-   "creators": 307,
+   "budget_left": 8722.62,
+   "creators": 319,
    "platforms": [
     "instagram",
     "tiktok",
@@ -516,6 +473,41 @@
     "references": 2
    },
    "new": false
+  },
+  {
+   "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "title": "GTA 6 x Foltyn",
+   "brand": "Clipping Hall of Fame",
+   "category": "Gaming",
+   "score": 25.8,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 1.5,
+   "budget_left": 2188.01,
+   "creators": 27,
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "description": "Clip any Foltyn GTA 6 video and get paid!",
+   "flags": [],
+   "brief": "Clip any Foltyn GTA 6 video and get paid!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "tiktok": {
+    "rate_per_1k": 1.5,
+    "min_payout": 30.0,
+    "max_payout": 300.0,
+    "views_to_first_payout": 20000
+   },
+   "new": true
   }
  ],
  "watch": [
