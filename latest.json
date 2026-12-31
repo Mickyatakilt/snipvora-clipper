@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-31 15:31",
- "listed": 80,
- "kept": 47,
+ "scanned_at": "2026-12-31 20:59",
+ "listed": 79,
+ "kept": 46,
  "top": [
   {
    "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 9354.76,
+   "budget_left": 9353.33,
    "creators": 10,
    "platforms": [
     "instagram",
@@ -35,19 +35,19 @@
     "max_payout": 600.0,
     "views_to_first_payout": 1000
    },
-   "new": true
+   "new": false
   },
   {
    "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
    "title": "Terror on Tubi Clipping",
    "brand": "ClipLaunch",
    "category": "Movies & TV",
-   "score": 49.4,
+   "score": 49.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 704.3199999999997,
+   "budget_left": 697.7299999999996,
    "creators": 219,
    "platforms": [
     "instagram",
@@ -81,7 +81,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4223.700000000001,
+   "budget_left": 4221.950000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -151,7 +151,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1183.9299999999998,
+   "budget_left": 1157.9899999999998,
    "creators": 3265,
    "platforms": [
     "instagram",
@@ -188,7 +188,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1215.88,
+   "budget_left": 1213.98,
    "creators": 36,
    "platforms": [
     "facebook",
@@ -215,46 +215,17 @@
    "new": false
   },
   {
-   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
-   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 43.5,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.5,
-   "budget_left": 10669.18,
-   "creators": 57,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
-   "description": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards.\nAdd your own reaction, commentary, or perspective to every post.\nPost on TikTok, Instagram Reels, or YouTube Shorts.",
-   "flags": [],
-   "brief": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards.\\nAdd your own reaction, commentary, or perspective to every post.\\nPost on TikTok, Instagram Reels, or YouTube Shorts.",
-   "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
-   },
-   "new": false
-  },
-  {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 41.8,
+   "score": 42.3,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2272.9699999999993,
-   "creators": 132,
+   "budget_left": 3094.33,
+   "creators": 120,
    "platforms": [
     "facebook",
     "instagram",
@@ -280,16 +251,51 @@
    "new": false
   },
   {
-   "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
-   "title": "MoorHouse Media Network - $2.50 CPM",
-   "brand": "MoorHouse",
-   "category": "Entertainment",
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "category": "Health & Wellness",
    "score": 40.8,
    "why": [
     "clippable source"
    ],
+   "rate_per_1k": 2.0,
+   "budget_left": 3270.76,
+   "creators": 275,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
+   "flags": [],
+   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 3.0,
+    "max_payout": 250.0,
+    "views_to_first_payout": 1500
+   },
+   "new": false
+  },
+  {
+   "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
+   "title": "MoorHouse Media Network - $2.50 CPM",
+   "brand": "MoorHouse",
+   "category": "Entertainment",
+   "score": 40.7,
+   "why": [
+    "clippable source"
+   ],
    "rate_per_1k": 2.5,
-   "budget_left": 486.5300000000002,
+   "budget_left": 476.1199999999999,
    "creators": 31,
    "platforms": [
     "instagram",
@@ -321,14 +327,14 @@
    "title": "Brandi Carlile | Clipping",
    "brand": "The Clip Ship",
    "category": "Podcasts",
-   "score": 40.8,
+   "score": 40.7,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 3844.45,
-   "creators": 0,
+   "budget_left": 3777.7,
+   "creators": 3,
    "platforms": [
     "instagram",
     "tiktok"
@@ -352,41 +358,6 @@
    "new": false
   },
   {
-   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
-   "brand": "creatorXchange",
-   "category": "Health & Wellness",
-   "score": 40.8,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2.0,
-   "budget_left": 3274.5299999999997,
-   "creators": 275,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. K",
-   "flags": [],
-   "brief": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 1,
-    "references": 3
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 3.0,
-    "max_payout": 250.0,
-    "views_to_first_payout": 1500
-   },
-   "new": false
-  },
-  {
    "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
@@ -396,8 +367,8 @@
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 115521.1,
-   "creators": 264,
+   "budget_left": 115477.95,
+   "creators": 266,
    "platforms": [
     "instagram",
     "tiktok",
@@ -422,6 +393,36 @@
    "new": false
   },
   {
+   "id": "8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+   "title": "TrollHeim: Gnomes Clipping",
+   "brand": "ClipUp Official",
+   "category": "PC Gaming",
+   "score": 39.7,
+   "why": [
+    "clippable source",
+    "new"
+   ],
+   "rate_per_1k": 2,
+   "budget_left": 3896.51,
+   "creators": 9,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+   "description": "Clip for the second gameplay campaign of TrollHeim! Insane new survival game to play with your friends!",
+   "flags": [],
+   "brief": "Clip for the second gameplay campaign of TrollHeim! Insane new survival game to play with your friends!",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 0,
+    "references": 1
+   },
+   "new": true
+  },
+  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
@@ -431,7 +432,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 20962.15,
+   "budget_left": 20936.06,
    "creators": 433,
    "platforms": [
     "instagram",
@@ -460,7 +461,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 9689.79,
+   "budget_left": 9660.36,
    "creators": 329,
    "platforms": [
     "instagram",
@@ -484,14 +485,14 @@
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 25.6,
+   "score": 25.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 1938.58,
-   "creators": 30,
+   "budget_left": 1837.3600000000001,
+   "creators": 31,
    "platforms": [
     "tiktok",
     "youtube"
