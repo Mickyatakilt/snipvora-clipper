@@ -1,20 +1,53 @@
 {
- "scanned_at": "2026-12-30 20:50",
- "listed": 84,
- "kept": 50,
+ "scanned_at": "2026-12-31 15:31",
+ "listed": 80,
+ "kept": 47,
  "top": [
+  {
+   "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "title": "DAISE POP UP Clipping ",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "score": 54.8,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 3.0,
+   "budget_left": 9354.76,
+   "creators": 10,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "description": "Create viral clips for The DAISE Sweet Spot and earn $2 per 1,000 views! Use pop-up footage to build FOMO for the Manchester and Chicago stops while showcasing DAISE as collectible, giftable beauty for Gen Z.",
+   "flags": [],
+   "brief": "Create viral clips for The DAISE Sweet Spot and earn $2 per 1,000 views! Use pop-up footage to build FOMO for the Manchester and Chicago stops while showcasing DAISE as collectible, giftable beauty for Gen Z.",
+   "hidden_counts": {
+    "rules": 0,
+    "requirements": 1,
+    "references": 3
+   },
+   "tiktok": {
+    "rate_per_1k": 3.0,
+    "min_payout": 3.0,
+    "max_payout": 600.0,
+    "views_to_first_payout": 1000
+   },
+   "new": true
+  },
   {
    "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
    "title": "Terror on Tubi Clipping",
    "brand": "ClipLaunch",
    "category": "Movies & TV",
-   "score": 51.4,
+   "score": 49.4,
    "why": [
-    "clippable source",
-    "new"
+    "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 708.1700000000001,
+   "budget_left": 704.3199999999997,
    "creators": 219,
    "platforms": [
     "instagram",
@@ -48,7 +81,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4223.830000000001,
+   "budget_left": 4223.700000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -113,13 +146,13 @@
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 45.3,
+   "score": 45.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1247.69,
-   "creators": 3237,
+   "budget_left": 1183.9299999999998,
+   "creators": 3265,
    "platforms": [
     "instagram",
     "tiktok",
@@ -150,13 +183,13 @@
    "title": "[FRANCE] Clip les actions humanitaires",
    "brand": "GoGoClipper",
    "category": "Current Events",
-   "score": 45.3,
+   "score": 44.9,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1545.9,
-   "creators": 30,
+   "budget_left": 1215.88,
+   "creators": 36,
    "platforms": [
     "facebook",
     "instagram",
@@ -191,8 +224,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 10680.45,
-   "creators": 56,
+   "budget_left": 10669.18,
+   "creators": 57,
    "platforms": [
     "instagram",
     "tiktok",
@@ -215,14 +248,15 @@
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 42.2,
+   "score": 41.8,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3095.8899999999994,
-   "creators": 127,
+   "budget_left": 2272.9699999999993,
+   "creators": 132,
    "platforms": [
+    "facebook",
     "instagram",
     "tiktok",
     "youtube"
@@ -250,13 +284,13 @@
    "title": "MoorHouse Media Network - $2.50 CPM",
    "brand": "MoorHouse",
    "category": "Entertainment",
-   "score": 41.3,
+   "score": 40.8,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 740.6199999999999,
-   "creators": 30,
+   "budget_left": 486.5300000000002,
+   "creators": 31,
    "platforms": [
     "instagram",
     "tiktok",
@@ -327,7 +361,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3302.25,
+   "budget_left": 3274.5299999999997,
    "creators": 275,
    "platforms": [
     "instagram",
@@ -357,13 +391,13 @@
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 40.7,
+   "score": 40.5,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 115878.47,
-   "creators": 251,
+   "budget_left": 115521.1,
+   "creators": 264,
    "platforms": [
     "instagram",
     "tiktok",
@@ -392,13 +426,13 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 40.3,
+   "score": 39.6,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 34143.47,
-   "creators": 426,
+   "budget_left": 20962.15,
+   "creators": 433,
    "platforms": [
     "instagram",
     "tiktok",
@@ -417,46 +451,17 @@
    "new": false
   },
   {
-   "id": "91e81c1b-126d-4449-84da-c4eecd21efbe",
-   "title": "Cal.com - Bailey Pumfleet Founder Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 37.5,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 2,
-   "budget_left": 8537.02,
-   "creators": 130,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/91e81c1b-126d-4449-84da-c4eecd21efbe",
-   "description": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\nEach clip must make sense on its own.\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
-   "flags": [],
-   "brief": "Clip Bailey Pumfleet, co-founder and CEO of Cal.com.\\nPick his strongest moments: founder life, business, leadership, AI, product, and tech.\\nEach clip must make sense on its own.\\nPost to TikTok, Instagram Reels, and YouTube Shorts.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 0,
-    "references": 1
-   },
-   "new": true
-  },
-  {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 35.6,
+   "score": 35.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2,
-   "budget_left": 8722.62,
-   "creators": 319,
+   "budget_left": 9689.79,
+   "creators": 329,
    "platforms": [
     "instagram",
     "tiktok",
@@ -479,14 +484,14 @@
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 25.8,
+   "score": 25.6,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 2188.01,
-   "creators": 27,
+   "budget_left": 1938.58,
+   "creators": 30,
    "platforms": [
     "tiktok",
     "youtube"
@@ -507,7 +512,7 @@
     "max_payout": 300.0,
     "views_to_first_payout": 20000
    },
-   "new": true
+   "new": false
   }
  ],
  "watch": [
