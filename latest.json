@@ -1,7 +1,7 @@
 {
- "scanned_at": "2027-01-01 15:55",
+ "scanned_at": "2027-01-01 21:25",
  "listed": 83,
- "kept": 52,
+ "kept": 51,
  "top": [
   {
    "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
@@ -13,7 +13,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 9319.04,
+   "budget_left": 9313.16,
    "creators": 12,
    "platforms": [
     "instagram",
@@ -47,7 +47,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4221.700000000001,
+   "budget_left": 4221.68,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -83,7 +83,7 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3409.2,
+   "budget_left": 3408.92,
    "creators": 1,
    "platforms": [
     "instagram",
@@ -117,7 +117,7 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1119.0100000000002,
+   "budget_left": 1100.3600000000001,
    "creators": 3265,
    "platforms": [
     "instagram",
@@ -154,7 +154,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1088.3899999999999,
+   "budget_left": 1086.2800000000002,
    "creators": 38,
    "platforms": [
     "facebook",
@@ -190,8 +190,8 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 10536.74,
-   "creators": 57,
+   "budget_left": 10451.44,
+   "creators": 60,
    "platforms": [
     "instagram",
     "tiktok",
@@ -207,19 +207,19 @@
     "requirements": 0,
     "references": 2
    },
-   "new": true
+   "new": false
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 42.2,
+   "score": 42.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 2878.7700000000004,
+   "budget_left": 2850.0300000000007,
    "creators": 122,
    "platforms": [
     "facebook",
@@ -255,7 +255,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3263.46,
+   "budget_left": 3261.75,
    "creators": 275,
    "platforms": [
     "instagram",
@@ -290,7 +290,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 454.8899999999999,
+   "budget_left": 452.53999999999996,
    "creators": 31,
    "platforms": [
     "instagram",
@@ -328,7 +328,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 3583.29,
+   "budget_left": 3565.0899999999997,
    "creators": 5,
    "platforms": [
     "instagram",
@@ -357,13 +357,13 @@
    "title": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "category": "Entertainment",
-   "score": 40.5,
+   "score": 40.4,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 115325.05,
-   "creators": 273,
+   "budget_left": 115293.18,
+   "creators": 274,
    "platforms": [
     "instagram",
     "tiktok",
@@ -398,7 +398,7 @@
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 3754.05,
+   "budget_left": 3752.75,
    "creators": 18,
    "platforms": [
     "instagram",
@@ -422,13 +422,13 @@
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.1,
+   "score": 38.8,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 14518.57,
-   "creators": 440,
+   "budget_left": 13988.68,
+   "creators": 468,
    "platforms": [
     "instagram",
     "tiktok",
@@ -447,39 +447,31 @@
    "new": false
   },
   {
-   "id": "f912d8c8-5fed-4ef2-8b36-74714f93fc56",
-   "title": "Kit Barrus ",
-   "brand": "Beefcake Creates LLC",
-   "category": "Personal Brand",
-   "score": 34.6,
+   "id": "204649e0-a930-4021-afa5-fa53671837fc",
+   "title": "$$4,000 Young Jonn \"Glass in the Air\" Campaign",
+   "brand": "ClippedIn",
+   "category": "Music",
+   "score": 29.7,
    "why": [
+    "clippable source",
     "new"
    ],
-   "rate_per_1k": 2.0,
-   "budget_left": 2133.4,
-   "creators": 39,
+   "rate_per_1k": 1,
+   "budget_left": 3796.85,
+   "creators": 4,
    "platforms": [
-    "facebook",
     "instagram",
-    "tiktok",
-    "x",
-    "youtube"
+    "tiktok"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/f912d8c8-5fed-4ef2-8b36-74714f93fc56",
-   "description": "Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and k",
+   "url": "https://contentrewards.com/c/campaigns/204649e0-a930-4021-afa5-fa53671837fc",
+   "description": "Make New Year, celebration and winning edits to \"Glass in the Air\" by Young Jonn on TikTok and Instagram Reels. Official sound only, text hook on screen, \"Glass in the Air by Young Jonn\" in the caption. $1 per 1K views, up to $150 per clip.",
    "flags": [],
-   "brief": "Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and keep content platform-safe\\n\\nUse any of her media appearances",
+   "brief": "Make New Year, celebration and winning edits to \\\"Glass in the Air\\\" by Young Jonn on TikTok and Instagram Reels. Official sound only, text hook on screen, \\\"Glass in the Air by Young Jonn\\\" in the caption. $1 per 1K views, up to $150 per clip. Full rules in the guidelines.",
    "hidden_counts": {
-    "rules": 0,
+    "rules": 3,
     "requirements": 1,
-    "references": 10
-   },
-   "tiktok": {
-    "rate_per_1k": 2.0,
-    "min_payout": 5.0,
-    "max_payout": 200.0,
-    "views_to_first_payout": 2500
+    "references": 2
    },
    "new": true
   },
@@ -494,7 +486,7 @@
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 1660.1399999999999,
+   "budget_left": 1651.9,
    "creators": 32,
    "platforms": [
     "tiktok",
