@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-31 20:59",
- "listed": 79,
- "kept": 46,
+ "scanned_at": "2027-01-01 15:55",
+ "listed": 83,
+ "kept": 52,
  "top": [
   {
    "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
@@ -13,8 +13,8 @@
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 9353.33,
-   "creators": 10,
+   "budget_left": 9319.04,
+   "creators": 12,
    "platforms": [
     "instagram",
     "tiktok"
@@ -38,40 +38,6 @@
    "new": false
   },
   {
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "title": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "category": "Movies & TV",
-   "score": 49.3,
-   "why": [
-    "clippable source"
-   ],
-   "rate_per_1k": 3.0,
-   "budget_left": 697.7299999999996,
-   "creators": 219,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips",
-   "flags": [],
-   "brief": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
-   "hidden_counts": {
-    "rules": 0,
-    "requirements": 6,
-    "references": 2
-   },
-   "tiktok": {
-    "rate_per_1k": 3.0,
-    "min_payout": 6.0,
-    "max_payout": 200.0,
-    "views_to_first_payout": 2000
-   },
-   "new": false
-  },
-  {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "title": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
@@ -81,7 +47,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 4221.950000000001,
+   "budget_left": 4221.700000000001,
    "creators": 60,
    "platforms": [
     "instagram",
@@ -117,8 +83,8 @@
     "new"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3412,
-   "creators": 0,
+   "budget_left": 3409.2,
+   "creators": 1,
    "platforms": [
     "instagram",
     "tiktok"
@@ -146,12 +112,12 @@
    "title": "Fundingpips Clipping",
    "brand": "FundingPips",
    "category": "Technology",
-   "score": 45.2,
+   "score": 45.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 3.0,
-   "budget_left": 1157.9899999999998,
+   "budget_left": 1119.0100000000002,
    "creators": 3265,
    "platforms": [
     "instagram",
@@ -183,13 +149,13 @@
    "title": "[FRANCE] Clip les actions humanitaires",
    "brand": "GoGoClipper",
    "category": "Current Events",
-   "score": 44.9,
+   "score": 44.7,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 1213.98,
-   "creators": 36,
+   "budget_left": 1088.3899999999999,
+   "creators": 38,
    "platforms": [
     "facebook",
     "instagram",
@@ -215,17 +181,46 @@
    "new": false
   },
   {
+   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "score": 43.5,
+   "why": [
+    "clippable source"
+   ],
+   "rate_per_1k": 2.5,
+   "budget_left": 10536.74,
+   "creators": 57,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "description": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards.\nAdd your own reaction, commentary, or perspective to every post.\nPost on TikTok, Instagram Reels, or YouTube Shorts.",
+   "flags": [],
+   "brief": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards.\\nAdd your own reaction, commentary, or perspective to every post.\\nPost on TikTok, Instagram Reels, or YouTube Shorts.",
+   "hidden_counts": {
+    "rules": 2,
+    "requirements": 0,
+    "references": 2
+   },
+   "new": true
+  },
+  {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
    "title": "Mumford & Sons / Chris Stapleton Live Performance",
    "brand": "The Clip Ship",
    "category": "Music",
-   "score": 42.3,
+   "score": 42.2,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3094.33,
-   "creators": 120,
+   "budget_left": 2878.7700000000004,
+   "creators": 122,
    "platforms": [
     "facebook",
     "instagram",
@@ -260,7 +255,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.0,
-   "budget_left": 3270.76,
+   "budget_left": 3263.46,
    "creators": 275,
    "platforms": [
     "instagram",
@@ -295,7 +290,7 @@
     "clippable source"
    ],
    "rate_per_1k": 2.5,
-   "budget_left": 476.1199999999999,
+   "budget_left": 454.8899999999999,
    "creators": 31,
    "platforms": [
     "instagram",
@@ -327,14 +322,14 @@
    "title": "Brandi Carlile | Clipping",
    "brand": "The Clip Ship",
    "category": "Podcasts",
-   "score": 40.7,
+   "score": 40.6,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 3777.7,
-   "creators": 3,
+   "budget_left": 3583.29,
+   "creators": 5,
    "platforms": [
     "instagram",
     "tiktok"
@@ -367,8 +362,8 @@
     "clippable source"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 115477.95,
-   "creators": 266,
+   "budget_left": 115325.05,
+   "creators": 273,
    "platforms": [
     "instagram",
     "tiktok",
@@ -397,14 +392,14 @@
    "title": "TrollHeim: Gnomes Clipping",
    "brand": "ClipUp Official",
    "category": "PC Gaming",
-   "score": 39.7,
+   "score": 39.5,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 2,
-   "budget_left": 3896.51,
-   "creators": 9,
+   "budget_left": 3754.05,
+   "creators": 18,
    "platforms": [
     "instagram",
     "tiktok",
@@ -420,20 +415,20 @@
     "requirements": 0,
     "references": 1
    },
-   "new": true
+   "new": false
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
-   "score": 39.6,
+   "score": 39.1,
    "why": [
     "clippable source"
    ],
    "rate_per_1k": 2.4,
-   "budget_left": 20936.06,
-   "creators": 433,
+   "budget_left": 14518.57,
+   "creators": 440,
    "platforms": [
     "instagram",
     "tiktok",
@@ -452,47 +447,55 @@
    "new": false
   },
   {
-   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "score": 35.7,
+   "id": "f912d8c8-5fed-4ef2-8b36-74714f93fc56",
+   "title": "Kit Barrus ",
+   "brand": "Beefcake Creates LLC",
+   "category": "Personal Brand",
+   "score": 34.6,
    "why": [
-    "clippable source"
+    "new"
    ],
-   "rate_per_1k": 2,
-   "budget_left": 9660.36,
-   "creators": 329,
+   "rate_per_1k": 2.0,
+   "budget_left": 2133.4,
+   "creators": 39,
    "platforms": [
+    "facebook",
     "instagram",
     "tiktok",
+    "x",
     "youtube"
    ],
    "requires_application": false,
-   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "description": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo.\nCombat, cinematics, exploration, and side content are all good to clip.\nPost to TikTok, Instagram Reels, or YouTube Shorts.\n",
+   "url": "https://contentrewards.com/c/campaigns/f912d8c8-5fed-4ef2-8b36-74714f93fc56",
+   "description": "Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and k",
    "flags": [],
-   "brief": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo.\\nCombat, cinematics, exploration, and side content are all good to clip.\\nPost to TikTok, Instagram Reels, or YouTube Shorts.\\n",
+   "brief": "Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and keep content platform-safe\\n\\nUse any of her media appearances",
    "hidden_counts": {
-    "rules": 2,
-    "requirements": 0,
-    "references": 2
+    "rules": 0,
+    "requirements": 1,
+    "references": 10
    },
-   "new": false
+   "tiktok": {
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout": 200.0,
+    "views_to_first_payout": 2500
+   },
+   "new": true
   },
   {
    "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
-   "score": 25.5,
+   "score": 25.3,
    "why": [
     "clippable source",
     "new"
    ],
    "rate_per_1k": 1.5,
-   "budget_left": 1837.3600000000001,
-   "creators": 31,
+   "budget_left": 1660.1399999999999,
+   "creators": 32,
    "platforms": [
     "tiktok",
     "youtube"
